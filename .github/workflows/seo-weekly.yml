@@ -1,0 +1,142 @@
+# SEO Automation Hub: weekly run
+#
+# 1. deploy-site    Publish the demo site + dashboard to GitHub Pages, so the crawlers have a live site.
+# 2. run-automations  Add this week's dummy data, run all six modules against the LIVE site,
+#                   and commit the results back to the repo.
+# 3. deploy-results Publish again so the dashboard shows the fresh results.
+
+name: SEO weekly run
+
+on:
+  schedule:
+    - cron: "0 1 * * 1"          # every Monday at 01:00 UTC
+  workflow_dispatch:              # the "Run workflow" button
+  push:                           # also redeploy when the code or site changes
+    branches: ["claude/festive-dijkstra-66cfmd"]
+    paths:
+      - "site/**"
+      - "dashboard/**"
+      - "scripts/**"
+      - "config.yml"
+      - ".github/workflows/seo-weekly.yml"
+
+# The workflow grants itself what it needs, so no repo setting changes are required
+permissions:
+  contents: write                 # commit results back
+  pages: write                    # deploy to GitHub Pages
+  id-token: write                 # required by the Pages deploy action
+
+# Never run two at once (they would both try to commit and deploy)
+concurrency:
+  group: seo-weekly
+  cancel-in-progress: false
+
+jobs:
+  deploy-site:
+    name: 1. Deploy demo site
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Assemble the Pages folder
+        run: bash scripts/build_pages.sh
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _pages
+          name: pages-site
+
+      - name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: pages-site
+
+  run-automations:
+    name: 2. Run SEO automations
+    needs: deploy-site
+    runs-on: ubuntu-latest
+    outputs:
+      outcome: ${{ steps.run.outcome }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install requirements
+        run: pip install -r requirements.txt
+
+      - name: Run tests
+        run: pytest -q
+
+      - name: Wait until the live site answers
+        run: |
+          URL=$(python -c "import yaml; print(yaml.safe_load(open('config.yml'))['site']['live_url'])")sitemap.xml
+          for i in $(seq 1 30); do
+            code=$(curl -s -o /dev/null -w "%{http_code}" "$URL")
+            echo "Attempt $i: $URL -> $code"
+            [ "$code" = "200" ] && exit 0
+            sleep 10
+          done
+          echo "Live site did not come up in time"; exit 1
+
+      - name: Add this week's dummy data
+        run: python scripts/generate_dummy_data.py
+
+      - name: Run all six automations
+        id: run
+        continue-on-error: true   # still save and publish results if one module crashes
+        run: python scripts/run_all.py
+
+      - name: Check every planted issue was caught
+        continue-on-error: true
+        run: python scripts/check_planted.py
+
+      - name: Commit results
+        run: |
+          git config user.name "seo-automation-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add outputs data
+          if git diff --cached --quiet; then
+            echo "Nothing changed, skipping commit."
+          else
+            git commit -m "chore: weekly SEO run $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Fail the job if a module crashed
+        if: steps.run.outcome == 'failure'
+        run: |
+          echo "::error::At least one module crashed. See the 'Run all six automations' step."
+          exit 1
+
+  deploy-results:
+    name: 3. Publish results
+    needs: run-automations
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}  # the latest commit, including the results just pushed
+
+      - name: Assemble the Pages folder
+        run: bash scripts/build_pages.sh
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _pages
+          name: pages-results
+
+      - name: Deploy to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: pages-results

@@ -1,0 +1,64 @@
+# SEO Automation Hub: all settings live here.
+# Change a number here and every script picks it up on the next run.
+
+site:
+  # Where the demo site lives on GitHub Pages. The sitemap uses this base URL.
+  live_url: "https://tommyrstx.github.io/autoseo/site/"
+  # Used when testing on your own machine with:  python -m http.server 8000
+  local_url: "http://localhost:8000/site/"
+  # Which one to crawl. Override for a single run with the env variable SEO_SITE_MODE=local
+  mode: "live"
+
+dashboard:
+  url: "https://tommyrstx.github.io/autoseo/"
+
+crawler:
+  user_agent: "SEOAutomationHub/1.0"
+  delay_seconds: 0.5        # polite pause between requests
+  timeout_seconds: 15
+  max_pages: 200            # safety limit so a crawl can never run forever
+
+paths:
+  semrush_dir: "data/semrush"
+  gsc_dir: "data/gsc"
+  clusters_file: "data/clusters.yml"
+  outputs_latest: "outputs/latest"
+  outputs_history: "outputs/history"
+
+# ---------- Module settings ----------
+
+rank_tracker:
+  markets: ["uk", "us", "de"]
+  trend_weeks: 8            # weeks shown on the line chart
+  big_move: 5               # flag keywords that move this many places or more
+
+cannibalisation:
+  min_impressions: 50       # each URL needs at least this many impressions for the query
+  min_share: 0.10           # and at least this share (10%) of the query's impressions
+  high_band: [5, 20]        # both URLs ranking in this range = signal is split (high)
+  top_position: 5           # one URL at or above this = it is winning (medium)
+
+sitemap_health:
+  title_max_length: 60
+  meta_description_min_length: 70
+  meta_description_max_length: 160
+  slow_response_seconds: 1.5
+
+content_decay:
+  min_baseline_clicks: 30   # ignore pages with fewer clicks than this last period
+  decaying_drop: 0.40       # clicks down 40% or more
+  declining_drop: 0.20      # clicks down 20 to 40%
+  growing_rise: 0.20        # clicks up 20% or more
+  top_queries: 3            # losing queries listed per page
+
+cluster_map:
+  weak_inbound_links: 1     # pages with this many inbound links or fewer are flagged
+
+schema_checker:
+  article_required: ["headline", "datePublished", "author", "image"]
+  video_required: ["name", "thumbnailUrl", "uploadDate", "description"]
+  faq_heading_words: ["faq", "frequently asked"]
+
+notify:
+  # Slack is optional. Add a repo secret called SLACK_WEBHOOK_URL to switch it on.
+  slack_env_var: "SLACK_WEBHOOK_URL"

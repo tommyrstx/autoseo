@@ -1,0 +1,299 @@
+"""
+Generates realistic dummy SEO data for the demo site.
+
+1. Semrush-style weekly position snapshots for UK, US and DE  -> data/semrush/
+2. Search Console-style exports for two 28-day periods       -> data/gsc/
+
+Repeatable: every number comes from a random generator seeded with a fixed seed
+plus the week, so the same week always gives the same data, and each new week
+gives a new, slightly different snapshot. That is what lets the rank tracker
+show real week-to-week movement.
+
+Run:            python scripts/generate_dummy_data.py
+Pretend week:   python scripts/generate_dummy_data.py --week 2026-W51
+"""
+
+import argparse
+import csv
+import math
+import random
+from datetime import date, timedelta
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+CONFIG = yaml.safe_load(open(ROOT / "config.yml"))
+BASE_URL = CONFIG["site"]["live_url"]
+SEMRUSH_DIR = ROOT / CONFIG["paths"]["semrush_dir"]
+GSC_DIR = ROOT / CONFIG["paths"]["gsc_dir"]
+
+SEED = 2026
+HISTORY_WEEKS = 8
+
+# ---------------------------------------------------------------------------
+# Keywords we "track in Semrush": (keyword, page path, UK monthly volume, typical UK position, style)
+# style: steady = small wobble, wave = slow climb and fall, swing = big jumps week to week
+# ---------------------------------------------------------------------------
+KEYWORDS = [
+    ("coffee brewing methods", "blog/brewing-methods/", 2900, 6, "wave"),
+    ("how to make coffee", "blog/brewing-methods/", 18100, 24, "steady"),
+    ("pour over coffee", "blog/brewing-methods/pour-over-guide/", 6600, 4, "steady"),
+    ("v60 recipe", "blog/brewing-methods/pour-over-guide/", 2400, 9, "wave"),
+    ("french press", "blog/brewing-methods/french-press-guide/", 14800, 3, "steady"),
+    ("french press ratio", "blog/brewing-methods/french-press-guide/", 1900, 5, "steady"),
+    ("cold brew", "blog/brewing-methods/cold-brew-guide/", 22200, 8, "wave"),
+    ("cold brew ratio", "blog/brewing-methods/cold-brew-guide/", 2900, 6, "steady"),
+    ("aeropress recipes", "blog/brewing-methods/aeropress-recipes/", 1600, 7, "wave"),
+    ("espresso at home", "blog/brewing-methods/espresso-at-home/", 1300, 14, "swing"),
+    ("moka pot", "blog/brewing-methods/moka-pot-guide/", 9900, 9, "wave"),
+    ("chemex", "blog/brewing-methods/chemex-guide/", 5400, 18, "wave"),
+    ("turkish coffee", "blog/brewing-methods/turkish-coffee/", 8100, 12, "swing"),
+    ("siphon coffee", "blog/brewing-methods/siphon-brewing/", 880, 5, "steady"),
+    ("coffee beans", "blog/coffee-beans/", 27100, 21, "wave"),
+    ("best coffee beans", "blog/coffee-beans/", 6600, 16, "swing"),
+    ("arabica vs robusta", "blog/coffee-beans/arabica-vs-robusta/", 4400, 5, "wave"),
+    ("single origin coffee", "blog/coffee-beans/single-origin-vs-blend/", 1300, 11, "wave"),
+    ("light vs dark roast", "blog/coffee-beans/light-vs-dark-roast/", 2400, 8, "steady"),
+    ("dark roast coffee", "blog/coffee-beans/light-vs-dark-roast/", 3600, 19, "swing"),
+    ("ethiopian coffee", "blog/coffee-beans/ethiopian-coffee-guide/", 2900, 10, "wave"),
+    ("colombian coffee", "blog/coffee-beans/colombian-coffee-guide/", 3600, 13, "steady"),
+    ("how to store coffee beans", "blog/coffee-beans/how-to-store-coffee-beans/", 1600, 3, "steady"),
+    ("decaf coffee", "blog/coffee-beans/decaf-explained/", 9900, 28, "swing"),
+    ("kona coffee", "blog/coffee-beans/kona-coffee-guide/", 4400, 11, "swing"),
+    ("coffee processing methods", "blog/coffee-beans/coffee-processing-methods/", 590, 7, "steady"),
+    ("coffee equipment", "blog/coffee-equipment/", 1900, 15, "wave"),
+    ("burr grinder", "blog/coffee-equipment/best-burr-grinders/", 8100, 6, "wave"),
+    ("best coffee grinder", "blog/coffee-equipment/best-burr-grinders/", 12100, 12, "swing"),
+    ("coffee scale", "blog/coffee-equipment/best-coffee-scales/", 4400, 4, "steady"),
+    ("best french press", "blog/coffee-equipment/french-press-buying-guide/", 3600, 10, "wave"),
+    ("cold brew maker", "blog/coffee-equipment/cold-brew-makers/", 6600, 9, "wave"),
+    ("gooseneck kettle", "blog/coffee-equipment/gooseneck-kettles/", 5400, 7, "steady"),
+    ("espresso machine for beginners", "blog/coffee-equipment/espresso-machines-for-beginners/", 1900, 13, "swing"),
+    ("milk frother", "blog/coffee-equipment/milk-frothers/", 22200, 26, "wave"),
+    ("coffee filters", "blog/coffee-equipment/coffee-filters-guide/", 3600, 34, "steady"),
+    ("how to clean coffee maker", "blog/coffee-equipment/cleaning-your-coffee-kit/", 6600, 17, "wave"),
+    ("descale coffee machine", "blog/coffee-equipment/cleaning-your-coffee-kit/", 4400, 22, "swing"),
+    ("coffee journal", "", 1000, 2, "steady"),
+    ("brewline", "", 320, 1, "steady"),
+]
+
+# How each market differs from the UK: volume multiplier and how much harder it is to rank
+MARKETS = {"uk": {"volume": 1.0, "harder_by": 0},
+           "us": {"volume": 3.2, "harder_by": 5},
+           "de": {"volume": 0.4, "harder_by": 2}}
+
+
+# ---------------------------------------------------------------------------
+# Small helpers
+# ---------------------------------------------------------------------------
+
+def rng_for(*parts):
+    """A random generator that always gives the same numbers for the same inputs."""
+    return random.Random("-".join(str(p) for p in [SEED, *parts]))
+
+
+def iso_week_label(d):
+    year, week, _ = d.isocalendar()
+    return f"{year}-W{week:02d}"
+
+
+def monday_of(label):
+    """'2026-W50' -> the Monday of that week."""
+    year, week = label.split("-W")
+    return date.fromisocalendar(int(year), int(week), 1)
+
+
+def expected_ctr(position):
+    """Rough click-through rate by Google position (position 1 ~ 30%)."""
+    return min(0.32, 0.32 / position ** 0.95)
+
+
+# ---------------------------------------------------------------------------
+# 1. Semrush weekly snapshots
+# ---------------------------------------------------------------------------
+
+def position_for(keyword, base, style, market, monday):
+    """Where a keyword ranks in a given week. Same inputs always give the same answer."""
+    week_number = monday.toordinal() // 7                      # a counter that goes up by 1 each week
+    fixed = rng_for("shape", keyword, market)                  # this keyword's personality in this market
+    weekly = rng_for("week", keyword, market, iso_week_label(monday))  # this week's noise
+
+    start = base + MARKETS[market]["harder_by"] + fixed.uniform(-2, 2)
+    if style == "steady":
+        pos = start + weekly.gauss(0, 0.8)
+    elif style == "wave":
+        # A slow wave: climbs for a few weeks, then slides back (period 6 to 12 weeks)
+        period = fixed.randint(6, 12)
+        phase = fixed.uniform(0, period)
+        pos = start + fixed.uniform(3, 6) * math.sin(2 * math.pi * (week_number + phase) / period) \
+            + weekly.gauss(0, 1)
+    else:  # swing
+        pos = start + weekly.gauss(0, 6)
+
+    return max(1, min(100, round(pos)))
+
+
+def semrush_snapshot(market, monday):
+    previous_monday = monday - timedelta(weeks=1)
+    rows = []
+    for keyword, path, volume, base, style in KEYWORDS:
+        rows.append({
+            "keyword": keyword,
+            "position": position_for(keyword, base, style, market, monday),
+            "previous_position": position_for(keyword, base, style, market, previous_monday),
+            "search_volume": int(round(volume * MARKETS[market]["volume"], -1)),
+            "url": BASE_URL + path,
+        })
+    # Share of estimated traffic, like Semrush's "Traffic %" column
+    traffic = [r["search_volume"] * expected_ctr(r["position"]) for r in rows]
+    total = sum(traffic)
+    for r, t in zip(rows, traffic):
+        r["traffic_pct"] = round(100 * t / total, 2)
+    return rows
+
+
+def write_semrush(current_monday):
+    SEMRUSH_DIR.mkdir(parents=True, exist_ok=True)
+    written = []
+    for i in range(HISTORY_WEEKS - 1, -1, -1):              # oldest week first
+        monday = current_monday - timedelta(weeks=i)
+        label = iso_week_label(monday)
+        for market in MARKETS:
+            out = SEMRUSH_DIR / f"{market}_{label}.csv"
+            write_csv(out, semrush_snapshot(market, monday),
+                      ["keyword", "position", "previous_position", "search_volume", "url", "traffic_pct"])
+            written.append(out.name)
+    return written
+
+
+# ---------------------------------------------------------------------------
+# 2. Search Console exports (previous 28 days vs current 28 days)
+# ---------------------------------------------------------------------------
+# For each page: its trend and its queries as (query, impressions last period, position last period).
+# trend: stable, growing, declining (clicks -20 to -40%), decaying (clicks -40% or more)
+
+GSC_PAGES = {
+    "": ("stable", [("brewline", 900, 1.2), ("brewline coffee", 400, 1.5), ("coffee journal", 1300, 2.4)]),
+    "about/": ("stable", [("brewline about", 60, 1.8)]),
+    "contact/": ("stable", [("brewline contact", 40, 1.6)]),
+    "blog/brewing-methods/": ("stable", [("coffee brewing methods", 2600, 6.1), ("how to make coffee", 4200, 22.0),
+                                         ("types of coffee brewing", 700, 9.3)]),
+    "blog/brewing-methods/pour-over-guide/": ("stable", [("pour over coffee", 5200, 4.1), ("v60 recipe", 1800, 8.7),
+                                                         ("pour over ratio", 900, 5.2)]),
+    "blog/brewing-methods/french-press-guide/": ("stable", [("french press", 3000, 3.2), ("french press ratio", 1500, 4.8),
+                                                            ("how to use a french press", 1100, 3.9)]),
+    "blog/brewing-methods/cold-brew-guide/": ("stable", [("cold brew", 2400, 8.4), ("cold brew ratio", 2000, 5.9),
+                                                         ("how to make cold brew", 1600, 6.5)]),
+    "blog/brewing-methods/aeropress-recipes/": ("declining", [("aeropress recipes", 1400, 5.1), ("inverted aeropress", 700, 6.3)]),
+    "blog/brewing-methods/espresso-at-home/": ("stable", [("espresso at home", 1000, 13.5), ("burr grinder", 40, 38.0)]),
+    "blog/brewing-methods/moka-pot-guide/": ("decaying", [("moka pot", 4800, 4.2), ("how to use a moka pot", 1900, 3.6),
+                                                          ("stovetop espresso", 800, 7.4)]),
+    "blog/brewing-methods/chemex-guide/": ("stable", [("chemex", 1200, 17.6), ("chemex recipe", 500, 12.2)]),
+    "blog/brewing-methods/turkish-coffee/": ("stable", [("turkish coffee", 2900, 11.8), ("how to make turkish coffee", 900, 8.1)]),
+    "blog/brewing-methods/siphon-brewing/": ("stable", [("siphon coffee", 700, 5.3), ("vacuum coffee maker", 300, 9.0)]),
+    "blog/coffee-beans/": ("stable", [("coffee beans", 6100, 20.5), ("best coffee beans", 2300, 15.8)]),
+    "blog/coffee-beans/arabica-vs-robusta/": ("decaying", [("arabica vs robusta", 3900, 4.6), ("arabica beans", 700, 12.0),
+                                                           ("robusta coffee", 900, 6.8)]),
+    "blog/coffee-beans/single-origin-vs-blend/": ("stable", [("single origin coffee", 1000, 10.9), ("coffee blend", 400, 14.2)]),
+    "blog/coffee-beans/light-vs-dark-roast/": ("stable", [("light vs dark roast", 1900, 7.7), ("dark roast coffee", 1200, 18.6)]),
+    "blog/coffee-beans/ethiopian-coffee-guide/": ("growing", [("ethiopian coffee", 1800, 9.8), ("yirgacheffe", 600, 11.5)]),
+    "blog/coffee-beans/colombian-coffee-guide/": ("stable", [("colombian coffee", 2200, 12.9), ("colombian coffee beans", 600, 10.1)]),
+    "blog/coffee-beans/how-to-store-coffee-beans/": ("stable", [("how to store coffee beans", 1500, 3.1), ("freeze coffee beans", 800, 4.4)]),
+    "blog/coffee-beans/decaf-explained/": ("stable", [("decaf coffee", 300, 29.0)]),
+    "blog/coffee-beans/coffee-processing-methods/": ("stable", [("coffee processing methods", 500, 6.9), ("arabica beans", 150, 31.0),
+                                                                ("washed vs natural coffee", 300, 5.5)]),
+    "blog/coffee-equipment/": ("stable", [("coffee equipment", 1500, 14.6), ("coffee gear", 500, 12.3)]),
+    "blog/coffee-equipment/best-burr-grinders/": ("stable", [("burr grinder", 1800, 4.0), ("best coffee grinder", 3900, 11.7)]),
+    "blog/coffee-equipment/best-coffee-scales/": ("declining", [("coffee scale", 2600, 4.2), ("best coffee scale", 900, 5.6)]),
+    "blog/coffee-equipment/french-press-buying-guide/": ("stable", [("french press", 900, 9.5), ("best french press", 1700, 9.9)]),
+    "blog/coffee-equipment/cold-brew-makers/": ("growing", [("cold brew", 1100, 11.2), ("cold brew maker", 2300, 8.8)]),
+    "blog/coffee-equipment/gooseneck-kettles/": ("stable", [("gooseneck kettle", 2100, 6.8), ("pour over kettle", 600, 8.4)]),
+    "blog/coffee-equipment/espresso-machines-for-beginners/": ("growing", [("espresso machine for beginners", 1500, 12.6),
+                                                                            ("best beginner espresso machine", 700, 10.4)]),
+    "blog/coffee-equipment/milk-frothers/": ("stable", [("milk frother", 4800, 25.4), ("how to froth milk", 1300, 9.6)]),
+    "blog/coffee-equipment/coffee-filters-guide/": ("stable", [("coffee filters", 900, 33.5)]),
+    "blog/coffee-equipment/cleaning-your-coffee-kit/": ("stable", [("how to clean coffee maker", 2000, 16.9),
+                                                                   ("descale coffee machine", 1100, 21.7)]),
+}
+
+
+def current_period(trend, rank, impressions, position, rng):
+    """
+    Turn last period's (impressions, position) into this period's, based on the page trend.
+    rank = 0 for the page's biggest query, 1 for the next, and so on.
+    Clicks are worked out later from impressions x expected CTR at that position.
+    """
+    if trend == "decaying":
+        # The main queries take the biggest hit, like a competitor overtaking you
+        imp_change, pos_change = (0.70, 2.8) if rank < 2 else (0.90, 1.0)
+    elif trend == "declining":
+        imp_change, pos_change = (0.88, 1.0)
+    elif trend == "growing":
+        imp_change, pos_change = (1.20, -1.3)
+    else:
+        imp_change, pos_change = (1.0, 0.0)
+
+    new_imp = impressions * imp_change * rng.uniform(0.96, 1.04)
+    new_pos = max(1.0, position + pos_change + rng.uniform(-0.3, 0.3))
+    return new_imp, new_pos
+
+
+def gsc_row(path, query, impressions, position):
+    impressions = int(round(impressions))
+    clicks = int(round(impressions * expected_ctr(position)))
+    return {
+        "page": BASE_URL + path,
+        "query": query,
+        "clicks": clicks,
+        "impressions": impressions,
+        "ctr": round(clicks / impressions, 4) if impressions else 0,
+        "position": round(position, 1),
+    }
+
+
+def write_gsc(week_label):
+    GSC_DIR.mkdir(parents=True, exist_ok=True)
+    previous, current = [], []
+    for path, (trend, queries) in GSC_PAGES.items():
+        # Sort so rank 0 is the biggest query
+        for rank, (query, imp, pos) in enumerate(sorted(queries, key=lambda q: -q[1])):
+            rng = rng_for("gsc", path, query, week_label)
+            prev_imp = imp * rng.uniform(0.97, 1.03)
+            previous.append(gsc_row(path, query, prev_imp, pos))
+            cur_imp, cur_pos = current_period(trend, rank, prev_imp, pos, rng)
+            current.append(gsc_row(path, query, cur_imp, cur_pos))
+
+    cols = ["page", "query", "clicks", "impressions", "ctr", "position"]
+    write_csv(GSC_DIR / "gsc_previous.csv", previous, cols)
+    write_csv(GSC_DIR / "gsc_current.csv", current, cols)
+    return len(previous), len(current)
+
+
+# ---------------------------------------------------------------------------
+
+def write_csv(path, rows, columns):
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=columns)
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Generate dummy Semrush and Search Console data.")
+    parser.add_argument("--week", help="ISO week to treat as 'this week', e.g. 2026-W51 (default: today)")
+    args = parser.parse_args()
+
+    week_label = args.week or iso_week_label(date.today())
+    monday = monday_of(week_label)
+
+    files = write_semrush(monday)
+    n_prev, n_cur = write_gsc(week_label)
+
+    print(f"Week {week_label}")
+    print(f"  Semrush: {len(files)} files ({HISTORY_WEEKS} weeks x {len(MARKETS)} markets, {len(KEYWORDS)} keywords each)")
+    print(f"  Search Console: {n_prev} rows previous period, {n_cur} rows current period")
+
+
+if __name__ == "__main__":
+    main()

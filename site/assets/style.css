@@ -1,0 +1,12 @@
+body{margin:0;font-family:Georgia,serif;background:#faf6f1;color:#2b2118;line-height:1.6}
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:16px 32px;background:#3b2a1e}
+.site-header a{color:#f3e6d8;text-decoration:none;margin-left:20px;font-family:system-ui,sans-serif}
+.site-header .logo{font-weight:700;font-size:1.3rem;margin-left:0}
+main{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+.breadcrumb{font-family:system-ui,sans-serif;font-size:.85rem;color:#7a6654;margin-bottom:16px}
+.breadcrumb a{color:#7a6654}
+h1{font-size:2.2rem;line-height:1.2}
+.lede{font-size:1.15rem;color:#5a4636}
+a{color:#a0522d}
+iframe{max-width:100%;border:0;background:#3b2a1e}
+.site-footer{text-align:center;font-family:system-ui,sans-serif;font-size:.8rem;color:#7a6654;padding:24px}

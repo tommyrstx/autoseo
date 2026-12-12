@@ -1,0 +1,1887 @@
+{
+  "module": "rank_tracker",
+  "run_at": "2026-12-12T02:04:34Z",
+  "status": "ok",
+  "headline": "Week 2026-W50: 9 keywords entered page 1, 9 dropped off, 17 moved 5+ places across 3 markets",
+  "kpis": [
+    {
+      "label": "UK avg position",
+      "value": 10.8
+    },
+    {
+      "label": "US avg position",
+      "value": 16.9
+    },
+    {
+      "label": "DE avg position",
+      "value": 13.7
+    },
+    {
+      "label": "Entered page 1",
+      "value": 9
+    },
+    {
+      "label": "Dropped off page 1",
+      "value": 9
+    },
+    {
+      "label": "Moved 5+ places",
+      "value": 17
+    }
+  ],
+  "rows": [
+    {
+      "market": "UK",
+      "keyword": "best coffee grinder",
+      "position": 24,
+      "previous_position": 5,
+      "change": -19,
+      "search_volume": 12100,
+      "traffic_pct": 1.58,
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-burr-grinders/",
+      "flags": [
+        "Dropped off page 1",
+        "Down 19"
+      ]
+    },
+    {
+      "market": "UK",
+      "keyword": "best coffee beans",
+      "position": 7,
+      "previous_position": 24,
+      "change": 17,
+      "search_volume": 6600,
+      "traffic_pct": 2.79,
+      "page": "/blog/coffee-beans/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/",
+      "flags": [
+        "Entered page 1",
+        "Up 17"
+      ]
+    },
+    {
+      "market": "UK",
+      "keyword": "espresso machine for beginners",
+      "position": 23,
+      "previous_position": 7,
+      "change": -16,
+      "search_volume": 1900,
+      "traffic_pct": 0.26,
+      "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "flags": [
+        "Dropped off page 1",
+        "Down 16"
+      ]
+    },
+    {
+      "market": "DE",
+      "keyword": "turkish coffee",
+      "position": 22,
+      "previous_position": 6,
+      "change": -16,
+      "search_volume": 3240,
+      "traffic_pct": 1.37,
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/turkish-coffee/",
+      "flags": [
+        "Dropped off page 1",
+        "Down 16"
+      ]
+    },
+    {
+      "market": "DE",
+      "keyword": "espresso at home",
+      "position": 1,
+      "previous_position": 15,
+      "change": 14,
+      "search_volume": 520,
+      "traffic_pct": 4.15,
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/espresso-at-home/",
+      "flags": [
+        "Entered page 1",
+        "Up 14"
+      ]
+    },
+    {
+      "market": "US",
+      "keyword": "turkish coffee",
+      "position": 18,
+      "previous_position": 6,
+      "change": -12,
+      "search_volume": 25920,
+      "traffic_pct": 2.94,
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/turkish-coffee/",
+      "flags": [
+        "Dropped off page 1",
+        "Down 12"
+      ]
+    },
+    {
+      "market": "UK",
+      "keyword": "espresso at home",
+      "position": 11,
+      "previous_position": 6,
+      "change": -5,
+      "search_volume": 1300,
+      "traffic_pct": 0.36,
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/espresso-at-home/",
+      "flags": [
+        "Dropped off page 1",
+        "Down 5"
+      ]
+    },
+    {
+      "market": "UK",
+      "keyword": "descale coffee machine",
+      "position": 21,
+      "previous_position": 11,
+      "change": -10,
+      "search_volume": 4400,
+      "traffic_pct": 0.65,
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "flags": [
+        "Down 10"
+      ]
+    },
+    {
+      "market": "DE",
+      "keyword": "best coffee beans",
+      "position": 12,
+      "previous_position": 22,
+      "change": 10,
+      "search_volume": 2640,
+      "traffic_pct": 1.99,
+      "page": "/blog/coffee-beans/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/",
+      "flags": [
+        "Up 10"
+      ]
+    },
+    {
+      "market": "UK",
+      "keyword": "dark roast coffee",
+      "position": 15,
+      "previous_position": 24,
+      "change": 9,
+      "search_volume": 3600,
+      "traffic_pct": 0.74,
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/light-vs-dark-roast/",
+      "flags": [
+        "Up 9"
+      ]
+    },
+    {
+      "market": "UK",
+      "keyword": "decaf coffee",
+      "position": 25,
+      "previous_position": 17,
+      "change": -8,
+      "search_volume": 9900,
+      "traffic_pct": 1.25,
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/decaf-explained/",
+      "flags": [
+        "Down 8"
+      ]
+    },
+    {
+      "market": "US",
+      "keyword": "kona coffee",
+      "position": 15,
+      "previous_position": 21,
+      "change": 6,
+      "search_volume": 14080,
+      "traffic_pct": 1.9,
+      "page": "/blog/coffee-beans/kona-coffee-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/kona-coffee-guide/",
+      "flags": [
+        "Up 6"
+      ]
+    },
+    {
+      "market": "DE",
+      "keyword": "kona coffee",
+      "position": 16,
+      "previous_position": 22,
+      "change": 6,
+      "search_volume": 1760,
+      "traffic_pct": 1.01,
+      "page": "/blog/coffee-beans/kona-coffee-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/kona-coffee-guide/",
+      "flags": [
+        "Up 6"
+      ]
+    },
+    {
+      "market": "DE",
+      "keyword": "how to clean coffee maker",
+      "position": 24,
+      "previous_position": 18,
+      "change": -6,
+      "search_volume": 2640,
+      "traffic_pct": 1.03,
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "flags": [
+        "Down 6"
+      ]
+    },
+    {
+      "market": "US",
+      "keyword": "best coffee beans",
+      "position": 21,
+      "previous_position": 26,
+      "change": 5,
+      "search_volume": 21120,
+      "traffic_pct": 2.07,
+      "page": "/blog/coffee-beans/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/",
+      "flags": [
+        "Up 5"
+      ]
+    },
+    {
+      "market": "US",
+      "keyword": "dark roast coffee",
+      "position": 16,
+      "previous_position": 21,
+      "change": 5,
+      "search_volume": 11520,
+      "traffic_pct": 1.46,
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/light-vs-dark-roast/",
+      "flags": [
+        "Up 5"
+      ]
+    },
+    {
+      "market": "US",
+      "keyword": "decaf coffee",
+      "position": 33,
+      "previous_position": 38,
+      "change": 5,
+      "search_volume": 31680,
+      "traffic_pct": 2.02,
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/decaf-explained/",
+      "flags": [
+        "Up 5"
+      ]
+    },
+    {
+      "market": "DE",
+      "keyword": "single origin coffee",
+      "position": 10,
+      "previous_position": 14,
+      "change": 4,
+      "search_volume": 520,
+      "traffic_pct": 0.47,
+      "page": "/blog/coffee-beans/single-origin-vs-blend/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/single-origin-vs-blend/",
+      "flags": [
+        "Entered page 1"
+      ]
+    },
+    {
+      "market": "US",
+      "keyword": "burr grinder",
+      "position": 9,
+      "previous_position": 12,
+      "change": 3,
+      "search_volume": 25920,
+      "traffic_pct": 5.67,
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-burr-grinders/",
+      "flags": [
+        "Entered page 1"
+      ]
+    },
+    {
+      "market": "UK",
+      "keyword": "single origin coffee",
+      "position": 9,
+      "previous_position": 11,
+      "change": 2,
+      "search_volume": 1300,
+      "traffic_pct": 0.43,
+      "page": "/blog/coffee-beans/single-origin-vs-blend/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/single-origin-vs-blend/",
+      "flags": [
+        "Entered page 1"
+      ]
+    },
+    {
+      "market": "US",
+      "keyword": "french press ratio",
+      "position": 10,
+      "previous_position": 12,
+      "change": 2,
+      "search_volume": 6080,
+      "traffic_pct": 1.2,
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/french-press-guide/",
+      "flags": [
+        "Entered page 1"
+      ]
+    },
+    {
+      "market": "US",
+      "keyword": "moka pot",
+      "position": 11,
+      "previous_position": 9,
+      "change": -2,
+      "search_volume": 31680,
+      "traffic_pct": 5.73,
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/moka-pot-guide/",
+      "flags": [
+        "Dropped off page 1"
+      ]
+    },
+    {
+      "market": "US",
+      "keyword": "siphon coffee",
+      "position": 9,
+      "previous_position": 11,
+      "change": 2,
+      "search_volume": 2820,
+      "traffic_pct": 0.62,
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/siphon-brewing/",
+      "flags": [
+        "Entered page 1"
+      ]
+    },
+    {
+      "market": "US",
+      "keyword": "coffee processing methods",
+      "position": 11,
+      "previous_position": 9,
+      "change": -2,
+      "search_volume": 1890,
+      "traffic_pct": 0.34,
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/coffee-processing-methods/",
+      "flags": [
+        "Dropped off page 1"
+      ]
+    },
+    {
+      "market": "DE",
+      "keyword": "moka pot",
+      "position": 12,
+      "previous_position": 10,
+      "change": -2,
+      "search_volume": 3960,
+      "traffic_pct": 2.98,
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/moka-pot-guide/",
+      "flags": [
+        "Dropped off page 1"
+      ]
+    },
+    {
+      "market": "UK",
+      "keyword": "burr grinder",
+      "position": 10,
+      "previous_position": 11,
+      "change": 1,
+      "search_volume": 8100,
+      "traffic_pct": 2.44,
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-burr-grinders/",
+      "flags": [
+        "Entered page 1"
+      ]
+    },
+    {
+      "market": "US",
+      "keyword": "v60 recipe",
+      "position": 11,
+      "previous_position": 10,
+      "change": -1,
+      "search_volume": 7680,
+      "traffic_pct": 1.39,
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/pour-over-guide/",
+      "flags": [
+        "Dropped off page 1"
+      ]
+    },
+    {
+      "market": "DE",
+      "keyword": "gooseneck kettle",
+      "position": 10,
+      "previous_position": 11,
+      "change": 1,
+      "search_volume": 2160,
+      "traffic_pct": 1.94,
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/gooseneck-kettles/",
+      "flags": [
+        "Entered page 1"
+      ]
+    },
+    {
+      "market": "UK",
+      "keyword": "chemex",
+      "position": 13,
+      "previous_position": 17,
+      "change": 4,
+      "search_volume": 5400,
+      "traffic_pct": 1.27,
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/chemex-guide/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "espresso at home",
+      "position": 28,
+      "previous_position": 24,
+      "change": -4,
+      "search_volume": 4160,
+      "traffic_pct": 0.31,
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/espresso-at-home/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "coffee beans",
+      "position": 26,
+      "previous_position": 22,
+      "change": -4,
+      "search_volume": 86720,
+      "traffic_pct": 6.93,
+      "page": "/blog/coffee-beans/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "single origin coffee",
+      "position": 19,
+      "previous_position": 15,
+      "change": -4,
+      "search_volume": 4160,
+      "traffic_pct": 0.45,
+      "page": "/blog/coffee-beans/single-origin-vs-blend/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/single-origin-vs-blend/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "milk frother",
+      "position": 30,
+      "previous_position": 34,
+      "change": 4,
+      "search_volume": 71040,
+      "traffic_pct": 4.95,
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/milk-frothers/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "coffee equipment",
+      "position": 17,
+      "previous_position": 13,
+      "change": -4,
+      "search_volume": 760,
+      "traffic_pct": 0.41,
+      "page": "/blog/coffee-equipment/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "milk frother",
+      "position": 32,
+      "previous_position": 28,
+      "change": -4,
+      "search_volume": 8880,
+      "traffic_pct": 2.64,
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/milk-frothers/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "pour over coffee",
+      "position": 2,
+      "previous_position": 5,
+      "change": 3,
+      "search_volume": 6600,
+      "traffic_pct": 9.16,
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/pour-over-guide/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "v60 recipe",
+      "position": 5,
+      "previous_position": 8,
+      "change": 3,
+      "search_volume": 2400,
+      "traffic_pct": 1.39,
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/pour-over-guide/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "turkish coffee",
+      "position": 7,
+      "previous_position": 4,
+      "change": -3,
+      "search_volume": 8100,
+      "traffic_pct": 3.42,
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/turkish-coffee/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "best coffee grinder",
+      "position": 22,
+      "previous_position": 19,
+      "change": -3,
+      "search_volume": 38720,
+      "traffic_pct": 3.62,
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-burr-grinders/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "cold brew maker",
+      "position": 14,
+      "previous_position": 17,
+      "change": 3,
+      "search_volume": 21120,
+      "traffic_pct": 3.04,
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cold-brew-makers/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "descale coffee machine",
+      "position": 25,
+      "previous_position": 22,
+      "change": -3,
+      "search_volume": 14080,
+      "traffic_pct": 1.17,
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "decaf coffee",
+      "position": 30,
+      "previous_position": 33,
+      "change": 3,
+      "search_volume": 3960,
+      "traffic_pct": 1.25,
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/decaf-explained/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "burr grinder",
+      "position": 10,
+      "previous_position": 7,
+      "change": -3,
+      "search_volume": 3240,
+      "traffic_pct": 2.9,
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-burr-grinders/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "best coffee grinder",
+      "position": 4,
+      "previous_position": 7,
+      "change": 3,
+      "search_volume": 4840,
+      "traffic_pct": 10.36,
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-burr-grinders/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "descale coffee machine",
+      "position": 27,
+      "previous_position": 24,
+      "change": -3,
+      "search_volume": 1760,
+      "traffic_pct": 0.61,
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "moka pot",
+      "position": 5,
+      "previous_position": 7,
+      "change": 2,
+      "search_volume": 9900,
+      "traffic_pct": 5.75,
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/moka-pot-guide/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "coffee beans",
+      "position": 18,
+      "previous_position": 20,
+      "change": 2,
+      "search_volume": 27100,
+      "traffic_pct": 4.66,
+      "page": "/blog/coffee-beans/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "arabica vs robusta",
+      "position": 3,
+      "previous_position": 1,
+      "change": -2,
+      "search_volume": 4400,
+      "traffic_pct": 4.15,
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/arabica-vs-robusta/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "light vs dark roast",
+      "position": 4,
+      "previous_position": 6,
+      "change": 2,
+      "search_volume": 2400,
+      "traffic_pct": 1.72,
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/light-vs-dark-roast/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "coffee processing methods",
+      "position": 6,
+      "previous_position": 8,
+      "change": 2,
+      "search_volume": 590,
+      "traffic_pct": 0.29,
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/coffee-processing-methods/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "milk frother",
+      "position": 29,
+      "previous_position": 31,
+      "change": 2,
+      "search_volume": 22200,
+      "traffic_pct": 2.43,
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/milk-frothers/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "cold brew ratio",
+      "position": 11,
+      "previous_position": 13,
+      "change": 2,
+      "search_volume": 9280,
+      "traffic_pct": 1.68,
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "ethiopian coffee",
+      "position": 11,
+      "previous_position": 13,
+      "change": 2,
+      "search_volume": 9280,
+      "traffic_pct": 1.68,
+      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/ethiopian-coffee-guide/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "how to clean coffee maker",
+      "position": 26,
+      "previous_position": 28,
+      "change": 2,
+      "search_volume": 21120,
+      "traffic_pct": 1.69,
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "v60 recipe",
+      "position": 6,
+      "previous_position": 4,
+      "change": -2,
+      "search_volume": 960,
+      "traffic_pct": 1.4,
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/pour-over-guide/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "ethiopian coffee",
+      "position": 14,
+      "previous_position": 16,
+      "change": 2,
+      "search_volume": 1160,
+      "traffic_pct": 0.76,
+      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/ethiopian-coffee-guide/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "best french press",
+      "position": 12,
+      "previous_position": 14,
+      "change": 2,
+      "search_volume": 1440,
+      "traffic_pct": 1.09,
+      "page": "/blog/coffee-equipment/french-press-buying-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/french-press-buying-guide/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "french press",
+      "position": 3,
+      "previous_position": 4,
+      "change": 1,
+      "search_volume": 14800,
+      "traffic_pct": 13.97,
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/french-press-guide/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "cold brew",
+      "position": 5,
+      "previous_position": 6,
+      "change": 1,
+      "search_volume": 22200,
+      "traffic_pct": 12.9,
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "cold brew ratio",
+      "position": 7,
+      "previous_position": 6,
+      "change": -1,
+      "search_volume": 2900,
+      "traffic_pct": 1.22,
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "siphon coffee",
+      "position": 7,
+      "previous_position": 8,
+      "change": 1,
+      "search_volume": 880,
+      "traffic_pct": 0.37,
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/siphon-brewing/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "ethiopian coffee",
+      "position": 5,
+      "previous_position": 4,
+      "change": -1,
+      "search_volume": 2900,
+      "traffic_pct": 1.69,
+      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/ethiopian-coffee-guide/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "colombian coffee",
+      "position": 13,
+      "previous_position": 14,
+      "change": 1,
+      "search_volume": 3600,
+      "traffic_pct": 0.84,
+      "page": "/blog/coffee-beans/colombian-coffee-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/colombian-coffee-guide/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "how to store coffee beans",
+      "position": 4,
+      "previous_position": 3,
+      "change": -1,
+      "search_volume": 1600,
+      "traffic_pct": 1.15,
+      "page": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/how-to-store-coffee-beans/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "best french press",
+      "position": 4,
+      "previous_position": 5,
+      "change": 1,
+      "search_volume": 3600,
+      "traffic_pct": 2.59,
+      "page": "/blog/coffee-equipment/french-press-buying-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/french-press-buying-guide/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "cold brew maker",
+      "position": 11,
+      "previous_position": 12,
+      "change": 1,
+      "search_volume": 6600,
+      "traffic_pct": 1.81,
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cold-brew-makers/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "coffee filters",
+      "position": 30,
+      "previous_position": 31,
+      "change": 1,
+      "search_volume": 3600,
+      "traffic_pct": 0.38,
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/coffee-filters-guide/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "how to clean coffee maker",
+      "position": 21,
+      "previous_position": 22,
+      "change": 1,
+      "search_volume": 6600,
+      "traffic_pct": 0.98,
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "coffee journal",
+      "position": 3,
+      "previous_position": 4,
+      "change": 1,
+      "search_volume": 1000,
+      "traffic_pct": 0.94,
+      "page": "/",
+      "url": "https://tommyrstx.github.io/autoseo/site/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "coffee brewing methods",
+      "position": 12,
+      "previous_position": 11,
+      "change": -1,
+      "search_volume": 9280,
+      "traffic_pct": 1.55,
+      "page": "/blog/brewing-methods/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "pour over coffee",
+      "position": 12,
+      "previous_position": 11,
+      "change": -1,
+      "search_volume": 21120,
+      "traffic_pct": 3.52,
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/pour-over-guide/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "french press",
+      "position": 10,
+      "previous_position": 9,
+      "change": -1,
+      "search_volume": 47360,
+      "traffic_pct": 9.38,
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/french-press-guide/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "cold brew",
+      "position": 12,
+      "previous_position": 11,
+      "change": -1,
+      "search_volume": 71040,
+      "traffic_pct": 11.83,
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "aeropress recipes",
+      "position": 9,
+      "previous_position": 8,
+      "change": -1,
+      "search_volume": 5120,
+      "traffic_pct": 1.12,
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/aeropress-recipes/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "chemex",
+      "position": 27,
+      "previous_position": 26,
+      "change": -1,
+      "search_volume": 17280,
+      "traffic_pct": 1.33,
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/chemex-guide/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "arabica vs robusta",
+      "position": 14,
+      "previous_position": 13,
+      "change": -1,
+      "search_volume": 14080,
+      "traffic_pct": 2.02,
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/arabica-vs-robusta/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "light vs dark roast",
+      "position": 11,
+      "previous_position": 12,
+      "change": 1,
+      "search_volume": 7680,
+      "traffic_pct": 1.39,
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/light-vs-dark-roast/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "colombian coffee",
+      "position": 21,
+      "previous_position": 20,
+      "change": -1,
+      "search_volume": 11520,
+      "traffic_pct": 1.13,
+      "page": "/blog/coffee-beans/colombian-coffee-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/colombian-coffee-guide/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "how to store coffee beans",
+      "position": 9,
+      "previous_position": 8,
+      "change": -1,
+      "search_volume": 5120,
+      "traffic_pct": 1.12,
+      "page": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/how-to-store-coffee-beans/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "coffee equipment",
+      "position": 25,
+      "previous_position": 26,
+      "change": 1,
+      "search_volume": 6080,
+      "traffic_pct": 0.5,
+      "page": "/blog/coffee-equipment/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "coffee scale",
+      "position": 8,
+      "previous_position": 9,
+      "change": 1,
+      "search_volume": 14080,
+      "traffic_pct": 3.45,
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-coffee-scales/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "best french press",
+      "position": 12,
+      "previous_position": 13,
+      "change": 1,
+      "search_volume": 11520,
+      "traffic_pct": 1.92,
+      "page": "/blog/coffee-equipment/french-press-buying-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/french-press-buying-guide/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "gooseneck kettle",
+      "position": 14,
+      "previous_position": 13,
+      "change": -1,
+      "search_volume": 17280,
+      "traffic_pct": 2.49,
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/gooseneck-kettles/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "espresso machine for beginners",
+      "position": 23,
+      "previous_position": 22,
+      "change": -1,
+      "search_volume": 6080,
+      "traffic_pct": 0.55,
+      "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "coffee filters",
+      "position": 39,
+      "previous_position": 38,
+      "change": -1,
+      "search_volume": 11520,
+      "traffic_pct": 0.63,
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/coffee-filters-guide/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "coffee journal",
+      "position": 7,
+      "previous_position": 8,
+      "change": 1,
+      "search_volume": 3200,
+      "traffic_pct": 0.89,
+      "page": "/",
+      "url": "https://tommyrstx.github.io/autoseo/site/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "brewline",
+      "position": 6,
+      "previous_position": 7,
+      "change": 1,
+      "search_volume": 1020,
+      "traffic_pct": 0.33,
+      "page": "/",
+      "url": "https://tommyrstx.github.io/autoseo/site/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "coffee brewing methods",
+      "position": 10,
+      "previous_position": 9,
+      "change": -1,
+      "search_volume": 1160,
+      "traffic_pct": 1.04,
+      "page": "/blog/brewing-methods/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "how to make coffee",
+      "position": 25,
+      "previous_position": 24,
+      "change": -1,
+      "search_volume": 7240,
+      "traffic_pct": 2.72,
+      "page": "/blog/brewing-methods/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "cold brew",
+      "position": 5,
+      "previous_position": 4,
+      "change": -1,
+      "search_volume": 8880,
+      "traffic_pct": 15.38,
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "cold brew ratio",
+      "position": 9,
+      "previous_position": 10,
+      "change": 1,
+      "search_volume": 1160,
+      "traffic_pct": 1.15,
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "coffee beans",
+      "position": 26,
+      "previous_position": 27,
+      "change": 1,
+      "search_volume": 10840,
+      "traffic_pct": 3.92,
+      "page": "/blog/coffee-beans/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "arabica vs robusta",
+      "position": 1,
+      "previous_position": 2,
+      "change": 1,
+      "search_volume": 1760,
+      "traffic_pct": 14.06,
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/arabica-vs-robusta/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "light vs dark roast",
+      "position": 11,
+      "previous_position": 12,
+      "change": 1,
+      "search_volume": 960,
+      "traffic_pct": 0.79,
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/light-vs-dark-roast/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "dark roast coffee",
+      "position": 24,
+      "previous_position": 23,
+      "change": -1,
+      "search_volume": 1440,
+      "traffic_pct": 0.56,
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/light-vs-dark-roast/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "colombian coffee",
+      "position": 16,
+      "previous_position": 17,
+      "change": 1,
+      "search_volume": 1440,
+      "traffic_pct": 0.83,
+      "page": "/blog/coffee-beans/colombian-coffee-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/colombian-coffee-guide/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "cold brew maker",
+      "position": 12,
+      "previous_position": 13,
+      "change": 1,
+      "search_volume": 2640,
+      "traffic_pct": 1.99,
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cold-brew-makers/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "espresso machine for beginners",
+      "position": 19,
+      "previous_position": 20,
+      "change": 1,
+      "search_volume": 760,
+      "traffic_pct": 0.37,
+      "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "coffee brewing methods",
+      "position": 5,
+      "previous_position": 5,
+      "change": 0,
+      "search_volume": 2900,
+      "traffic_pct": 1.69,
+      "page": "/blog/brewing-methods/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "how to make coffee",
+      "position": 26,
+      "previous_position": 26,
+      "change": 0,
+      "search_volume": 18100,
+      "traffic_pct": 2.2,
+      "page": "/blog/brewing-methods/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "french press ratio",
+      "position": 4,
+      "previous_position": 4,
+      "change": 0,
+      "search_volume": 1900,
+      "traffic_pct": 1.36,
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/french-press-guide/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "aeropress recipes",
+      "position": 9,
+      "previous_position": 9,
+      "change": 0,
+      "search_volume": 1600,
+      "traffic_pct": 0.53,
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/aeropress-recipes/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "kona coffee",
+      "position": 17,
+      "previous_position": 17,
+      "change": 0,
+      "search_volume": 4400,
+      "traffic_pct": 0.8,
+      "page": "/blog/coffee-beans/kona-coffee-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/kona-coffee-guide/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "coffee equipment",
+      "position": 10,
+      "previous_position": 10,
+      "change": 0,
+      "search_volume": 1900,
+      "traffic_pct": 0.57,
+      "page": "/blog/coffee-equipment/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "coffee scale",
+      "position": 2,
+      "previous_position": 2,
+      "change": 0,
+      "search_volume": 4400,
+      "traffic_pct": 6.11,
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-coffee-scales/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "gooseneck kettle",
+      "position": 7,
+      "previous_position": 7,
+      "change": 0,
+      "search_volume": 5400,
+      "traffic_pct": 2.28,
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/gooseneck-kettles/",
+      "flags": []
+    },
+    {
+      "market": "UK",
+      "keyword": "brewline",
+      "position": 1,
+      "previous_position": 1,
+      "change": 0,
+      "search_volume": 320,
+      "traffic_pct": 0.86,
+      "page": "/",
+      "url": "https://tommyrstx.github.io/autoseo/site/",
+      "flags": []
+    },
+    {
+      "market": "US",
+      "keyword": "how to make coffee",
+      "position": 30,
+      "previous_position": 30,
+      "change": 0,
+      "search_volume": 57920,
+      "traffic_pct": 4.04,
+      "page": "/blog/brewing-methods/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "pour over coffee",
+      "position": 6,
+      "previous_position": 6,
+      "change": 0,
+      "search_volume": 2640,
+      "traffic_pct": 3.84,
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/pour-over-guide/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "french press",
+      "position": 6,
+      "previous_position": 6,
+      "change": 0,
+      "search_volume": 5920,
+      "traffic_pct": 8.62,
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/french-press-guide/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "french press ratio",
+      "position": 7,
+      "previous_position": 7,
+      "change": 0,
+      "search_volume": 760,
+      "traffic_pct": 0.96,
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/french-press-guide/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "aeropress recipes",
+      "position": 12,
+      "previous_position": 12,
+      "change": 0,
+      "search_volume": 640,
+      "traffic_pct": 0.48,
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/aeropress-recipes/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "chemex",
+      "position": 26,
+      "previous_position": 26,
+      "change": 0,
+      "search_volume": 2160,
+      "traffic_pct": 0.78,
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/chemex-guide/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "siphon coffee",
+      "position": 6,
+      "previous_position": 6,
+      "change": 0,
+      "search_volume": 350,
+      "traffic_pct": 0.51,
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/siphon-brewing/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "how to store coffee beans",
+      "position": 6,
+      "previous_position": 6,
+      "change": 0,
+      "search_volume": 640,
+      "traffic_pct": 0.93,
+      "page": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/how-to-store-coffee-beans/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "coffee processing methods",
+      "position": 11,
+      "previous_position": 11,
+      "change": 0,
+      "search_volume": 240,
+      "traffic_pct": 0.2,
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/coffee-processing-methods/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "coffee scale",
+      "position": 5,
+      "previous_position": 5,
+      "change": 0,
+      "search_volume": 1760,
+      "traffic_pct": 3.05,
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-coffee-scales/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "coffee filters",
+      "position": 38,
+      "previous_position": 38,
+      "change": 0,
+      "search_volume": 1440,
+      "traffic_pct": 0.36,
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/coffee-filters-guide/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "coffee journal",
+      "position": 6,
+      "previous_position": 6,
+      "change": 0,
+      "search_volume": 400,
+      "traffic_pct": 0.58,
+      "page": "/",
+      "url": "https://tommyrstx.github.io/autoseo/site/",
+      "flags": []
+    },
+    {
+      "market": "DE",
+      "keyword": "brewline",
+      "position": 2,
+      "previous_position": 2,
+      "change": 0,
+      "search_volume": 130,
+      "traffic_pct": 0.54,
+      "page": "/",
+      "url": "https://tommyrstx.github.io/autoseo/site/",
+      "flags": []
+    }
+  ],
+  "issues": [
+    {
+      "id": "Dropped off page 1|UK|best coffee grinder",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "issue": "UK \"best coffee grinder\": Dropped off page 1 (5 to 24)"
+    },
+    {
+      "id": "Down|UK|best coffee grinder",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "issue": "UK \"best coffee grinder\": Down 19 (5 to 24)"
+    },
+    {
+      "id": "Entered page 1|UK|best coffee beans",
+      "page": "/blog/coffee-beans/",
+      "issue": "UK \"best coffee beans\": Entered page 1 (24 to 7)"
+    },
+    {
+      "id": "Up|UK|best coffee beans",
+      "page": "/blog/coffee-beans/",
+      "issue": "UK \"best coffee beans\": Up 17 (24 to 7)"
+    },
+    {
+      "id": "Dropped off page 1|UK|espresso machine for beginners",
+      "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "issue": "UK \"espresso machine for beginners\": Dropped off page 1 (7 to 23)"
+    },
+    {
+      "id": "Down|UK|espresso machine for beginners",
+      "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "issue": "UK \"espresso machine for beginners\": Down 16 (7 to 23)"
+    },
+    {
+      "id": "Dropped off page 1|DE|turkish coffee",
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "issue": "DE \"turkish coffee\": Dropped off page 1 (6 to 22)"
+    },
+    {
+      "id": "Down|DE|turkish coffee",
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "issue": "DE \"turkish coffee\": Down 16 (6 to 22)"
+    },
+    {
+      "id": "Entered page 1|DE|espresso at home",
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "issue": "DE \"espresso at home\": Entered page 1 (15 to 1)"
+    },
+    {
+      "id": "Up|DE|espresso at home",
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "issue": "DE \"espresso at home\": Up 14 (15 to 1)"
+    },
+    {
+      "id": "Dropped off page 1|US|turkish coffee",
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "issue": "US \"turkish coffee\": Dropped off page 1 (6 to 18)"
+    },
+    {
+      "id": "Down|US|turkish coffee",
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "issue": "US \"turkish coffee\": Down 12 (6 to 18)"
+    },
+    {
+      "id": "Dropped off page 1|UK|espresso at home",
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "issue": "UK \"espresso at home\": Dropped off page 1 (6 to 11)"
+    },
+    {
+      "id": "Down|UK|espresso at home",
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "issue": "UK \"espresso at home\": Down 5 (6 to 11)"
+    },
+    {
+      "id": "Down|UK|descale coffee machine",
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "issue": "UK \"descale coffee machine\": Down 10 (11 to 21)"
+    },
+    {
+      "id": "Up|DE|best coffee beans",
+      "page": "/blog/coffee-beans/",
+      "issue": "DE \"best coffee beans\": Up 10 (22 to 12)"
+    },
+    {
+      "id": "Up|UK|dark roast coffee",
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "issue": "UK \"dark roast coffee\": Up 9 (24 to 15)"
+    },
+    {
+      "id": "Down|UK|decaf coffee",
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "issue": "UK \"decaf coffee\": Down 8 (17 to 25)"
+    },
+    {
+      "id": "Up|US|kona coffee",
+      "page": "/blog/coffee-beans/kona-coffee-guide/",
+      "issue": "US \"kona coffee\": Up 6 (21 to 15)"
+    },
+    {
+      "id": "Up|DE|kona coffee",
+      "page": "/blog/coffee-beans/kona-coffee-guide/",
+      "issue": "DE \"kona coffee\": Up 6 (22 to 16)"
+    },
+    {
+      "id": "Down|DE|how to clean coffee maker",
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "issue": "DE \"how to clean coffee maker\": Down 6 (18 to 24)"
+    },
+    {
+      "id": "Up|US|best coffee beans",
+      "page": "/blog/coffee-beans/",
+      "issue": "US \"best coffee beans\": Up 5 (26 to 21)"
+    },
+    {
+      "id": "Up|US|dark roast coffee",
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "issue": "US \"dark roast coffee\": Up 5 (21 to 16)"
+    },
+    {
+      "id": "Up|US|decaf coffee",
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "issue": "US \"decaf coffee\": Up 5 (38 to 33)"
+    },
+    {
+      "id": "Entered page 1|DE|single origin coffee",
+      "page": "/blog/coffee-beans/single-origin-vs-blend/",
+      "issue": "DE \"single origin coffee\": Entered page 1 (14 to 10)"
+    },
+    {
+      "id": "Entered page 1|US|burr grinder",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "issue": "US \"burr grinder\": Entered page 1 (12 to 9)"
+    },
+    {
+      "id": "Entered page 1|UK|single origin coffee",
+      "page": "/blog/coffee-beans/single-origin-vs-blend/",
+      "issue": "UK \"single origin coffee\": Entered page 1 (11 to 9)"
+    },
+    {
+      "id": "Entered page 1|US|french press ratio",
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "issue": "US \"french press ratio\": Entered page 1 (12 to 10)"
+    },
+    {
+      "id": "Dropped off page 1|US|moka pot",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "issue": "US \"moka pot\": Dropped off page 1 (9 to 11)"
+    },
+    {
+      "id": "Entered page 1|US|siphon coffee",
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "issue": "US \"siphon coffee\": Entered page 1 (11 to 9)"
+    },
+    {
+      "id": "Dropped off page 1|US|coffee processing methods",
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "issue": "US \"coffee processing methods\": Dropped off page 1 (9 to 11)"
+    },
+    {
+      "id": "Dropped off page 1|DE|moka pot",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "issue": "DE \"moka pot\": Dropped off page 1 (10 to 12)"
+    },
+    {
+      "id": "Entered page 1|UK|burr grinder",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "issue": "UK \"burr grinder\": Entered page 1 (11 to 10)"
+    },
+    {
+      "id": "Dropped off page 1|US|v60 recipe",
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "issue": "US \"v60 recipe\": Dropped off page 1 (10 to 11)"
+    },
+    {
+      "id": "Entered page 1|DE|gooseneck kettle",
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "issue": "DE \"gooseneck kettle\": Entered page 1 (11 to 10)"
+    }
+  ],
+  "new_since_last_run": [],
+  "compared_with": null,
+  "markets": {
+    "UK": {
+      "avg_position": 10.8,
+      "top_3": 6,
+      "top_10": 25,
+      "top_20": 32,
+      "improved": 21,
+      "declined": 10,
+      "keywords": 40
+    },
+    "US": {
+      "avg_position": 16.9,
+      "top_3": 0,
+      "top_10": 9,
+      "top_20": 26,
+      "improved": 18,
+      "declined": 21,
+      "keywords": 40
+    },
+    "DE": {
+      "avg_position": 13.7,
+      "top_3": 3,
+      "top_10": 18,
+      "top_20": 30,
+      "improved": 16,
+      "declined": 12,
+      "keywords": 40
+    }
+  },
+  "trend": {
+    "UK": [
+      {
+        "week": "2026-W43",
+        "avg_position": 11.6,
+        "top_10": 22
+      },
+      {
+        "week": "2026-W44",
+        "avg_position": 11.8,
+        "top_10": 23
+      },
+      {
+        "week": "2026-W45",
+        "avg_position": 12.9,
+        "top_10": 18
+      },
+      {
+        "week": "2026-W46",
+        "avg_position": 12.3,
+        "top_10": 18
+      },
+      {
+        "week": "2026-W47",
+        "avg_position": 12.1,
+        "top_10": 19
+      },
+      {
+        "week": "2026-W48",
+        "avg_position": 11.0,
+        "top_10": 23
+      },
+      {
+        "week": "2026-W49",
+        "avg_position": 10.6,
+        "top_10": 25
+      },
+      {
+        "week": "2026-W50",
+        "avg_position": 10.8,
+        "top_10": 25
+      }
+    ],
+    "US": [
+      {
+        "week": "2026-W43",
+        "avg_position": 17.2,
+        "top_10": 8
+      },
+      {
+        "week": "2026-W44",
+        "avg_position": 16.8,
+        "top_10": 12
+      },
+      {
+        "week": "2026-W45",
+        "avg_position": 16.8,
+        "top_10": 8
+      },
+      {
+        "week": "2026-W46",
+        "avg_position": 17.8,
+        "top_10": 8
+      },
+      {
+        "week": "2026-W47",
+        "avg_position": 17.6,
+        "top_10": 10
+      },
+      {
+        "week": "2026-W48",
+        "avg_position": 16.2,
+        "top_10": 11
+      },
+      {
+        "week": "2026-W49",
+        "avg_position": 16.9,
+        "top_10": 10
+      },
+      {
+        "week": "2026-W50",
+        "avg_position": 16.9,
+        "top_10": 9
+      }
+    ],
+    "DE": [
+      {
+        "week": "2026-W43",
+        "avg_position": 13.5,
+        "top_10": 16
+      },
+      {
+        "week": "2026-W44",
+        "avg_position": 13.4,
+        "top_10": 16
+      },
+      {
+        "week": "2026-W45",
+        "avg_position": 13.8,
+        "top_10": 21
+      },
+      {
+        "week": "2026-W46",
+        "avg_position": 13.8,
+        "top_10": 19
+      },
+      {
+        "week": "2026-W47",
+        "avg_position": 13.4,
+        "top_10": 19
+      },
+      {
+        "week": "2026-W48",
+        "avg_position": 13.4,
+        "top_10": 20
+      },
+      {
+        "week": "2026-W49",
+        "avg_position": 13.9,
+        "top_10": 17
+      },
+      {
+        "week": "2026-W50",
+        "avg_position": 13.7,
+        "top_10": 18
+      }
+    ]
+  },
+  "weeks": {
+    "UK": {
+      "this_week": "2026-W50",
+      "last_week": "2026-W49"
+    },
+    "US": {
+      "this_week": "2026-W50",
+      "last_week": "2026-W49"
+    },
+    "DE": {
+      "this_week": "2026-W50",
+      "last_week": "2026-W49"
+    }
+  }
+}

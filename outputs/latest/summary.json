@@ -1,0 +1,59 @@
+{
+  "run_at": "2026-12-12T02:04:54Z",
+  "duration_seconds": 20,
+  "run_url": "https://github.com/tommyrstx/autoseo/actions/runs/48916838635",
+  "actions_url": "https://github.com/tommyrstx/autoseo/actions",
+  "repo_url": "https://github.com/tommyrstx/autoseo",
+  "dashboard_url": "https://tommyrstx.github.io/autoseo/",
+  "site_url": "https://tommyrstx.github.io/autoseo/site/",
+  "modules": [
+    {
+      "module": "rank_tracker",
+      "title": "Rank tracker",
+      "status": "ok",
+      "headline": "Week 2026-W50: 9 keywords entered page 1, 9 dropped off, 17 moved 5+ places across 3 markets",
+      "new_count": 0,
+      "first_run": true
+    },
+    {
+      "module": "cannibalisation",
+      "title": "Cannibalisation",
+      "status": "critical",
+      "headline": "3 queries split across more than one page (1 high, 1 medium, 1 low)",
+      "new_count": 0,
+      "first_run": true
+    },
+    {
+      "module": "sitemap_health",
+      "title": "Sitemap health",
+      "status": "critical",
+      "headline": "2 errors and 9 warnings across 34 sitemap URLs",
+      "new_count": 0,
+      "first_run": true
+    },
+    {
+      "module": "content_decay",
+      "title": "Content decay",
+      "status": "critical",
+      "headline": "4 pages lost more than 20% of clicks (2 decaying, 2 declining), 3 growing",
+      "new_count": 0,
+      "first_run": true
+    },
+    {
+      "module": "cluster_map",
+      "title": "Cluster map",
+      "status": "critical",
+      "headline": "4 missing pillar links, 1 orphan page, 1 possible wrong cluster",
+      "new_count": 0,
+      "first_run": true
+    },
+    {
+      "module": "schema_checker",
+      "title": "Schema checker",
+      "status": "critical",
+      "headline": "6 of 32 pages have schema problems (5 missing types, 1 invalid, 1 incomplete)",
+      "new_count": 0,
+      "first_run": true
+    }
+  ]
+}

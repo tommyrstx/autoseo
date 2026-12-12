@@ -1,0 +1,991 @@
+{
+  "module": "schema_checker",
+  "run_at": "2026-12-12T02:04:54Z",
+  "status": "critical",
+  "headline": "6 of 32 pages have schema problems (5 missing types, 1 invalid, 1 incomplete)",
+  "kpis": [
+    {
+      "label": "Pages checked",
+      "value": 32
+    },
+    {
+      "label": "Pages valid",
+      "value": 26
+    },
+    {
+      "label": "Missing types",
+      "value": 5
+    },
+    {
+      "label": "Invalid JSON-LD",
+      "value": 1
+    },
+    {
+      "label": "Incomplete schema",
+      "value": 1
+    }
+  ],
+  "rows": [
+    {
+      "page": "/",
+      "url": "https://tommyrstx.github.io/autoseo/site/",
+      "page_type": "home",
+      "found_types": [
+        "Organization",
+        "WebSite"
+      ],
+      "expected_types": [
+        "Organization",
+        "WebSite"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "ok",
+        "WebSite": "ok",
+        "BlogPosting/Article": "n/a",
+        "BreadcrumbList": "n/a",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/about/",
+      "url": "https://tommyrstx.github.io/autoseo/site/about/",
+      "page_type": "other",
+      "found_types": [],
+      "expected_types": [],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "n/a",
+        "BreadcrumbList": "n/a",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/contact/",
+      "url": "https://tommyrstx.github.io/autoseo/site/contact/",
+      "page_type": "other",
+      "found_types": [],
+      "expected_types": [],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "n/a",
+        "BreadcrumbList": "n/a",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/brewing-methods/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/",
+      "page_type": "post",
+      "found_types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-beans/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/",
+      "page_type": "post",
+      "found_types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-equipment/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/",
+      "page_type": "post",
+      "found_types": [
+        "Article",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/pour-over-guide/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "VideoObject"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList",
+        "VideoObject"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "ok",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/french-press-guide/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "ok"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/aeropress-recipes/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList",
+        "VideoObject"
+      ],
+      "missing_types": [
+        "VideoObject"
+      ],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "error",
+      "fix": "Add VideoObject schema (snippet below).",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "missing",
+        "FAQPage": "n/a"
+      },
+      "snippets": {
+        "VideoObject": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"VideoObject\",\n  \"name\": \"AeroPress recipes video\",\n  \"description\": \"Five AeroPress recipes we brew every week, from a quick daily cup to an inverted method for a stronger, sweeter coffee.\",\n  \"thumbnailUrl\": \"THUMBNAIL URL\",\n  \"uploadDate\": \"2025-04-23\",\n  \"embedUrl\": \"https://www.youtube-nocookie.com/embed/brewline-demo\"\n}\n</script>"
+      }
+    },
+    {
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/espresso-at-home/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/moka-pot-guide/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/chemex-guide/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/turkish-coffee/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/siphon-brewing/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/arabica-vs-robusta/",
+      "page_type": "post",
+      "found_types": [
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [
+        "BlogPosting/Article"
+      ],
+      "missing_properties": {},
+      "invalid_json": true,
+      "json_errors": [
+        "Expecting property name enclosed in double quotes (line 19)"
+      ],
+      "status": "error",
+      "fix": "Fix invalid JSON-LD: Expecting property name enclosed in double quotes (line 19). Google ignores the whole block. Add BlogPosting/Article schema (snippet below).",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "missing",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {
+        "BlogPosting/Article": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BlogPosting\",\n  \"headline\": \"Arabica vs robusta\",\n  \"datePublished\": \"2025-06-04\",\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"AUTHOR NAME\"\n  },\n  \"image\": \"IMAGE URL\",\n  \"mainEntityOfPage\": \"https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/arabica-vs-robusta/\"\n}\n</script>"
+      }
+    },
+    {
+      "page": "/blog/coffee-beans/single-origin-vs-blend/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/single-origin-vs-blend/",
+      "page_type": "post",
+      "found_types": [
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [
+        "BlogPosting/Article"
+      ],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "error",
+      "fix": "Add BlogPosting/Article schema (snippet below).",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "missing",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {
+        "BlogPosting/Article": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BlogPosting\",\n  \"headline\": \"Single origin vs blend coffee\",\n  \"datePublished\": \"2025-06-11\",\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"AUTHOR NAME\"\n  },\n  \"image\": \"IMAGE URL\",\n  \"mainEntityOfPage\": \"https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/single-origin-vs-blend/\"\n}\n</script>"
+      }
+    },
+    {
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/light-vs-dark-roast/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/ethiopian-coffee-guide/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {
+        "BlogPosting": [
+          "datePublished",
+          "author"
+        ]
+      },
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "warning",
+      "fix": "Add datePublished, author to the BlogPosting schema.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "incomplete",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-beans/colombian-coffee-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/colombian-coffee-guide/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/how-to-store-coffee-beans/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/decaf-explained/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/coffee-processing-methods/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-burr-grinders/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList",
+        "FAQPage"
+      ],
+      "missing_types": [
+        "FAQPage"
+      ],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "error",
+      "fix": "Add FAQPage schema (snippet below).",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "missing"
+      },
+      "snippets": {
+        "FAQPage": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Are burr grinders better than blade grinders?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Yes. Burrs give an even grind, which means a more even extraction.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Flat or conical burrs?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Both work well at home. Conical burrs are usually cheaper and quieter.\"\n      }\n    }\n  ]\n}\n</script>"
+      }
+    },
+    {
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-coffee-scales/",
+      "page_type": "post",
+      "found_types": [
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [
+        "BlogPosting/Article"
+      ],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "error",
+      "fix": "Add BlogPosting/Article schema (snippet below).",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "missing",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {
+        "BlogPosting/Article": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BlogPosting\",\n  \"headline\": \"Best coffee scales\",\n  \"datePublished\": \"2025-08-13\",\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"AUTHOR NAME\"\n  },\n  \"image\": \"IMAGE URL\",\n  \"mainEntityOfPage\": \"https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-coffee-scales/\"\n}\n</script>"
+      }
+    },
+    {
+      "page": "/blog/coffee-equipment/french-press-buying-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/french-press-buying-guide/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cold-brew-makers/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/gooseneck-kettles/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/milk-frothers/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/coffee-filters-guide/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    },
+    {
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "page_type": "post",
+      "found_types": [
+        "BlogPosting",
+        "BreadcrumbList"
+      ],
+      "expected_types": [
+        "BlogPosting/Article",
+        "BreadcrumbList"
+      ],
+      "missing_types": [],
+      "missing_properties": {},
+      "invalid_json": false,
+      "json_errors": [],
+      "status": "ok",
+      "fix": "Nothing to fix.",
+      "matrix": {
+        "Organization": "n/a",
+        "WebSite": "n/a",
+        "BlogPosting/Article": "ok",
+        "BreadcrumbList": "ok",
+        "VideoObject": "n/a",
+        "FAQPage": "n/a"
+      },
+      "snippets": {}
+    }
+  ],
+  "issues": [
+    {
+      "id": "missing_type:VideoObject|/blog/brewing-methods/aeropress-recipes/",
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "issue": "Missing VideoObject"
+    },
+    {
+      "id": "invalid_json|/blog/coffee-beans/arabica-vs-robusta/",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "issue": "Invalid JSON-LD"
+    },
+    {
+      "id": "missing_type:BlogPosting/Article|/blog/coffee-beans/arabica-vs-robusta/",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "issue": "Missing BlogPosting/Article"
+    },
+    {
+      "id": "missing_type:BlogPosting/Article|/blog/coffee-beans/single-origin-vs-blend/",
+      "page": "/blog/coffee-beans/single-origin-vs-blend/",
+      "issue": "Missing BlogPosting/Article"
+    },
+    {
+      "id": "missing_props:BlogPosting|/blog/coffee-beans/ethiopian-coffee-guide/",
+      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "issue": "BlogPosting missing datePublished, author"
+    },
+    {
+      "id": "missing_type:FAQPage|/blog/coffee-equipment/best-burr-grinders/",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "issue": "Missing FAQPage"
+    },
+    {
+      "id": "missing_type:BlogPosting/Article|/blog/coffee-equipment/best-coffee-scales/",
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "issue": "Missing BlogPosting/Article"
+    }
+  ],
+  "new_since_last_run": [],
+  "compared_with": null,
+  "matrix_columns": [
+    "Organization",
+    "WebSite",
+    "BlogPosting/Article",
+    "BreadcrumbList",
+    "VideoObject",
+    "FAQPage"
+  ]
+}

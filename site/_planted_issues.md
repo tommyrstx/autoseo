@@ -33,4 +33,5 @@ Paths are relative to the site root (`https://tommyrstx.github.io/autoseo/site/`
 ## Side effects to expect
 
 - The orphan page (#9) is also reported as "pillar does not link to spoke", because nothing links to it.
+- The broken JSON-LD page (#17) is also reported as "missing BlogPosting": Google ignores an invalid block completely, so the schema is effectively not there.
 - Links in the header, footer and breadcrumb do not count as cluster links. Only links inside the article body do. Otherwise every spoke would "link to its pillar" through the breadcrumb.

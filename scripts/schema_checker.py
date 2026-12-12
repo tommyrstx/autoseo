@@ -149,11 +149,15 @@ def snippet(kind, url, soup, lastmod):
 # ---------------------------------------------------------------------------
 
 def check_page(url, lastmod):
+    """Fetch one page and analyse it. Skips 404s and redirect pages."""
     page = crawler.fetch(url)
     if not crawler.is_ok_page(page):
         return None
-    soup = page["soup"]
+    return analyse_page(url, page["soup"], lastmod)
 
+
+def analyse_page(url, soup, lastmod=None):
+    """All the schema logic for one page. Takes parsed HTML, so tests can feed it any HTML."""
     blocks = crawler.jsonld_blocks(soup)
     invalid = [b["error"] for b in blocks if b["error"]]
     objects = [o for b in blocks if b["data"] is not None for o in flatten(b["data"])]

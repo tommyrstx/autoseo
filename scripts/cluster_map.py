@@ -161,7 +161,7 @@ def analyse(pages, depth, sitemap_urls, plan):
                 page_issues.append(issue("wrong_cluster", spoke,
                                          f"Possible wrong cluster: {top_votes} of {len(targets)} links go to "
                                          f"\"{top_cluster}\"",
-                                         f"Move it under {short_path(pillar_of[top_cluster])}, or rewrite its links "
+                                         f"Move {short_path(spoke)} under {short_path(pillar_of[top_cluster])}, or rewrite its links "
                                          f"to support \"{c['name']}\""))
             if not orphan and inbound_all[spoke] <= SETTINGS["weak_inbound_links"]:
                 page_issues.append(issue("weak_inbound", spoke,

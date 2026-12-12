@@ -11,6 +11,7 @@ site:
 
 dashboard:
   url: "https://tommyrstx.github.io/autoseo/"
+  repo_url: "https://github.com/tommyrstx/autoseo"
 
 crawler:
   user_agent: "SEOAutomationHub/1.0"

@@ -24,6 +24,26 @@ def add_to_job_summary(markdown):
         print(markdown)
 
 
+STATUS_ICON = {"ok": "🟢 OK", "warning": "🟠 Warning", "critical": "🔴 Critical", "failed": "⚫ Failed"}
+
+
+def summary_markdown(summary):
+    """The results table at the top of the GitHub Actions run page."""
+    lines = [
+        "## SEO Automation Hub: weekly run",
+        "",
+        f"Run at {summary['run_at']} in {summary['duration_seconds']}s. "
+        f"[Open the dashboard]({summary['dashboard_url']})",
+        "",
+        "| Module | Status | Headline | New since last run |",
+        "|---|---|---|---|",
+    ]
+    for m in summary["modules"]:
+        new = "first run" if m["first_run"] else m["new_count"]
+        lines.append(f"| {m['title']} | {STATUS_ICON.get(m['status'], m['status'])} | {m['headline']} | {new} |")
+    return "\n".join(lines)
+
+
 def send_slack(text):
     """Post a short message to Slack. Returns True if sent."""
     webhook = os.environ.get(CONFIG["notify"]["slack_env_var"])

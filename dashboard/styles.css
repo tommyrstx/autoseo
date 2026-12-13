@@ -169,3 +169,7 @@ pre.snippet { background: #0a101c; border: 1px solid var(--border); border-radiu
 .chart-box { position: relative; }
 .foot { text-align: center; color: var(--muted); font-size: 0.78rem; padding: 18px; }
 .error { color: var(--critical); }
+
+/* Claude's weekly report */
+.ai-card { border-left: 3px solid var(--accent); }
+.ai-text { white-space: pre-wrap; line-height: 1.55; }

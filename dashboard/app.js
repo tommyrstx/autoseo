@@ -668,6 +668,18 @@ function showTab(id) {
     history.replaceState(null, "", `#${mod.id}`);
 }
 
+/** Claude's report is Slack-formatted: turn *bold* into <b>, keep line breaks. Text only, never HTML. */
+function aiCard(ai) {
+    const body = h("div", { class: "ai-text" });
+    ai.report.split(/(\*[^*\n]+\*)/).forEach((part) => {
+        body.append(/^\*[^*]+\*$/.test(part) ? h("b", {}, part.slice(1, -1)) : document.createTextNode(part));
+    });
+    return h("section", { class: "card ai-card" },
+        h("div", { class: "panel-head" }, h("h3", {}, "Claude's weekly report"),
+            h("span", { class: "muted" }, `Written by ${ai.model} from this run's results`)),
+        body);
+}
+
 async function loadJson(name) {
     const r = await fetch(`${DATA}${name}.json`, { cache: "no-store" });
     if (!r.ok) throw new Error(`${name}.json: HTTP ${r.status}`);
@@ -695,6 +707,10 @@ async function init() {
             summary.run_url ? "View this run on GitHub Actions" : "GitHub Actions"),
         h("a", { href: summary.site_url, target: "_blank", rel: "noopener" }, "Demo site"),
         h("a", { href: summary.repo_url, target: "_blank", rel: "noopener" }, "Code"));
+
+    // Claude's weekly report (only when the optional AI step has run)
+    const ai = await loadJson("ai_report").catch(() => null);
+    if (ai && ai.report) document.getElementById("overview").before(aiCard(ai));
 
     const overview = document.getElementById("overview");
     const tabs = document.getElementById("tabs");

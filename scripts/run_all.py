@@ -86,7 +86,8 @@ def main():
     decay = dict((n, r) for n, _, r in results)["content_decay"]
     if decay["status"] != "failed":
         notify.add_to_job_summary(decay["alert_markdown"])
-        if decay["status"] in ("warning", "critical"):
+        # Without Claude, Slack gets the plain decay alert. With Claude, its weekly report covers it.
+        if decay["status"] in ("warning", "critical") and not os.environ.get("ANTHROPIC_API_KEY"):
             notify.send_slack(content_decay.slack_text(decay["rows"]))
 
     failed = [s["title"] for s in summary["modules"] if s["status"] == "failed"]

@@ -90,7 +90,17 @@ jobs:
       - name: Run all six automations
         id: run
         continue-on-error: true   # still save and publish results if one module crashes
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/run_all.py
+
+      - name: Claude writes the weekly report
+        continue-on-error: true   # an AI hiccup must never block the results
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/claude_report.py
 
       - name: Check every planted issue was caught
         continue-on-error: true

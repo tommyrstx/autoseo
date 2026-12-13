@@ -63,3 +63,9 @@ schema_checker:
 notify:
   # Slack is optional. Add a repo secret called SLACK_WEBHOOK_URL to switch it on.
   slack_env_var: "SLACK_WEBHOOK_URL"
+
+claude_report:
+  # Optional AI analyst step. Needs the ANTHROPIC_API_KEY secret; skips quietly without it.
+  model: "claude-opus-5-5"
+  effort: "medium"          # low | medium | high: how hard Claude thinks (and how many tokens it uses)
+  max_issues_per_module: 15 # keeps the request small

@@ -1,6 +1,6 @@
 {
   "module": "cannibalisation",
-  "run_at": "2026-12-12T02:10:52Z",
+  "run_at": "2026-12-13T11:26:48Z",
   "status": "critical",
   "headline": "3 queries split across more than one page (1 high, 1 medium, 1 low)",
   "kpis": [
@@ -129,5 +129,5 @@
     }
   ],
   "new_since_last_run": [],
-  "compared_with": null
+  "compared_with": "2026-12-12T02:10:52Z"
 }

@@ -1,6 +1,6 @@
 {
   "module": "rank_tracker",
-  "run_at": "2026-12-12T02:10:52Z",
+  "run_at": "2026-12-13T11:26:47Z",
   "status": "ok",
   "headline": "Week 2026-W50: 9 keywords entered page 1, 9 dropped off, 17 moved 5+ places across 3 markets",
   "kpis": [
@@ -1712,7 +1712,7 @@
     }
   ],
   "new_since_last_run": [],
-  "compared_with": null,
+  "compared_with": "2026-12-12T02:10:52Z",
   "markets": {
     "UK": {
       "avg_position": 10.8,

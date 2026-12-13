@@ -1,0 +1,1402 @@
+{
+  "module": "cluster_map",
+  "run_at": "2026-12-13T11:27:05Z",
+  "status": "critical",
+  "headline": "4 missing pillar links, 1 orphan page, 1 possible wrong cluster",
+  "kpis": [
+    {
+      "label": "Pages crawled",
+      "value": 32
+    },
+    {
+      "label": "Clusters",
+      "value": 3
+    },
+    {
+      "label": "Pillar links in place",
+      "value": "48/52"
+    },
+    {
+      "label": "Missing pillar links",
+      "value": 4
+    },
+    {
+      "label": "Orphan pages",
+      "value": 1
+    },
+    {
+      "label": "Possible wrong cluster",
+      "value": 1
+    },
+    {
+      "label": "Max crawl depth",
+      "value": 3
+    }
+  ],
+  "rows": [
+    {
+      "cluster": "Coffee brewing methods",
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "title": "Pour over coffee guide",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 4,
+      "crawl_depth": 1,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee brewing methods",
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "title": "How to use a French press",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee brewing methods",
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "title": "How to make cold brew coffee",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee brewing methods",
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "title": "AeroPress recipes",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee brewing methods",
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "title": "How to make espresso at home",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 0,
+      "cross_cluster_links": 4,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "wrong-cluster",
+      "issues": [
+        "Possible wrong cluster: 4 of 5 links go to \"Coffee equipment guide\""
+      ],
+      "suggestions": [
+        "Move /blog/brewing-methods/espresso-at-home/ under /blog/coffee-equipment/, or rewrite its links to support \"Coffee brewing methods\""
+      ]
+    },
+    {
+      "cluster": "Coffee brewing methods",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "title": "Moka pot guide",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": false,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 2,
+      "crawl_depth": 2,
+      "status": "one-way",
+      "issues": [
+        "Spoke does not link back to its pillar"
+      ],
+      "suggestions": [
+        "Add a link from /blog/brewing-methods/moka-pot-guide/ to /blog/brewing-methods/ with the anchor \"Coffee brewing methods\""
+      ]
+    },
+    {
+      "cluster": "Coffee brewing methods",
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "title": "Chemex brewing guide",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 2,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee brewing methods",
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "title": "How to make Turkish coffee",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee brewing methods",
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "title": "Siphon coffee brewing",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee beans explained",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "title": "Arabica vs robusta",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 4,
+      "crawl_depth": 1,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee beans explained",
+      "page": "/blog/coffee-beans/single-origin-vs-blend/",
+      "title": "Single origin vs blend coffee",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee beans explained",
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "title": "Light vs dark roast coffee",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": false,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "one-way",
+      "issues": [
+        "Spoke does not link back to its pillar"
+      ],
+      "suggestions": [
+        "Add a link from /blog/coffee-beans/light-vs-dark-roast/ to /blog/coffee-beans/ with the anchor \"Coffee beans explained\""
+      ]
+    },
+    {
+      "cluster": "Coffee beans explained",
+      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "title": "Ethiopian coffee guide",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee beans explained",
+      "page": "/blog/coffee-beans/colombian-coffee-guide/",
+      "title": "Colombian coffee guide",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee beans explained",
+      "page": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "title": "How to store coffee beans",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee beans explained",
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "title": "Decaf coffee explained",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee beans explained",
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "title": "Coffee processing methods",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee equipment guide",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "title": "Best burr grinders",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 6,
+      "crawl_depth": 1,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee equipment guide",
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "title": "Best coffee scales",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 5,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee equipment guide",
+      "page": "/blog/coffee-equipment/french-press-buying-guide/",
+      "title": "French press buying guide",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee equipment guide",
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "title": "Best cold brew makers",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee equipment guide",
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "title": "Gooseneck kettles",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee equipment guide",
+      "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "title": "Espresso machines for beginners",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 4,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee equipment guide",
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "title": "Milk frothers",
+      "pillar_links_to_spoke": true,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 3,
+      "crawl_depth": 2,
+      "status": "healthy",
+      "issues": [],
+      "suggestions": []
+    },
+    {
+      "cluster": "Coffee equipment guide",
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "title": "Coffee filters guide",
+      "pillar_links_to_spoke": false,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 0,
+      "crawl_depth": null,
+      "status": "orphan",
+      "issues": [
+        "Orphan page: no internal links point to it",
+        "Pillar does not link to this spoke"
+      ],
+      "suggestions": [
+        "Add a link from /blog/coffee-equipment/ to /blog/coffee-equipment/coffee-filters-guide/ with the anchor \"Coffee filters guide\"",
+        "Add a link from /blog/coffee-equipment/ to /blog/coffee-equipment/coffee-filters-guide/ with the anchor \"Coffee filters guide\""
+      ]
+    },
+    {
+      "cluster": "Coffee equipment guide",
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "title": "How to clean your coffee kit",
+      "pillar_links_to_spoke": false,
+      "spoke_links_to_pillar": true,
+      "sibling_links_out": 2,
+      "cross_cluster_links": 0,
+      "inbound_links": 2,
+      "crawl_depth": 3,
+      "status": "one-way",
+      "issues": [
+        "Pillar does not link to this spoke"
+      ],
+      "suggestions": [
+        "Add a link from /blog/coffee-equipment/ to /blog/coffee-equipment/cleaning-your-coffee-kit/ with the anchor \"How to clean your coffee kit\""
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "wrong_cluster|/blog/brewing-methods/espresso-at-home/",
+      "type": "wrong_cluster",
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "issue": "Possible wrong cluster: 4 of 5 links go to \"Coffee equipment guide\"",
+      "suggestion": "Move /blog/brewing-methods/espresso-at-home/ under /blog/coffee-equipment/, or rewrite its links to support \"Coffee brewing methods\""
+    },
+    {
+      "id": "spoke_missing_link|/blog/brewing-methods/moka-pot-guide/",
+      "type": "spoke_missing_link",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "issue": "Spoke does not link back to its pillar",
+      "suggestion": "Add a link from /blog/brewing-methods/moka-pot-guide/ to /blog/brewing-methods/ with the anchor \"Coffee brewing methods\""
+    },
+    {
+      "id": "spoke_missing_link|/blog/coffee-beans/light-vs-dark-roast/",
+      "type": "spoke_missing_link",
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "issue": "Spoke does not link back to its pillar",
+      "suggestion": "Add a link from /blog/coffee-beans/light-vs-dark-roast/ to /blog/coffee-beans/ with the anchor \"Coffee beans explained\""
+    },
+    {
+      "id": "orphan|/blog/coffee-equipment/coffee-filters-guide/",
+      "type": "orphan",
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "issue": "Orphan page: no internal links point to it",
+      "suggestion": "Add a link from /blog/coffee-equipment/ to /blog/coffee-equipment/coffee-filters-guide/ with the anchor \"Coffee filters guide\""
+    },
+    {
+      "id": "pillar_missing_link|/blog/coffee-equipment/coffee-filters-guide/",
+      "type": "pillar_missing_link",
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "issue": "Pillar does not link to this spoke",
+      "suggestion": "Add a link from /blog/coffee-equipment/ to /blog/coffee-equipment/coffee-filters-guide/ with the anchor \"Coffee filters guide\""
+    },
+    {
+      "id": "pillar_missing_link|/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "type": "pillar_missing_link",
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "issue": "Pillar does not link to this spoke",
+      "suggestion": "Add a link from /blog/coffee-equipment/ to /blog/coffee-equipment/cleaning-your-coffee-kit/ with the anchor \"How to clean your coffee kit\""
+    }
+  ],
+  "new_since_last_run": [],
+  "compared_with": "2026-12-12T02:11:11Z",
+  "tree": {
+    "name": "Brewline Coffee Journal",
+    "url": "/",
+    "status": "root",
+    "children": [
+      {
+        "name": "Coffee brewing methods",
+        "url": "/blog/brewing-methods/",
+        "status": "needs work",
+        "children": [
+          {
+            "name": "Pour over coffee guide",
+            "url": "/blog/brewing-methods/pour-over-guide/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "How to use a French press",
+            "url": "/blog/brewing-methods/french-press-guide/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "How to make cold brew coffee",
+            "url": "/blog/brewing-methods/cold-brew-guide/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "AeroPress recipes",
+            "url": "/blog/brewing-methods/aeropress-recipes/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "How to make espresso at home",
+            "url": "/blog/brewing-methods/espresso-at-home/",
+            "status": "wrong-cluster",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "Moka pot guide",
+            "url": "/blog/brewing-methods/moka-pot-guide/",
+            "status": "one-way",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": false
+          },
+          {
+            "name": "Chemex brewing guide",
+            "url": "/blog/brewing-methods/chemex-guide/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "How to make Turkish coffee",
+            "url": "/blog/brewing-methods/turkish-coffee/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "Siphon coffee brewing",
+            "url": "/blog/brewing-methods/siphon-brewing/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          }
+        ]
+      },
+      {
+        "name": "Coffee beans explained",
+        "url": "/blog/coffee-beans/",
+        "status": "needs work",
+        "children": [
+          {
+            "name": "Arabica vs robusta",
+            "url": "/blog/coffee-beans/arabica-vs-robusta/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "Single origin vs blend coffee",
+            "url": "/blog/coffee-beans/single-origin-vs-blend/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "Light vs dark roast coffee",
+            "url": "/blog/coffee-beans/light-vs-dark-roast/",
+            "status": "one-way",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": false
+          },
+          {
+            "name": "Ethiopian coffee guide",
+            "url": "/blog/coffee-beans/ethiopian-coffee-guide/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "Colombian coffee guide",
+            "url": "/blog/coffee-beans/colombian-coffee-guide/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "How to store coffee beans",
+            "url": "/blog/coffee-beans/how-to-store-coffee-beans/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "Decaf coffee explained",
+            "url": "/blog/coffee-beans/decaf-explained/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "Coffee processing methods",
+            "url": "/blog/coffee-beans/coffee-processing-methods/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          }
+        ]
+      },
+      {
+        "name": "Coffee equipment guide",
+        "url": "/blog/coffee-equipment/",
+        "status": "needs work",
+        "children": [
+          {
+            "name": "Best burr grinders",
+            "url": "/blog/coffee-equipment/best-burr-grinders/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "Best coffee scales",
+            "url": "/blog/coffee-equipment/best-coffee-scales/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "French press buying guide",
+            "url": "/blog/coffee-equipment/french-press-buying-guide/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "Best cold brew makers",
+            "url": "/blog/coffee-equipment/cold-brew-makers/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "Gooseneck kettles",
+            "url": "/blog/coffee-equipment/gooseneck-kettles/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "Espresso machines for beginners",
+            "url": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "Milk frothers",
+            "url": "/blog/coffee-equipment/milk-frothers/",
+            "status": "healthy",
+            "pillar_to_spoke": true,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "Coffee filters guide",
+            "url": "/blog/coffee-equipment/coffee-filters-guide/",
+            "status": "orphan",
+            "pillar_to_spoke": false,
+            "spoke_to_pillar": true
+          },
+          {
+            "name": "How to clean your coffee kit",
+            "url": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+            "status": "one-way",
+            "pillar_to_spoke": false,
+            "spoke_to_pillar": true
+          }
+        ]
+      }
+    ]
+  },
+  "edges": [
+    {
+      "from": "/",
+      "to": "/blog/brewing-methods/",
+      "anchor": "Coffee brewing methods",
+      "cross_cluster": true
+    },
+    {
+      "from": "/",
+      "to": "/blog/coffee-beans/",
+      "anchor": "Coffee beans explained",
+      "cross_cluster": true
+    },
+    {
+      "from": "/",
+      "to": "/blog/coffee-equipment/",
+      "anchor": "Coffee equipment guide",
+      "cross_cluster": true
+    },
+    {
+      "from": "/",
+      "to": "/blog/brewing-methods/pour-over-guide/",
+      "anchor": "Pour over coffee guide",
+      "cross_cluster": true
+    },
+    {
+      "from": "/",
+      "to": "/blog/coffee-beans/arabica-vs-robusta/",
+      "anchor": "Arabica vs robusta",
+      "cross_cluster": true
+    },
+    {
+      "from": "/",
+      "to": "/blog/coffee-equipment/best-burr-grinders/",
+      "anchor": "Best burr grinders",
+      "cross_cluster": true
+    },
+    {
+      "from": "/blog/brewing-methods/",
+      "to": "/blog/brewing-methods/pour-over-guide/",
+      "anchor": "Pour over coffee guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/",
+      "to": "/blog/brewing-methods/french-press-guide/",
+      "anchor": "How to use a French press",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/",
+      "to": "/blog/brewing-methods/cold-brew-guide/",
+      "anchor": "How to make cold brew coffee",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/",
+      "to": "/blog/brewing-methods/aeropress-recipes/",
+      "anchor": "AeroPress recipes",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/",
+      "to": "/blog/brewing-methods/espresso-at-home/",
+      "anchor": "How to make espresso at home",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/",
+      "to": "/blog/brewing-methods/moka-pot-guide/",
+      "anchor": "Moka pot guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/",
+      "to": "/blog/brewing-methods/chemex-guide/",
+      "anchor": "Chemex brewing guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/",
+      "to": "/blog/brewing-methods/turkish-coffee/",
+      "anchor": "How to make Turkish coffee",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/",
+      "to": "/blog/brewing-methods/siphon-brewing/",
+      "anchor": "Siphon coffee brewing",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/",
+      "to": "/blog/coffee-beans/",
+      "anchor": "Coffee beans explained",
+      "cross_cluster": true
+    },
+    {
+      "from": "/blog/brewing-methods/",
+      "to": "/blog/coffee-equipment/",
+      "anchor": "Coffee equipment guide",
+      "cross_cluster": true
+    },
+    {
+      "from": "/blog/coffee-beans/",
+      "to": "/blog/coffee-beans/arabica-vs-robusta/",
+      "anchor": "Arabica vs robusta",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/",
+      "to": "/blog/coffee-beans/single-origin-vs-blend/",
+      "anchor": "Single origin vs blend coffee",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/",
+      "to": "/blog/coffee-beans/light-vs-dark-roast/",
+      "anchor": "Light vs dark roast coffee",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/",
+      "to": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "anchor": "Ethiopian coffee guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/",
+      "to": "/blog/coffee-beans/colombian-coffee-guide/",
+      "anchor": "Colombian coffee guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/",
+      "to": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "anchor": "How to store coffee beans",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/",
+      "to": "/blog/coffee-beans/decaf-explained/",
+      "anchor": "Decaf coffee explained",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/",
+      "to": "/blog/coffee-beans/coffee-processing-methods/",
+      "anchor": "Coffee processing methods",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/",
+      "to": "/blog/brewing-methods/",
+      "anchor": "Coffee brewing methods",
+      "cross_cluster": true
+    },
+    {
+      "from": "/blog/coffee-beans/",
+      "to": "/blog/coffee-equipment/",
+      "anchor": "Coffee equipment guide",
+      "cross_cluster": true
+    },
+    {
+      "from": "/blog/coffee-equipment/",
+      "to": "/blog/coffee-equipment/best-burr-grinders/",
+      "anchor": "Best burr grinders",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/",
+      "to": "/blog/coffee-equipment/best-coffee-scales/",
+      "anchor": "Best coffee scales",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/",
+      "to": "/blog/coffee-equipment/french-press-buying-guide/",
+      "anchor": "French press buying guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/",
+      "to": "/blog/coffee-equipment/cold-brew-makers/",
+      "anchor": "Best cold brew makers",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/",
+      "to": "/blog/coffee-equipment/gooseneck-kettles/",
+      "anchor": "Gooseneck kettles",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/",
+      "to": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "anchor": "Espresso machines for beginners",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/",
+      "to": "/blog/coffee-equipment/milk-frothers/",
+      "anchor": "Milk frothers",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/",
+      "to": "/blog/brewing-methods/",
+      "anchor": "Coffee brewing methods",
+      "cross_cluster": true
+    },
+    {
+      "from": "/blog/coffee-equipment/",
+      "to": "/blog/coffee-beans/",
+      "anchor": "Coffee beans explained",
+      "cross_cluster": true
+    },
+    {
+      "from": "/blog/brewing-methods/pour-over-guide/",
+      "to": "/blog/brewing-methods/",
+      "anchor": "Coffee brewing methods guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/pour-over-guide/",
+      "to": "/blog/brewing-methods/french-press-guide/",
+      "anchor": "How to use a French press",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/pour-over-guide/",
+      "to": "/blog/brewing-methods/cold-brew-guide/",
+      "anchor": "How to make cold brew coffee",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/arabica-vs-robusta/",
+      "to": "/blog/coffee-beans/",
+      "anchor": "Coffee beans explained guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/arabica-vs-robusta/",
+      "to": "/blog/coffee-beans/single-origin-vs-blend/",
+      "anchor": "Single origin vs blend coffee",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/arabica-vs-robusta/",
+      "to": "/blog/coffee-beans/light-vs-dark-roast/",
+      "anchor": "Light vs dark roast coffee",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/best-burr-grinders/",
+      "to": "/blog/coffee-equipment/",
+      "anchor": "Coffee equipment guide guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/best-burr-grinders/",
+      "to": "/blog/coffee-equipment/best-coffee-scales/",
+      "anchor": "Best coffee scales",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/best-burr-grinders/",
+      "to": "/blog/coffee-equipment/french-press-buying-guide/",
+      "anchor": "French press buying guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/french-press-guide/",
+      "to": "/blog/brewing-methods/",
+      "anchor": "Coffee brewing methods guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/french-press-guide/",
+      "to": "/blog/brewing-methods/cold-brew-guide/",
+      "anchor": "How to make cold brew coffee",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/french-press-guide/",
+      "to": "/blog/brewing-methods/aeropress-recipes/",
+      "anchor": "AeroPress recipes",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/cold-brew-guide/",
+      "to": "/blog/brewing-methods/",
+      "anchor": "Coffee brewing methods guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/cold-brew-guide/",
+      "to": "/blog/brewing-methods/aeropress-recipes/",
+      "anchor": "AeroPress recipes",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/cold-brew-guide/",
+      "to": "/blog/brewing-methods/espresso-at-home/",
+      "anchor": "How to make espresso at home",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/aeropress-recipes/",
+      "to": "/blog/brewing-methods/",
+      "anchor": "Coffee brewing methods guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/aeropress-recipes/",
+      "to": "/blog/brewing-methods/espresso-at-home/",
+      "anchor": "How to make espresso at home",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/aeropress-recipes/",
+      "to": "/blog/brewing-methods/moka-pot-guide/",
+      "anchor": "Moka pot guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/espresso-at-home/",
+      "to": "/blog/coffee-equipment/",
+      "anchor": "Coffee equipment guide guide",
+      "cross_cluster": true
+    },
+    {
+      "from": "/blog/brewing-methods/espresso-at-home/",
+      "to": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "anchor": "Espresso machines for beginners",
+      "cross_cluster": true
+    },
+    {
+      "from": "/blog/brewing-methods/espresso-at-home/",
+      "to": "/blog/coffee-equipment/best-burr-grinders/",
+      "anchor": "Best burr grinders",
+      "cross_cluster": true
+    },
+    {
+      "from": "/blog/brewing-methods/espresso-at-home/",
+      "to": "/blog/coffee-equipment/best-coffee-scales/",
+      "anchor": "Best coffee scales",
+      "cross_cluster": true
+    },
+    {
+      "from": "/blog/brewing-methods/espresso-at-home/",
+      "to": "/blog/brewing-methods/",
+      "anchor": "Coffee brewing methods guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/moka-pot-guide/",
+      "to": "/blog/brewing-methods/chemex-guide/",
+      "anchor": "Chemex brewing guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/moka-pot-guide/",
+      "to": "/blog/brewing-methods/turkish-coffee/",
+      "anchor": "How to make Turkish coffee",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/chemex-guide/",
+      "to": "/blog/brewing-methods/",
+      "anchor": "Coffee brewing methods guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/chemex-guide/",
+      "to": "/blog/brewing-methods/turkish-coffee/",
+      "anchor": "How to make Turkish coffee",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/chemex-guide/",
+      "to": "/blog/brewing-methods/siphon-brewing/",
+      "anchor": "Siphon coffee brewing",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/turkish-coffee/",
+      "to": "/blog/brewing-methods/",
+      "anchor": "Coffee brewing methods guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/turkish-coffee/",
+      "to": "/blog/brewing-methods/siphon-brewing/",
+      "anchor": "Siphon coffee brewing",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/turkish-coffee/",
+      "to": "/blog/brewing-methods/pour-over-guide/",
+      "anchor": "Pour over coffee guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/siphon-brewing/",
+      "to": "/blog/brewing-methods/",
+      "anchor": "Coffee brewing methods guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/siphon-brewing/",
+      "to": "/blog/brewing-methods/pour-over-guide/",
+      "anchor": "Pour over coffee guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/brewing-methods/siphon-brewing/",
+      "to": "/blog/brewing-methods/french-press-guide/",
+      "anchor": "How to use a French press",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/single-origin-vs-blend/",
+      "to": "/blog/coffee-beans/",
+      "anchor": "Coffee beans explained guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/single-origin-vs-blend/",
+      "to": "/blog/coffee-beans/light-vs-dark-roast/",
+      "anchor": "Light vs dark roast coffee",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/single-origin-vs-blend/",
+      "to": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "anchor": "Ethiopian coffee guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/light-vs-dark-roast/",
+      "to": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "anchor": "Ethiopian coffee guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/light-vs-dark-roast/",
+      "to": "/blog/coffee-beans/colombian-coffee-guide/",
+      "anchor": "Colombian coffee guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "to": "/blog/coffee-beans/",
+      "anchor": "Coffee beans explained guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "to": "/blog/coffee-beans/colombian-coffee-guide/",
+      "anchor": "Colombian coffee guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "to": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "anchor": "How to store coffee beans",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/colombian-coffee-guide/",
+      "to": "/blog/coffee-beans/",
+      "anchor": "Coffee beans explained guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/colombian-coffee-guide/",
+      "to": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "anchor": "How to store coffee beans",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/colombian-coffee-guide/",
+      "to": "/blog/coffee-beans/decaf-explained/",
+      "anchor": "Decaf coffee explained",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "to": "/blog/coffee-beans/",
+      "anchor": "Coffee beans explained guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "to": "/blog/coffee-beans/decaf-explained/",
+      "anchor": "Decaf coffee explained",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "to": "/blog/coffee-beans/coffee-processing-methods/",
+      "anchor": "Coffee processing methods",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/decaf-explained/",
+      "to": "/blog/coffee-beans/",
+      "anchor": "Coffee beans explained guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/decaf-explained/",
+      "to": "/blog/coffee-beans/coffee-processing-methods/",
+      "anchor": "Coffee processing methods",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/decaf-explained/",
+      "to": "/blog/coffee-beans/arabica-vs-robusta/",
+      "anchor": "Arabica vs robusta",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/coffee-processing-methods/",
+      "to": "/blog/coffee-beans/",
+      "anchor": "Coffee beans explained guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/coffee-processing-methods/",
+      "to": "/blog/coffee-beans/arabica-vs-robusta/",
+      "anchor": "Arabica vs robusta",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-beans/coffee-processing-methods/",
+      "to": "/blog/coffee-beans/single-origin-vs-blend/",
+      "anchor": "Single origin vs blend coffee",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/best-coffee-scales/",
+      "to": "/blog/coffee-equipment/",
+      "anchor": "Coffee equipment guide guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/best-coffee-scales/",
+      "to": "/blog/coffee-equipment/french-press-buying-guide/",
+      "anchor": "French press buying guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/best-coffee-scales/",
+      "to": "/blog/coffee-equipment/cold-brew-makers/",
+      "anchor": "Best cold brew makers",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/french-press-buying-guide/",
+      "to": "/blog/coffee-equipment/",
+      "anchor": "Coffee equipment guide guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/french-press-buying-guide/",
+      "to": "/blog/coffee-equipment/cold-brew-makers/",
+      "anchor": "Best cold brew makers",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/french-press-buying-guide/",
+      "to": "/blog/coffee-equipment/gooseneck-kettles/",
+      "anchor": "Gooseneck kettles",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/cold-brew-makers/",
+      "to": "/blog/coffee-equipment/",
+      "anchor": "Coffee equipment guide guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/cold-brew-makers/",
+      "to": "/blog/coffee-equipment/gooseneck-kettles/",
+      "anchor": "Gooseneck kettles",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/cold-brew-makers/",
+      "to": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "anchor": "Espresso machines for beginners",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/gooseneck-kettles/",
+      "to": "/blog/coffee-equipment/",
+      "anchor": "Coffee equipment guide guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/gooseneck-kettles/",
+      "to": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "anchor": "Espresso machines for beginners",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/gooseneck-kettles/",
+      "to": "/blog/coffee-equipment/milk-frothers/",
+      "anchor": "Milk frothers",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "to": "/blog/coffee-equipment/",
+      "anchor": "Coffee equipment guide guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "to": "/blog/coffee-equipment/milk-frothers/",
+      "anchor": "Milk frothers",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "to": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "anchor": "How to clean your coffee kit",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/milk-frothers/",
+      "to": "/blog/coffee-equipment/",
+      "anchor": "Coffee equipment guide guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/milk-frothers/",
+      "to": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "anchor": "How to clean your coffee kit",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/milk-frothers/",
+      "to": "/blog/coffee-equipment/best-burr-grinders/",
+      "anchor": "Best burr grinders",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "to": "/blog/coffee-equipment/",
+      "anchor": "Coffee equipment guide guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "to": "/blog/coffee-equipment/best-burr-grinders/",
+      "anchor": "Best burr grinders",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "to": "/blog/coffee-equipment/best-coffee-scales/",
+      "anchor": "Best coffee scales",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/coffee-filters-guide/",
+      "to": "/blog/coffee-equipment/",
+      "anchor": "Coffee equipment guide guide",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/coffee-filters-guide/",
+      "to": "/blog/coffee-equipment/best-burr-grinders/",
+      "anchor": "Best burr grinders",
+      "cross_cluster": false
+    },
+    {
+      "from": "/blog/coffee-equipment/coffee-filters-guide/",
+      "to": "/blog/coffee-equipment/best-coffee-scales/",
+      "anchor": "Best coffee scales",
+      "cross_cluster": false
+    }
+  ],
+  "orphans": [
+    "/blog/coffee-equipment/coffee-filters-guide/"
+  ],
+  "depth": {
+    "/": 0,
+    "/about/": 1,
+    "/contact/": 1,
+    "/blog/brewing-methods/": 1,
+    "/blog/coffee-beans/": 1,
+    "/blog/coffee-equipment/": 1,
+    "/blog/brewing-methods/pour-over-guide/": 1,
+    "/blog/coffee-beans/arabica-vs-robusta/": 1,
+    "/blog/coffee-equipment/best-burr-grinders/": 1,
+    "/blog/brewing-methods/french-press-guide/": 2,
+    "/blog/brewing-methods/cold-brew-guide/": 2,
+    "/blog/brewing-methods/aeropress-recipes/": 2,
+    "/blog/brewing-methods/espresso-at-home/": 2,
+    "/blog/brewing-methods/moka-pot-guide/": 2,
+    "/blog/brewing-methods/chemex-guide/": 2,
+    "/blog/brewing-methods/turkish-coffee/": 2,
+    "/blog/brewing-methods/siphon-brewing/": 2,
+    "/blog/coffee-beans/single-origin-vs-blend/": 2,
+    "/blog/coffee-beans/light-vs-dark-roast/": 2,
+    "/blog/coffee-beans/ethiopian-coffee-guide/": 2,
+    "/blog/coffee-beans/colombian-coffee-guide/": 2,
+    "/blog/coffee-beans/how-to-store-coffee-beans/": 2,
+    "/blog/coffee-beans/decaf-explained/": 2,
+    "/blog/coffee-beans/coffee-processing-methods/": 2,
+    "/blog/coffee-equipment/best-coffee-scales/": 2,
+    "/blog/coffee-equipment/french-press-buying-guide/": 2,
+    "/blog/coffee-equipment/cold-brew-makers/": 2,
+    "/blog/coffee-equipment/gooseneck-kettles/": 2,
+    "/blog/coffee-equipment/espresso-machines-for-beginners/": 2,
+    "/blog/coffee-equipment/milk-frothers/": 2,
+    "/blog/coffee-equipment/cleaning-your-coffee-kit/": 3
+  }
+}

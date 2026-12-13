@@ -1,6 +1,6 @@
 {
   "module": "cluster_map",
-  "run_at": "2026-12-12T02:11:11Z",
+  "run_at": "2026-12-13T11:27:05Z",
   "status": "critical",
   "headline": "4 missing pillar links, 1 orphan page, 1 possible wrong cluster",
   "kpis": [
@@ -466,7 +466,7 @@
     }
   ],
   "new_since_last_run": [],
-  "compared_with": null,
+  "compared_with": "2026-12-12T02:11:11Z",
   "tree": {
     "name": "Brewline Coffee Journal",
     "url": "/",

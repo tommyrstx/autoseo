@@ -1,0 +1,15 @@
+domain,authority_score,links_to_competitors,competitor_count,suggested_page
+reviewbrewmag.example,24,Crema Journal; Morrow & Grind; Kettlebrook Roasters,3,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/
+brewreviewonline.example,56,Morrow & Grind; Crema Journal,2,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-burr-grinders/
+cremaroasthub.example,39,Kettlebrook Roasters; Morrow & Grind,2,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/
+notescafemag.example,28,Kettlebrook Roasters; Morrow & Grind,2,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/
+notescremahq.example,31,Kettlebrook Roasters; Morrow & Grind,2,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/espresso-machines-for-beginners/
+cremanotesonline.example,27,Kettlebrook Roasters; Morrow & Grind; Crema Journal,3,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/colombian-coffee-guide/
+beangrindonline.example,47,Kettlebrook Roasters; Crema Journal,2,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/milk-frothers/
+kettlelabhq.example,56,Kettlebrook Roasters,1,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/
+dripcremaonline.example,65,Kettlebrook Roasters; Morrow & Grind,2,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-burr-grinders/
+roastmughq.example,70,Crema Journal; Kettlebrook Roasters,2,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/
+cremadrip.example,47,Crema Journal,1,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/
+dailynotes.example,32,Crema Journal,1,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/espresso-machines-for-beginners/
+grindbrewmag.example,65,Crema Journal; Kettlebrook Roasters; Morrow & Grind,3,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/colombian-coffee-guide/
+kettlecorner.example,53,Kettlebrook Roasters; Crema Journal; Morrow & Grind,3,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/milk-frothers/

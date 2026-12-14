@@ -267,7 +267,265 @@ def write_gsc(week_label):
     cols = ["page", "query", "clicks", "impressions", "ctr", "position"]
     write_csv(GSC_DIR / "gsc_previous.csv", previous, cols)
     write_csv(GSC_DIR / "gsc_current.csv", current, cols)
-    return len(previous), len(current)
+    return previous, current
+
+
+# ---------------------------------------------------------------------------
+# 3. Search Console DAILY history (for the reporting page's date filter)
+# ---------------------------------------------------------------------------
+# The two 28-day exports above are the source of truth. Here we spread those
+# totals across the days of each period, so the reporting page and the content
+# decay module always agree. Older days continue the previous period's level.
+
+DAILY_HISTORY_DAYS = 182
+WEEKDAY_FACTOR = [1.06, 1.08, 1.06, 1.03, 0.98, 0.86, 0.80]     # Monday ... Sunday
+
+
+def page_period_totals(rows):
+    totals = {}
+    for r in rows:
+        t = totals.setdefault(r["page"], {"clicks": 0, "impressions": 0, "weighted": 0.0})
+        t["clicks"] += r["clicks"]
+        t["impressions"] += r["impressions"]
+        t["weighted"] += r["position"] * r["impressions"]
+    for t in totals.values():
+        t["position"] = t["weighted"] / t["impressions"] if t["impressions"] else 0
+    return totals
+
+
+def spread(total, days, rng):
+    """Split a period total across days with a weekday pattern and a little noise."""
+    weights = [WEEKDAY_FACTOR[d.weekday()] * rng.uniform(0.9, 1.1) for d in days]
+    scale = total / sum(weights)
+    return [round(w * scale) for w in weights]
+
+
+def write_gsc_daily(previous, current, end_day):
+    prev_t, cur_t = page_period_totals(previous), page_period_totals(current)
+    all_days = [end_day - timedelta(days=i) for i in range(DAILY_HISTORY_DAYS - 1, -1, -1)]
+    cur_days, prev_days, older_days = all_days[-28:], all_days[-56:-28], all_days[:-56]
+
+    rows = []
+    for page in cur_t:
+        rng = rng_for("gsc_daily", page, end_day.isoformat())
+        p, c = prev_t[page], cur_t[page]
+        # Older history: the previous period's level, a touch lower the further back we go
+        older_level = [p["clicks"] / 28 * (0.88 + 0.12 * i / len(older_days)) for i in range(len(older_days))]
+        clicks = [round(v * WEEKDAY_FACTOR[d.weekday()] * rng.uniform(0.85, 1.15)) for v, d in zip(older_level, older_days)]
+        clicks += spread(p["clicks"], prev_days, rng) + spread(c["clicks"], cur_days, rng)
+        impr_ratio_old = p["impressions"] / max(p["clicks"], 1)
+        impressions = [round(cl * impr_ratio_old * rng.uniform(0.95, 1.05)) for cl in clicks[:len(older_days)]]
+        impressions += spread(p["impressions"], prev_days, rng) + spread(c["impressions"], cur_days, rng)
+        for i, d in enumerate(all_days):
+            base = c["position"] if d in cur_days else p["position"]
+            rows.append({"date": d.isoformat(), "page": page, "clicks": clicks[i],
+                         "impressions": max(impressions[i], clicks[i]),
+                         "position": round(max(1.0, base + rng.uniform(-0.4, 0.4)), 1)})
+    write_csv(GSC_DIR / "gsc_daily.csv", rows, ["date", "page", "clicks", "impressions", "position"])
+    return len(rows)
+
+
+# ---------------------------------------------------------------------------
+# 4. Semrush backlinks + backlink gap
+# ---------------------------------------------------------------------------
+# Referring domains per page. Several spokes have none on purpose (they show as
+# unconnected branches in the cluster tree), and the missing Kona page (404)
+# still has backlinks pointing at it: links we are losing.
+
+REFERRING_DOMAINS = {
+    "": 24, "blog/brewing-methods/": 18, "blog/coffee-beans/": 15, "blog/coffee-equipment/": 12,
+    "blog/brewing-methods/pour-over-guide/": 11, "blog/brewing-methods/french-press-guide/": 8,
+    "blog/brewing-methods/cold-brew-guide/": 9, "blog/brewing-methods/aeropress-recipes/": 4,
+    "blog/brewing-methods/espresso-at-home/": 2, "blog/brewing-methods/moka-pot-guide/": 3,
+    "blog/brewing-methods/chemex-guide/": 2, "blog/brewing-methods/turkish-coffee/": 0,
+    "blog/brewing-methods/siphon-brewing/": 0, "blog/brewing-methods/v60-brewing-guide/": 3,
+    "blog/coffee-beans/arabica-vs-robusta/": 7, "blog/coffee-beans/single-origin-vs-blend/": 1,
+    "blog/coffee-beans/light-vs-dark-roast/": 3, "blog/coffee-beans/ethiopian-coffee-guide/": 2,
+    "blog/coffee-beans/colombian-coffee-guide/": 0, "blog/coffee-beans/how-to-store-coffee-beans/": 5,
+    "blog/coffee-beans/decaf-explained/": 0, "blog/coffee-beans/kona-coffee-guide/": 9,
+    "blog/coffee-beans/coffee-processing-methods/": 0, "blog/coffee-equipment/best-burr-grinders/": 10,
+    "blog/coffee-equipment/best-coffee-scales/": 3, "blog/coffee-equipment/french-press-buying-guide/": 2,
+    "blog/coffee-equipment/cold-brew-makers/": 4, "blog/coffee-equipment/gooseneck-kettles/": 1,
+    "blog/coffee-equipment/espresso-machines-for-beginners/": 2, "blog/coffee-equipment/milk-frothers/": 0,
+    "blog/coffee-equipment/coffee-filters-guide/": 0, "blog/coffee-equipment/cleaning-your-coffee-kit/": 0,
+    "about/": 2, "contact/": 0,
+}
+
+# Made-up referring sites (.example is a reserved, never-real domain ending)
+DOMAIN_WORDS = ["brew", "bean", "roast", "crema", "kettle", "grind", "cafe", "barista", "mug", "drip",
+                "home", "kitchen", "daily", "notes", "lab", "guide", "weekly", "club", "corner", "review"]
+
+COMPETITORS = ["Kettlebrook Roasters", "Morrow & Grind", "Crema Journal"]
+
+
+def fake_domain(rng):
+    a, b = rng.sample(DOMAIN_WORDS, 2)
+    return f"{a}{b}{rng.choice(['', 'hq', 'online', 'mag', 'hub'])}.example"
+
+
+def write_backlinks():
+    rng = rng_for("backlinks")
+    rows = []
+    for path, n in REFERRING_DOMAINS.items():
+        target = BASE_URL + path
+        for _ in range(n):
+            domain = fake_domain(rng)
+            rows.append({
+                "source_domain": domain,
+                "source_url": f"https://{domain}/{rng.choice(['guides', 'blog', 'resources', 'news'])}/{rng.randint(100, 999)}",
+                "target_url": target,
+                "anchor": rng.choice([path.strip("/").split("/")[-1].replace("-", " ") or "Brewline", "Brewline", "this guide",
+                                      "read more", "coffee guide"]),
+                "authority_score": rng.randint(8, 78),
+                "link_type": "follow" if rng.random() < 0.8 else "nofollow",
+                "first_seen": (date(2025, 1, 1) + timedelta(days=rng.randint(0, 600))).isoformat(),
+            })
+    write_csv(ROOT / CONFIG["paths"]["semrush_dir"] / "backlinks.csv", rows,
+              ["source_domain", "source_url", "target_url", "anchor", "authority_score", "link_type", "first_seen"])
+
+    # Backlink gap: sites that link to competitors but not to us
+    gap_targets = ["blog/brewing-methods/", "blog/coffee-equipment/best-burr-grinders/", "blog/coffee-beans/",
+                   "blog/brewing-methods/cold-brew-guide/", "blog/coffee-equipment/espresso-machines-for-beginners/",
+                   "blog/coffee-beans/colombian-coffee-guide/", "blog/coffee-equipment/milk-frothers/"]
+    gap = []
+    for i in range(14):
+        linked = rng.sample(COMPETITORS, rng.choice([1, 2, 2, 3]))
+        gap.append({"domain": fake_domain(rng), "authority_score": rng.randint(22, 74),
+                    "links_to_competitors": "; ".join(linked), "competitor_count": len(linked),
+                    "suggested_page": BASE_URL + gap_targets[i % len(gap_targets)]})
+    write_csv(ROOT / CONFIG["paths"]["semrush_dir"] / "backlink_gap.csv", gap,
+              ["domain", "authority_score", "links_to_competitors", "competitor_count", "suggested_page"])
+    return len(rows), len(gap)
+
+
+# ---------------------------------------------------------------------------
+# 5. Semrush AI visibility (GEO): are we mentioned and cited in AI answers?
+# ---------------------------------------------------------------------------
+
+AI_PLATFORMS = {"ChatGPT": 1.0, "Google AI Overviews": 1.15, "Google AI Mode": 1.0, "Perplexity": 1.1, "Gemini": 0.85}
+BRANDS = ["Brewline"] + COMPETITORS
+PROMPTS_TRACKED = 50
+
+# Each brand's share of prompts it is mentioned in: (182 days ago, today). Brewline is growing.
+MENTION_RATE = {"Brewline": (0.17, 0.26), "Kettlebrook Roasters": (0.41, 0.42),
+                "Morrow & Grind": (0.35, 0.28), "Crema Journal": (0.15, 0.16)}
+CITE_RATIO = {"Brewline": 0.55, "Kettlebrook Roasters": 0.62, "Morrow & Grind": 0.5, "Crema Journal": 0.45}
+
+# The 50 tracked prompts, each with the Brewline page that should answer it,
+# and how strong Brewline is on that topic (1 = normal, low = competitors win)
+AI_PROMPTS = [
+    ("how to make pour over coffee", "blog/brewing-methods/pour-over-guide/", 1.6),
+    ("best pour over ratio", "blog/brewing-methods/pour-over-guide/", 1.3),
+    ("french press vs pour over", "blog/brewing-methods/french-press-guide/", 1.2),
+    ("how long to steep french press", "blog/brewing-methods/french-press-guide/", 1.4),
+    ("how to make cold brew at home", "blog/brewing-methods/cold-brew-guide/", 1.5),
+    ("cold brew vs iced coffee", "blog/brewing-methods/cold-brew-guide/", 1.1),
+    ("best aeropress recipe", "blog/brewing-methods/aeropress-recipes/", 0.9),
+    ("can you make espresso without a machine", "blog/brewing-methods/espresso-at-home/", 0.3),
+    ("how to use a moka pot", "blog/brewing-methods/moka-pot-guide/", 0.25),
+    ("moka pot vs espresso", "blog/brewing-methods/moka-pot-guide/", 0.3),
+    ("how to make chemex coffee", "blog/brewing-methods/chemex-guide/", 0.8),
+    ("how to make turkish coffee", "blog/brewing-methods/turkish-coffee/", 0.7),
+    ("what is siphon coffee", "blog/brewing-methods/siphon-brewing/", 0.9),
+    ("best coffee brewing method for beginners", "blog/brewing-methods/", 1.2),
+    ("arabica vs robusta caffeine", "blog/coffee-beans/arabica-vs-robusta/", 0.35),
+    ("is arabica better than robusta", "blog/coffee-beans/arabica-vs-robusta/", 0.4),
+    ("single origin vs blend", "blog/coffee-beans/single-origin-vs-blend/", 1.0),
+    ("light roast vs dark roast caffeine", "blog/coffee-beans/light-vs-dark-roast/", 1.1),
+    ("what does ethiopian coffee taste like", "blog/coffee-beans/ethiopian-coffee-guide/", 1.3),
+    ("best colombian coffee beans", "blog/coffee-beans/colombian-coffee-guide/", 0.6),
+    ("how to store coffee beans", "blog/coffee-beans/how-to-store-coffee-beans/", 1.5),
+    ("should you freeze coffee beans", "blog/coffee-beans/how-to-store-coffee-beans/", 1.2),
+    ("how is decaf coffee made", "blog/coffee-beans/decaf-explained/", 0.2),
+    ("what is kona coffee", "blog/coffee-beans/kona-coffee-guide/", 0.1),
+    ("washed vs natural coffee", "blog/coffee-beans/coffee-processing-methods/", 0.8),
+    ("best coffee beans for espresso", "blog/coffee-beans/", 0.7),
+    ("best burr grinder under 200", "blog/coffee-equipment/best-burr-grinders/", 1.2),
+    ("burr vs blade grinder", "blog/coffee-equipment/best-burr-grinders/", 1.4),
+    ("do i need a coffee scale", "blog/coffee-equipment/best-coffee-scales/", 0.8),
+    ("best french press to buy", "blog/coffee-equipment/french-press-buying-guide/", 0.6),
+    ("best cold brew maker", "blog/coffee-equipment/cold-brew-makers/", 1.3),
+    ("is a gooseneck kettle worth it", "blog/coffee-equipment/gooseneck-kettles/", 1.0),
+    ("best espresso machine for beginners", "blog/coffee-equipment/espresso-machines-for-beginners/", 0.5),
+    ("best milk frother for lattes", "blog/coffee-equipment/milk-frothers/", 0.3),
+    ("paper vs metal coffee filter", "blog/coffee-equipment/coffee-filters-guide/", 0.3),
+    ("how to clean a coffee grinder", "blog/coffee-equipment/cleaning-your-coffee-kit/", 0.6),
+    ("how to descale a coffee machine", "blog/coffee-equipment/cleaning-your-coffee-kit/", 0.5),
+    ("essential coffee equipment for home", "blog/coffee-equipment/", 1.0),
+    ("what coffee gear do i need to start", "blog/coffee-equipment/", 0.9),
+    ("best coffee blog", "", 1.1),
+    ("how much coffee per cup", "blog/brewing-methods/", 1.0),
+    ("why is my coffee bitter", "blog/brewing-methods/", 0.8),
+    ("why is my coffee sour", "blog/brewing-methods/", 0.8),
+    ("what grind size for pour over", "blog/brewing-methods/pour-over-guide/", 1.2),
+    ("what grind size for french press", "blog/brewing-methods/french-press-guide/", 1.1),
+    ("how long do coffee beans last", "blog/coffee-beans/how-to-store-coffee-beans/", 1.3),
+    ("best way to make coffee at home", "blog/brewing-methods/", 1.1),
+    ("what water temperature for coffee", "blog/coffee-equipment/gooseneck-kettles/", 0.9),
+    ("how to froth milk without a frother", "blog/coffee-equipment/milk-frothers/", 0.35),
+    ("light roast vs medium roast", "blog/coffee-beans/light-vs-dark-roast/", 1.0),
+]
+
+
+MEAN_STRENGTH = sum(s for _, _, s in AI_PROMPTS) / len(AI_PROMPTS)
+
+
+def write_ai_visibility(end_day):
+    days = [end_day - timedelta(days=i) for i in range(DAILY_HISTORY_DAYS - 1, -1, -1)]
+
+    # 5a. Prompt-level snapshot for the latest day: who is mentioned and cited, per prompt and platform
+    rng = rng_for("ai_prompts", end_day.isoformat())
+    prompt_rows = []
+    for prompt, path, strength in AI_PROMPTS:
+        for platform, platform_mult in AI_PLATFORMS.items():
+            mentioned = []
+            for brand in BRANDS:
+                # Brewline's chance depends on how strong its page is on this topic (averaging 1.0)
+                topic = strength / MEAN_STRENGTH if brand == "Brewline" else 1.0
+                rate = MENTION_RATE[brand][1] * platform_mult * topic
+                if rng.random() < min(0.95, rate):
+                    mentioned.append(brand)
+            rng.shuffle(mentioned)                          # order = position in the AI answer
+            ours = "Brewline" in mentioned
+            prompt_rows.append({
+                "date": end_day.isoformat(), "prompt": prompt, "platform": platform,
+                "related_page": BASE_URL + path,
+                "brewline_mentioned": int(ours),
+                "brewline_position": mentioned.index("Brewline") + 1 if ours else "",
+                "brewline_cited_url": BASE_URL + path if ours and rng.random() < CITE_RATIO["Brewline"] else "",
+                "competitors_mentioned": "; ".join(b for b in mentioned if b != "Brewline"),
+            })
+    write_csv(ROOT / CONFIG["paths"]["semrush_dir"] / "ai_prompts.csv", prompt_rows,
+              ["date", "prompt", "platform", "related_page", "brewline_mentioned", "brewline_position",
+               "brewline_cited_url", "competitors_mentioned"])
+
+    # 5b. Daily totals per platform and brand (the trend lines)
+    daily = []
+    for i, d in enumerate(days):
+        progress = i / (len(days) - 1)
+        rng = rng_for("ai_daily", d.isoformat())
+        for platform, platform_mult in AI_PLATFORMS.items():
+            for brand in BRANDS:
+                start, end = MENTION_RATE[brand]
+                rate = (start + (end - start) * progress) * platform_mult * rng.uniform(0.85, 1.15)
+                mentions = min(PROMPTS_TRACKED, round(PROMPTS_TRACKED * rate))
+                daily.append({"date": d.isoformat(), "platform": platform, "brand": brand,
+                              "prompts": PROMPTS_TRACKED, "mentions": mentions,
+                              "citations": round(mentions * CITE_RATIO[brand] * rng.uniform(0.9, 1.1)),
+                              "avg_position": round(rng.uniform(1.6, 3.4) - (0.4 if brand == "Kettlebrook Roasters" else 0), 1)})
+    # The latest day matches the prompt snapshot exactly, so both views agree
+    for row in daily:
+        if row["date"] == end_day.isoformat():
+            here = [p for p in prompt_rows if p["platform"] == row["platform"]]
+            if row["brand"] == "Brewline":
+                row["mentions"] = sum(p["brewline_mentioned"] for p in here)
+                row["citations"] = sum(1 for p in here if p["brewline_cited_url"])
+            else:
+                row["mentions"] = sum(row["brand"] in p["competitors_mentioned"] for p in here)
+                row["citations"] = round(row["mentions"] * CITE_RATIO[row["brand"]])
+    write_csv(ROOT / CONFIG["paths"]["semrush_dir"] / "ai_visibility_daily.csv", daily,
+              ["date", "platform", "brand", "prompts", "mentions", "citations", "avg_position"])
+    return len(prompt_rows), len(daily)
 
 
 # ---------------------------------------------------------------------------
@@ -288,11 +546,18 @@ def main():
     monday = monday_of(week_label)
 
     files = write_semrush(monday)
-    n_prev, n_cur = write_gsc(week_label)
+    previous, current = write_gsc(week_label)
+    end_day = monday - timedelta(days=1)            # daily data runs up to the day before this week
+    n_daily = write_gsc_daily(previous, current, end_day)
+    n_links, n_gap = write_backlinks()
+    n_prompts, n_ai = write_ai_visibility(end_day)
 
     print(f"Week {week_label}")
     print(f"  Semrush: {len(files)} files ({HISTORY_WEEKS} weeks x {len(MARKETS)} markets, {len(KEYWORDS)} keywords each)")
-    print(f"  Search Console: {n_prev} rows previous period, {n_cur} rows current period")
+    print(f"  Search Console: {len(previous)} rows previous period, {len(current)} rows current period, "
+          f"{n_daily} daily rows (up to {end_day})")
+    print(f"  Backlinks: {n_links} links, {n_gap} gap domains")
+    print(f"  AI visibility: {n_prompts} prompt results, {n_ai} daily rows")
 
 
 if __name__ == "__main__":

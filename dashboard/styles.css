@@ -173,3 +173,31 @@ pre.snippet { background: #0a101c; border: 1px solid var(--border); border-radiu
 /* Claude's weekly report */
 .ai-card { border-left: 3px solid var(--accent); }
 .ai-text { white-space: pre-wrap; line-height: 1.55; }
+
+/* Quick wins */
+.wins { display: grid; gap: 10px; }
+.win { display: grid; grid-template-columns: 44px 1fr; gap: 12px; background: var(--surface-2);
+       border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+.win.closed { opacity: 0.55; }
+.win-rank { font-weight: 700; color: var(--muted); font-size: 1.05rem; padding-top: 2px; }
+.win h3 { margin: 6px 0 2px; font-size: 1rem; }
+.win p { margin: 6px 0; }
+.win-tags { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.win-action { color: var(--text); }
+.win-buttons { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; text-decoration: none; }
+a.btn { display: inline-block; text-decoration: none; color: var(--text); }
+label.check { color: var(--muted); font-size: 0.85rem; display: inline-flex; align-items: center; gap: 4px; }
+
+/* Reporting page */
+.filters { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-end; }
+.filters .field { display: flex; flex-direction: column; gap: 4px; font-size: 0.78rem; color: var(--muted); }
+.filters select, .filters input[type="date"] { background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 7px; padding: 6px 10px; font: inherit; font-size: 0.9rem; }
+.custom-range { display: inline-flex; gap: 6px; align-items: center; color: var(--muted); }
+.section-title { font-size: 1.1rem; margin: 22px 0 10px; }
+.range-label { margin: 0 0 4px; }
+.kpi .delta { font-size: 0.78rem; margin-top: 4px; color: var(--muted); }
+.kpi .delta.up { color: var(--good); }
+.kpi .delta.down { color: var(--critical); }
+.table-tools label.check input { min-width: 0; }

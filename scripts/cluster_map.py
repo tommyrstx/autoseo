@@ -15,6 +15,7 @@ Two kinds of links:
 Run:  python scripts/cluster_map.py
 """
 
+import csv
 from collections import Counter, defaultdict, deque
 
 import yaml
@@ -85,6 +86,28 @@ def load_plan():
     return plan
 
 
+def load_backlinks():
+    """
+    Semrush backlinks export -> {live page URL: [links]}, strongest first.
+    Backlinks are links from OTHER websites; they are what gives a page authority.
+    """
+    path = ROOT / CONFIG["paths"]["backlinks_file"]
+    by_page = defaultdict(list)
+    if not path.exists():
+        return by_page
+    with open(path, encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            by_page[r["target_url"]].append({"domain": r["source_domain"], "authority": int(r["authority_score"]),
+                                             "anchor": r["anchor"], "type": r["link_type"]})
+    for links in by_page.values():
+        links.sort(key=lambda x: -x["authority"])
+    return by_page
+
+
+def referring_domains(backlinks, url):
+    return len({b["domain"] for b in backlinks.get(url, [])})
+
+
 def links_to(pages, source, target):
     """Does `source` have a contextual link to `target`?"""
     return any(t == target for t, _ in pages.get(source, {}).get("context_links", []))
@@ -95,7 +118,8 @@ def issue(kind, url, text, suggestion=None):
             "issue": text, "suggestion": suggestion}
 
 
-def analyse(pages, depth, sitemap_urls, plan):
+def analyse(pages, depth, sitemap_urls, plan, backlinks=None):
+    backlinks = backlinks or {}
     # Which cluster does each page belong to (pillar or spoke)?
     cluster_of = {}
     for c in plan:
@@ -163,6 +187,11 @@ def analyse(pages, depth, sitemap_urls, plan):
                                          f"\"{top_cluster}\"",
                                          f"Move {short_path(spoke)} under {short_path(pillar_of[top_cluster])}, or rewrite its links "
                                          f"to support \"{c['name']}\""))
+            rd = referring_domains(backlinks, spoke)
+            if rd == 0:
+                page_issues.append(issue("no_backlinks", spoke, "No backlinks: no other website links here",
+                                         f"Build 2 or 3 links to {short_path(spoke)} (guest posts, resource pages, "
+                                         f"or sites that link to competitors on this topic)"))
             if not orphan and inbound_all[spoke] <= SETTINGS["weak_inbound_links"]:
                 page_issues.append(issue("weak_inbound", spoke,
                                          f"Only {inbound_all[spoke]} internal link points here",
@@ -174,17 +203,33 @@ def analyse(pages, depth, sitemap_urls, plan):
                 "pillar_links_to_spoke": down, "spoke_links_to_pillar": up,
                 "sibling_links_out": siblings_out, "cross_cluster_links": cross,
                 "inbound_links": inbound_all[spoke], "crawl_depth": depth.get(spoke),
+                "referring_domains": rd,
                 "status": node_status,
                 "issues": [i["issue"] for i in page_issues],
                 "suggestions": [i["suggestion"] for i in page_issues if i["suggestion"]],
             })
             spoke_nodes.append({"name": p["h1"], "url": short_path(spoke), "status": node_status,
-                                "pillar_to_spoke": down, "spoke_to_pillar": up})
+                                "pillar_to_spoke": down, "spoke_to_pillar": up, "backlinks": rd})
+
+        # Backlinks pointing at pages in this cluster's folder that do not work (404 or redirect):
+        # shown as an unconnected branch, because that authority is not reaching the site
+        folder = pillar
+        for target, links in backlinks.items():
+            if target.startswith(folder) and target != folder and target not in pages:
+                rd = referring_domains(backlinks, target)
+                name = target.rstrip("/").split("/")[-1].replace("-", " ").capitalize()
+                spoke_nodes.append({"name": name, "url": short_path(target), "status": "broken-target",
+                                    "pillar_to_spoke": False, "spoke_to_pillar": False, "backlinks": rd})
+                issues.append(issue("broken_backlinks", target,
+                                    f"{rd} websites link to a page that is missing or redirects",
+                                    f"Restore {short_path(target)}, or 301 redirect it to the closest live page "
+                                    f"to reclaim those {rd} backlinks"))
 
         statuses = Counter(n["status"] for n in spoke_nodes)
         tree_children.append({
             "name": pillar_h1, "url": short_path(pillar),
             "status": "healthy" if statuses["healthy"] == len(spoke_nodes) else "needs work",
+            "backlinks": referring_domains(backlinks, pillar),
             "children": spoke_nodes,
         })
 
@@ -195,7 +240,7 @@ def analyse(pages, depth, sitemap_urls, plan):
             issues.append(issue("orphan", url, "Orphan page: no internal links point to it"))
 
     tree = {"name": pages.get(LIVE_BASE, {}).get("h1", "Home"), "url": "/", "status": "root",
-            "children": tree_children}
+            "backlinks": referring_domains(backlinks, LIVE_BASE), "children": tree_children}
     return rows, issues, edges, tree, depth
 
 
@@ -206,7 +251,8 @@ def analyse(pages, depth, sitemap_urls, plan):
 def main():
     pages, depth, sitemap_urls = crawl_site()
     plan = load_plan()
-    rows, issues, edges, tree, depth = analyse(pages, depth, sitemap_urls, plan)
+    backlinks = load_backlinks()
+    rows, issues, edges, tree, depth = analyse(pages, depth, sitemap_urls, plan, backlinks)
 
     pairs = len(rows) * 2                                       # each spoke has 2 planned links
     present = sum(r["pillar_links_to_spoke"] + r["spoke_links_to_pillar"] for r in rows)
@@ -216,7 +262,8 @@ def main():
     serious = missing + by_type["orphan"] + by_type["wrong_cluster"]
     status = "critical" if by_type["orphan"] else "warning" if serious else "ok"
     headline = (f"{missing} missing pillar links, {by_type['orphan']} orphan page"
-                f"{'' if by_type['orphan'] == 1 else 's'}, {by_type['wrong_cluster']} possible wrong cluster")
+                f"{'' if by_type['orphan'] == 1 else 's'}, {by_type['wrong_cluster']} possible wrong cluster, "
+                f"{by_type['no_backlinks']} spokes with no backlinks")
 
     kpis = [
         {"label": "Pages crawled", "value": len(pages)},
@@ -226,10 +273,13 @@ def main():
         {"label": "Orphan pages", "value": by_type["orphan"]},
         {"label": "Possible wrong cluster", "value": by_type["wrong_cluster"]},
         {"label": "Max crawl depth", "value": max(d for u, d in depth.items() if u in pages)},
+        {"label": "Spokes with no backlinks", "value": by_type["no_backlinks"]},
+        {"label": "Broken backlink targets", "value": by_type["broken_backlinks"]},
     ]
     orphans = [i["page"] for i in issues if i["type"] == "orphan"]
     return write_output("cluster_map", status, headline, kpis, rows=rows, issues=issues,
                         extra={"tree": tree, "edges": edges, "orphans": orphans,
+                               "backlinks": {short_path(u): links[:5] for u, links in backlinks.items()},
                                "depth": {short_path(u): d for u, d in depth.items() if u in pages}})
 
 

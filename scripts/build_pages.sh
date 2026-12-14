@@ -7,7 +7,7 @@ set -euo pipefail
 
 rm -rf _pages
 mkdir -p _pages
-cp dashboard/index.html dashboard/app.js dashboard/styles.css _pages/
+cp dashboard/*.html dashboard/*.js dashboard/*.css _pages/
 cp -r site _pages/site
 cp -r outputs _pages/outputs
 rm -f _pages/site/_planted_issues.md      # the answer key stays in the repo, not on the live site

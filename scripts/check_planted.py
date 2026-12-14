@@ -41,6 +41,9 @@ def main():
     c = load("cluster_map")
     k = load("schema_checker")
     cb = load("cannibalisation")
+    qw = load("quick_wins")
+    win_types = {w["type"] for w in qw["rows"]} if qw else set()
+    win_titles = " | ".join(w["title"] for w in qw["rows"]) if qw else ""
 
     checks = [
         ("404 in sitemap", "Sitemap health", has_issue(s, "not_found", "/blog/coffee-beans/kona-coffee-guide/")),
@@ -67,6 +70,11 @@ def main():
         ("FAQ without FAQPage", "Schema checker", has_issue(k, "missing_type:FAQPage", "/blog/coffee-equipment/best-burr-grinders/")),
         ("Invalid JSON-LD", "Schema checker", has_issue(k, "invalid_json", "/blog/coffee-beans/arabica-vs-robusta/")),
         ("Article missing date + author", "Schema checker", has_issue(k, "missing_props", "/blog/coffee-beans/ethiopian-coffee-guide/")),
+        ("Backlinks to the 404 page (Kona)", "Cluster map", has_issue(c, "broken_backlinks", "/blog/coffee-beans/kona-coffee-guide/")),
+        ("Backlinks to the redirect page (V60)", "Cluster map", has_issue(c, "broken_backlinks", "/blog/brewing-methods/v60-brewing-guide/")),
+        ("Spoke with no backlinks (filters guide)", "Cluster map", has_issue(c, "no_backlinks", "/blog/coffee-equipment/coffee-filters-guide/")),
+        ("Quick win: reclaim Kona backlinks", "Quick wins", "Reclaim backlinks to /blog/coffee-beans/kona-coffee-guide/" in win_titles),
+        ("Quick wins include all 4 types", "Quick wins", win_types == {"Keyword", "Backlink", "GEO", "Fix"}),
     ]
 
     # Healthy controls: these must NOT be flagged
@@ -98,7 +106,8 @@ def main():
 
 def load_for(module_label):
     name = {"Sitemap health": "sitemap_health", "Cluster map": "cluster_map",
-            "Schema checker": "schema_checker", "Cannibalisation": "cannibalisation"}[module_label]
+            "Schema checker": "schema_checker", "Cannibalisation": "cannibalisation",
+            "Quick wins": "quick_wins"}[module_label]
     return load(name)
 
 

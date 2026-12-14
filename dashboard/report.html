@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reporting | SEO Automation Hub</title>
+    <meta name="robots" content="noindex">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<header class="top">
+    <div class="brand">
+        <h1>SEO + GEO reporting</h1>
+        <p class="sub">Search performance (Google Search Console) and AI visibility (Semrush), side by side
+            <span id="data-range" class="muted"></span></p>
+    </div>
+    <nav class="links">
+        <a href="./">Back to dashboard</a>
+    </nav>
+</header>
+
+<main>
+    <section id="filters" class="card filters" aria-label="Filters"></section>
+    <div id="report"></div>
+</main>
+
+<footer class="foot">Dummy data and a made-up brand. SEO data from Search Console, GEO data from Semrush AI visibility.</footer>
+
+<!-- app.js holds the shared helpers (tables, tiles, CSV); it does not draw the dashboard on this page -->
+<script src="app.js"></script>
+<script src="report.js"></script>
+</body>
+</html>

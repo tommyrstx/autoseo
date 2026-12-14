@@ -23,6 +23,11 @@ paths:
   semrush_dir: "data/semrush"
   gsc_dir: "data/gsc"
   clusters_file: "data/clusters.yml"
+  backlinks_file: "data/semrush/backlinks.csv"
+  backlink_gap_file: "data/semrush/backlink_gap.csv"
+  ai_prompts_file: "data/semrush/ai_prompts.csv"
+  ai_daily_file: "data/semrush/ai_visibility_daily.csv"
+  gsc_daily_file: "data/gsc/gsc_daily.csv"
   outputs_latest: "outputs/latest"
   outputs_history: "outputs/history"
 
@@ -63,6 +68,25 @@ schema_checker:
 notify:
   # Slack is optional. Add a repo secret called SLACK_WEBHOOK_URL to switch it on.
   slack_env_var: "SLACK_WEBHOOK_URL"
+
+quick_wins:
+  # Keyword wins: queries ranking just off the top spots with plenty of impressions
+  striking_distance: [4, 15]     # positions worth pushing up
+  min_impressions: 500           # per 28 days
+  min_extra_clicks: 25           # only list keywords with at least this upside
+  places_gained: 3               # estimate extra clicks if the page climbs this many places
+  best_position: 2               # ...but never assume it reaches number 1
+  max_keyword_wins: 10           # the best keyword per page, top 10 by upside
+  # Backlink wins
+  min_gap_authority: 40          # only suggest outreach to sites at least this strong
+  min_gap_competitors: 2         # ...that already link to this many competitors
+  # GEO wins: prompts where we are mentioned on at most this many platforms,
+  # while competitors are mentioned on at least this many
+  geo_max_our_platforms: 0
+  geo_min_competitor_platforms: 4
+
+reporting:
+  brand: "Brewline"              # our brand in the Semrush AI visibility data
 
 claude_report:
   # Optional AI analyst step. Needs the ANTHROPIC_API_KEY secret; skips quietly without it.

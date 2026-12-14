@@ -19,15 +19,16 @@ from common import CONFIG, ROOT, now_utc
 
 LATEST = ROOT / CONFIG["paths"]["outputs_latest"]
 SETTINGS = CONFIG["claude_report"]
-MODULES = ["rank_tracker", "cannibalisation", "sitemap_health", "content_decay", "cluster_map", "schema_checker"]
+MODULES = ["quick_wins", "rank_tracker", "cannibalisation", "sitemap_health", "content_decay", "cluster_map",
+           "schema_checker"]
 
 INSTRUCTIONS = """You are a senior SEO analyst. Every Monday you receive the results of six automated SEO checks
 for a website and write a short report for the team's Slack channel.
 
 Write:
 1. One opening line on the overall state of the site this week.
-2. "Top 3 priorities": for each, what is wrong, why it matters for traffic, and the concrete fix.
-   Rank by likely impact on clicks, not by how many issues a module found.
+2. "Top 3 priorities": for each, what is wrong, why it matters for traffic (or AI visibility), and the
+   concrete fix. Start from the ranked quick wins list, but use your judgement on what matters most.
 3. "New this week": anything listed as new since the last run, in one or two lines (skip if nothing is new).
 4. One closing line pointing to the dashboard for the full detail.
 
@@ -69,6 +70,10 @@ def compact_results():
             item["queries"] = [{"query": x["query"], "severity": x["severity"], "recommendation": x["recommendation"],
                                 "pages": [f"{u['page']} (position {u['position']}, {u['clicks']} clicks)" for u in x["urls"]]}
                                for x in r["rows"]]
+        if name == "quick_wins":
+            item["top_wins"] = [f"{w['rank']}. [{w['type']}, impact {w['impact']}, effort {w['effort']}] {w['title']}"
+                                for w in r["rows"][:12]]
+            item["issues"] = []
         if name == "sitemap_health":
             item["issues"] = [f"{i['severity']}: {i['issue']} ({i['page']})" for i in r.get("issues", [])]
         summary[name] = item

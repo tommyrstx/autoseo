@@ -8,6 +8,8 @@
 const DATA = location.pathname.includes("/dashboard/") ? "../outputs/latest/" : "outputs/latest/";
 
 const MODULES = [
+    { id: "quick_wins", title: "Quick wins", render: renderQuickWins, overview: false,
+      intro: "Keywords, backlinks, GEO and fixes in one list, ranked by impact and effort. Each one is a button away from a task." },
     { id: "rank_tracker", title: "Rank tracker", render: renderRank,
       intro: "Weekly Semrush positions for UK, US and DE. Based on the tracker I run at work." },
     { id: "cannibalisation", title: "Cannibalisation", render: renderCannibalisation,
@@ -145,19 +147,7 @@ function dataTable({ columns, rows, filename, filters = [], pageSize = null }) {
         onclick: () => { sortDir = sortKey === c.key ? -sortDir : 1; sortKey = c.key; draw(); },
     }, c.label, h("span", { class: "arrow" }))));
 
-    function downloadCsv() {
-        const cell = (v) => {
-            if (Array.isArray(v)) v = v.join("; ");
-            else if (v && typeof v === "object") v = JSON.stringify(v);
-            v = v === null || v === undefined ? "" : String(v);
-            return /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v;
-        };
-        const lines = [columns.map((c) => cell(c.label)).join(",")]
-            .concat(visibleRows().map((r) => columns.map((c) => cell(valueOf(c, r))).join(",")));
-        const blob = new Blob([lines.join("\n")], { type: "text/csv" });
-        const a = h("a", { href: URL.createObjectURL(blob), download: filename });
-        document.body.append(a); a.click(); a.remove();
-    }
+    const downloadCsv = () => saveCsv(columns, visibleRows(), filename, valueOf);
 
     const tools = h("div", { class: "table-tools" },
         h("input", { type: "search", placeholder: "Filter rows…", oninput: (e) => { query = e.target.value; draw(); } }),
@@ -171,6 +161,21 @@ function dataTable({ columns, rows, filename, filters = [], pageSize = null }) {
     return h("div", {}, tools, h("div", { class: "table-wrap" }, h("table", { class: "data" }, h("thead", {}, headRow), tbody)));
 }
 
+/** Save rows as a CSV file. valueOf(column, row) picks each cell's value. */
+function saveCsv(columns, rows, filename, valueOf = (c, r) => r[c.key]) {
+    const cell = (v) => {
+        if (Array.isArray(v)) v = v.join("; ");
+        else if (v && typeof v === "object") v = JSON.stringify(v);
+        v = v === null || v === undefined ? "" : String(v);
+        return /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v;
+    };
+    const lines = [columns.map((c) => cell(c.label)).join(",")]
+        .concat(rows.map((r) => columns.map((c) => cell(valueOf(c, r))).join(",")));
+    const blob = new Blob([lines.join("\n")], { type: "text/csv" });
+    const a = h("a", { href: URL.createObjectURL(blob), download: filename });
+    document.body.append(a); a.click(); a.remove();
+}
+
 // Shared Chart.js look: recessive grid, text in text colours
 function chartDefaults() {
     Chart.defaults.color = css("--muted");
@@ -182,6 +187,101 @@ function chartDefaults() {
     Chart.defaults.plugins.tooltip.titleColor = css("--text");
     Chart.defaults.plugins.tooltip.bodyColor = css("--text");
     Chart.defaults.plugins.tooltip.padding = 10;
+}
+
+// ---------------------------------------------------------------------------
+// 0. Quick wins: one ranked, actionable list
+// ---------------------------------------------------------------------------
+// Buttons: "Create task" opens a pre-filled GitHub issue (a real, tracked task, no server needed),
+// "Copy fix" copies the action (and any code snippet), "Done" / "Dismiss" are remembered in this browser.
+
+const WIN_STORE = "seo-hub-quick-wins";
+const winState = () => JSON.parse(localStorage.getItem(WIN_STORE) || "{}");
+function setWinState(id, value) {
+    const s = winState();
+    if (value) s[id] = value; else delete s[id];
+    localStorage.setItem(WIN_STORE, JSON.stringify(s));
+}
+
+const TYPE_ICON = { Keyword: "🔑", Backlink: "🔗", GEO: "✨", Fix: "🛠" };
+const IMPACT_STATUS = { High: "critical", Medium: "serious", Low: "warning" };
+
+function taskUrl(w, repoUrl) {
+    const body = [
+        `**${w.type} quick win** (impact ${w.impact}, effort ${w.effort}: ${w.effort_label})`, "",
+        `**Page:** ${w.page}`, "", `**Why:** ${w.why}`, "", `**What to do:** ${w.action}`, "",
+        w.est_clicks ? `**Estimated upside:** about ${w.est_clicks} clicks a month` : "",
+        `**Source:** ${w.source}`, "", "_Created from the SEO Automation Hub dashboard._",
+    ].filter((x) => x !== "").join("\n");
+    return `${repoUrl}/issues/new?title=${encodeURIComponent(w.title)}&body=${encodeURIComponent(body)}`;
+}
+
+function renderQuickWins(d, panel, mod) {
+    const repoUrl = state.summary?.repo_url || "";
+    const filt = { type: "", impact: "", effort: "", q: "", showClosed: false };
+    const list = h("div", { class: "wins" });
+    const count = h("span", { class: "count" });
+
+    const select = (label, key, options) => h("select", { onchange: (e) => { filt[key] = e.target.value; draw(); } },
+        h("option", { value: "" }, `${label}: all`), options.map((o) => h("option", { value: o }, o)));
+
+    const visible = () => {
+        const st = winState();
+        return d.rows.filter((w) => (!filt.type || w.type === filt.type) && (!filt.impact || w.impact === filt.impact)
+            && (!filt.effort || w.effort === filt.effort) && (filt.showClosed || !st[w.id])
+            && (!filt.q || `${w.title} ${w.page} ${w.why}`.toLowerCase().includes(filt.q.toLowerCase())));
+    };
+
+    function card(w) {
+        const st = winState()[w.id];
+        const copyBtn = h("button", { class: "btn", onclick: async () => {
+            await navigator.clipboard.writeText(w.copy_text);
+            copyBtn.textContent = "Copied"; setTimeout(() => (copyBtn.textContent = "Copy fix"), 1500);
+        } }, "Copy fix");
+        return h("article", { class: `win${st ? " closed" : ""}` },
+            h("div", { class: "win-rank" }, `#${w.rank}`),
+            h("div", { class: "win-body" },
+                h("div", { class: "win-tags" },
+                    h("span", { class: "chip" }, `${TYPE_ICON[w.type] || ""} ${w.type}`),
+                    h("span", { class: `pill s-${IMPACT_STATUS[w.impact]}` }, `${w.impact} impact`),
+                    h("span", { class: "chip" }, `Effort ${w.effort}: ${w.effort_label}`),
+                    w.est_clicks ? h("span", { class: "chip up" }, `+${fmt(w.est_clicks)} clicks / month`) : "",
+                    st ? h("span", { class: "chip" }, st === "done" ? "✓ Done" : "Dismissed") : ""),
+                h("h3", {}, w.title),
+                h("div", { class: "mono muted" }, w.page),
+                h("p", {}, w.why),
+                h("p", { class: "win-action" }, h("b", {}, "What to do: "), w.action),
+                h("div", { class: "win-buttons" },
+                    repoUrl ? h("a", { class: "btn primary", href: taskUrl(w, repoUrl), target: "_blank", rel: "noopener" }, "Create task") : "",
+                    copyBtn,
+                    st ? h("button", { class: "btn", onclick: () => { setWinState(w.id, null); draw(); } }, "Undo")
+                       : [h("button", { class: "btn", onclick: () => { setWinState(w.id, "done"); draw(); } }, "Mark done"),
+                          h("button", { class: "btn", onclick: () => { setWinState(w.id, "dismissed"); draw(); } }, "Dismiss")])));
+    }
+
+    function draw() {
+        const rows = visible();
+        list.replaceChildren(...(rows.length ? rows.map(card) : [h("p", { class: "muted" }, "Nothing left here. Nice work.")]));
+        const closed = Object.keys(winState()).filter((id) => d.rows.some((w) => w.id === id)).length;
+        count.textContent = `${rows.length} shown · ${closed} done or dismissed`;
+    }
+
+    const csvColumns = ["rank", "type", "title", "page", "impact", "effort", "est_clicks", "why", "action", "source"]
+        .map((k) => ({ key: k, label: k }));
+    panel.append(panelHead(mod, d), kpiTiles(d.kpis), newBox(d),
+        h("div", { class: "card" },
+            h("div", { class: "table-tools" },
+                h("input", { type: "search", placeholder: "Search wins…", oninput: (e) => { filt.q = e.target.value; draw(); } }),
+                select("Type", "type", ["Keyword", "Backlink", "GEO", "Fix"]),
+                select("Impact", "impact", ["High", "Medium", "Low"]),
+                select("Effort", "effort", ["S", "M", "L"]),
+                h("label", { class: "check" }, h("input", { type: "checkbox", onchange: (e) => { filt.showClosed = e.target.checked; draw(); } }),
+                    " Show done and dismissed"),
+                h("button", { class: "btn", onclick: () => saveCsv(csvColumns, visible(), "quick_wins.csv") }, "Download CSV"),
+                count),
+            h("p", { class: "hint" }, "Ranked by impact and effort: big, easy wins first. \"Create task\" opens a pre-filled GitHub issue. Done and dismissed are saved in this browser."),
+            list));
+    draw();
 }
 
 // ---------------------------------------------------------------------------
@@ -464,9 +564,11 @@ const NODE_STATUS = {
     missing: { colour: "--critical", label: "No link either way" },
     orphan: { colour: "--critical", label: "Orphan" },
     "wrong-cluster": { colour: "--serious", label: "Possible wrong cluster" },
+    "broken-target": { colour: "--critical", label: "Other sites link here, but the page is missing or redirects" },
 };
 
 function linkStatus(n) {
+    if (n.status === "broken-target") return "detached";      // not part of the site: no link at all
     if (n.pillar_to_spoke && n.spoke_to_pillar) return "healthy";
     if (n.pillar_to_spoke || n.spoke_to_pillar) return "one-way";
     return "missing";
@@ -480,7 +582,10 @@ function renderCluster(d, panel, mod) {
         h("span", {}, h("i", { style: `border-color:${css("--good")}` }), "Pillar and spoke link both ways"),
         h("span", {}, h("i", { style: `border-color:${css("--warning")}` }), "Only one way"),
         h("span", {}, h("i", { style: `border-color:${css("--critical")};border-top-style:dashed` }), "Missing both ways"),
-        h("span", {}, h("span", { class: "swatch", style: `background:${css("--serious")};border-radius:50%` }), "Possible wrong cluster"));
+        h("span", {}, h("span", { class: "swatch", style: `background:${css("--serious")};border-radius:50%` }), "Possible wrong cluster"),
+        h("span", {}, h("span", { class: "swatch", style: `border:2px solid ${css("--good")};border-radius:50%` }), "No backlinks (hollow)"),
+        h("span", {}, h("span", { class: "swatch", style: `border:2px dashed ${css("--critical")};border-radius:50%` }), "Unconnected: backlinks to a missing page"),
+        h("span", {}, "↗ = websites linking to the page"));
 
     panel.append(panelHead(mod, d), kpiTiles(d.kpis), newBox(d),
         h("div", { class: "grid-tree" },
@@ -508,6 +613,7 @@ function renderCluster(d, panel, mod) {
             { key: "cross_cluster_links", label: "Cross-cluster", num: true },
             { key: "inbound_links", label: "Inbound", num: true },
             { key: "crawl_depth", label: "Depth", num: true, render: (r) => r.crawl_depth ?? "unreachable" },
+            { key: "referring_domains", label: "Backlinks", num: true },
             { key: "issues", label: "Issues", value: (r) => r.issues.join("; "),
               render: (r) => r.issues.map((i) => h("div", {}, i)) },
         ],
@@ -540,10 +646,12 @@ function drawTree(d, wrap, side) {
         g.selectAll("path").data(root.links()).join("path")
             .attr("fill", "none")
             .attr("stroke-width", (l) => (l.target.depth === 2 ? 2 : 1.5))
-            .attr("stroke", (l) => l.target.depth === 2 ? css(NODE_STATUS[linkStatus(l.target.data)].colour) : css("--neutral"))
+            .attr("stroke", (l) => l.target.depth !== 2 ? css("--neutral")
+                : linkStatus(l.target.data) === "detached" ? "none"
+                : css(NODE_STATUS[linkStatus(l.target.data)].colour))
             .attr("stroke-dasharray", (l) => (l.target.depth === 2 && linkStatus(l.target.data) === "missing" ? "5,4" : null))
             .attr("d", d3.linkHorizontal().x((n) => n.y).y((n) => n.x))
-            .append("title").text((l) => l.target.depth === 2
+            .append("title").text((l) => l.target.depth === 2 && linkStatus(l.target.data) !== "detached"
                 ? `${NODE_STATUS[linkStatus(l.target.data)].label}: pillar → spoke ${l.target.data.pillar_to_spoke ? "yes" : "no"}, spoke → pillar ${l.target.data.spoke_to_pillar ? "yes" : "no"}`
                 : "");
 
@@ -559,18 +667,32 @@ function drawTree(d, wrap, side) {
                 render();
             });
 
+        // Filled dot = has backlinks. Hollow dot = no website links to it. Dashed = page is missing.
+        const noLinks = (n) => n.depth === 2 && (n.data.backlinks === 0 || n.data.status === "broken-target");
         node.append("circle")
             .attr("r", (n) => (n.depth === 2 ? 5 : 7))
-            .attr("fill", (n) => n.depth === 2 ? css(NODE_STATUS[n.data.status].colour)
-                : n._children ? css("--muted") : css("--accent"));
+            .attr("fill", (n) => noLinks(n) ? css("--surface")
+                : n.depth === 2 ? css(NODE_STATUS[n.data.status].colour)
+                : n._children ? css("--muted") : css("--accent"))
+            // .style (not .attr) so it wins over the stylesheet's default outline
+            .style("stroke", (n) => noLinks(n) ? css(NODE_STATUS[n.data.status].colour) : null)
+            .style("stroke-width", (n) => (noLinks(n) ? "2px" : null))
+            .style("stroke-dasharray", (n) => (n.data.status === "broken-target" ? "2,2" : null));
         node.append("text")
             .attr("x", (n) => (n.depth === 2 ? 10 : -4))
             .attr("dy", (n) => (n.depth === 2 ? "0.32em" : "-0.9em"))
             .text((n) => n.data.name + (n._children ? `  (+${n._children.length})` : ""));
-        node.filter((n) => n.depth === 2 && ["orphan", "wrong-cluster"].includes(n.data.status))
+        node.filter((n) => n.depth === 2)
             .append("text").attr("class", "tag").attr("dy", "0.32em")
             .attr("x", function () { return 14 + this.parentNode.querySelector("text").getComputedTextLength(); })
-            .text((n) => (n.data.status === "orphan" ? "orphan" : "wrong cluster?"));
+            .text((n) => {
+                const b = n.data.backlinks ?? 0;
+                if (n.data.status === "broken-target") return `↗ ${b}  page missing, links wasted`;
+                const tags = [b ? `↗ ${b}` : "no backlinks"];
+                if (n.data.status === "orphan") tags.push("orphan");
+                if (n.data.status === "wrong-cluster") tags.push("wrong cluster?");
+                return tags.join("  ·  ");
+            });
     }
     render();
 }
@@ -582,7 +704,7 @@ function showDetails(d, node, side) {
     const row = d.rows.find((r) => r.page === url);
     const status = node.status in NODE_STATUS ? NODE_STATUS[node.status].label : node.status;
 
-    side.replaceChildren(
+    side.replaceChildren(...[
         h("h3", {}, node.name),
         h("div", { class: "mono muted" }, url),
         h("p", {}, "Status: ", h("b", {}, status), row ? `  ·  depth ${row.crawl_depth ?? "unreachable"}` : ""),
@@ -593,8 +715,14 @@ function showDetails(d, node, side) {
         outbound.length ? h("ul", {}, outbound.map((e) => h("li", {}, h("span", { class: "mono" }, shortPage(e.to)),
             e.cross_cluster ? h("span", { class: "muted" }, " (other cluster)") : "")))
             : h("p", { class: "muted" }, "None."),
+        h("h4", {}, `Backlinks (${node.backlinks ?? 0} websites)`),
+        (d.backlinks?.[url] || []).length
+            ? h("ul", {}, d.backlinks[url].map((b) => h("li", {}, h("span", { class: "mono" }, b.domain),
+                h("span", { class: "muted" }, ` authority ${b.authority}, “${b.anchor}”`))))
+            : h("p", { class: "down" }, "No other website links to this page."),
         row && row.suggestions.length ? [h("h4", {}, "Suggested fixes"), h("ul", {}, row.suggestions.map((s) => h("li", {}, s)))] : "",
-        h("p", { class: "muted", style: "font-size:.78rem;margin-top:12px" }, "Counts contextual links in the article body only."));
+        h("p", { class: "muted", style: "font-size:.78rem;margin-top:12px" }, "Counts contextual links in the article body only."),
+    ].flat().filter(Boolean));
 }
 
 // ---------------------------------------------------------------------------
@@ -696,6 +824,7 @@ async function init() {
             "No results yet. Run the workflow (or python scripts/run_all.py) first."));
         return;
     }
+    state.summary = summary;
     const results = await Promise.all(MODULES.map((m) => loadJson(m.id).catch(() => null)));
     MODULES.forEach((m, i) => (state.data[m.id] = results[i]));
 
@@ -703,7 +832,8 @@ async function init() {
     document.getElementById("last-run").textContent =
         `Last run: ${when.toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short", timeZone: "UTC" })} UTC`;
     document.getElementById("top-links").append(
-        h("a", { class: "primary", href: summary.run_url || summary.actions_url, target: "_blank", rel: "noopener" },
+        h("a", { class: "primary", href: "report.html" }, "Reporting"),
+        h("a", { href: summary.run_url || summary.actions_url, target: "_blank", rel: "noopener" },
             summary.run_url ? "View this run on GitHub Actions" : "GitHub Actions"),
         h("a", { href: summary.site_url, target: "_blank", rel: "noopener" }, "Demo site"),
         h("a", { href: summary.repo_url, target: "_blank", rel: "noopener" }, "Code"));
@@ -717,7 +847,7 @@ async function init() {
     const panels = document.getElementById("panels");
     for (const m of MODULES) {
         const s = summary.modules.find((x) => x.module === m.id) || { status: "failed", headline: "No result", new_count: 0 };
-        overview.append(h("button", { class: `ov-card st-${s.status}`, "data-id": m.id, onclick: () => showTab(m.id) },
+        if (m.overview !== false) overview.append(h("button", { class: `ov-card st-${s.status}`, "data-id": m.id, onclick: () => showTab(m.id) },
             h("h3", {}, m.title, pill(s.status)),
             h("p", {}, s.headline),
             s.new_count ? h("div", { class: "new" }, `${s.new_count} new since last run`) : ""));
@@ -727,4 +857,5 @@ async function init() {
     showTab(location.hash.slice(1) || MODULES[0].id);
 }
 
-init();
+// Only on the main dashboard page (report.html reuses the helpers in this file)
+if (document.getElementById("tabs")) init();

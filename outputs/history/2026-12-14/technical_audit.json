@@ -1,6 +1,6 @@
 {
   "module": "technical_audit",
-  "run_at": "2026-12-14T12:18:55Z",
+  "run_at": "2026-12-14T15:24:43Z",
   "status": "critical",
   "headline": "17 issue types (3 issues, 8 warnings, 6 opportunities), 5 high priority, 12 of 12 confirmed by the own crawler",
   "kpis": [

@@ -1,7 +1,7 @@
 """
 Generates realistic dummy SEO data for the demo site.
 
-1. Semrush-style weekly position snapshots for UK, US and DE  -> data/semrush/
+1. Semrush-style weekly position snapshots (US database)  -> data/semrush/
 2. Search Console-style exports for two 28-day periods       -> data/gsc/
 
 Repeatable: every number comes from a random generator seeded with a fixed seed
@@ -32,7 +32,7 @@ SEED = 2026
 HISTORY_WEEKS = 8
 
 # ---------------------------------------------------------------------------
-# Keywords we "track in Semrush": (keyword, page path, UK monthly volume, typical UK position, style)
+# Keywords tracked in Semrush: (keyword, page path, base monthly volume, typical position, style)
 # style: steady = small wobble, wave = slow climb and fall, swing = big jumps week to week
 # ---------------------------------------------------------------------------
 KEYWORDS = [
@@ -78,10 +78,9 @@ KEYWORDS = [
     ("brewline", "", 320, 1, "steady"),
 ]
 
-# How each market differs from the UK: volume multiplier and how much harder it is to rank
-MARKETS = {"uk": {"volume": 1.0, "harder_by": 0},
-           "us": {"volume": 3.2, "harder_by": 5},
-           "de": {"volume": 0.4, "harder_by": 2}}
+# Keyword database(s) to track. One database: Semrush US.
+# volume = multiplier on the base volumes above; harder_by = how much harder it is to rank there
+MARKETS = {"us": {"volume": 3.2, "harder_by": 0}}
 
 
 # ---------------------------------------------------------------------------

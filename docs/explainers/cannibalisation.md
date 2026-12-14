@@ -39,4 +39,4 @@ Recommendations live in one dictionary, so the logic is written down in plain wo
 
 ## 5. Interview question
 **"Isn't merging cold brew guide and cold brew makers wrong? One is a how-to, one is a product round-up."**
-Fair challenge. The rule is deliberately simple and explainable, and intent is the next thing I would add: for example, if the secondary page gets most of its clicks from its *own* queries (like "cold brew maker"), recommend re-targeting instead of merging. The tool gives a starting point; the SEO still makes the call.
+Fair challenge. The rule is deliberately simple and explainable, and intent is the natural next addition: for example, if the secondary page gets most of its clicks from its *own* queries (like "cold brew maker"), recommend re-targeting instead of merging. The tool gives a starting point; the SEO still makes the call.

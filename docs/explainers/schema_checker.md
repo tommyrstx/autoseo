@@ -39,4 +39,4 @@ Detects an FAQ section from the page content itself, so FAQ schema is only expec
 
 ## 5. Interview question
 **"Google cut back FAQ rich results. Why still check for FAQPage?"**
-FAQ rich results now show mainly for authoritative government and health sites, but the markup still helps machines understand the page, and the check is driven by config. If a client decides FAQ schema is not worth it, I would remove it from the expected types in one line rather than change the code.
+FAQ rich results now show mainly for authoritative government and health sites, but the markup still helps machines understand the page, and the check is driven by config. If a client decides FAQ schema is not worth it, it comes out of the expected types in one line, with no code change.

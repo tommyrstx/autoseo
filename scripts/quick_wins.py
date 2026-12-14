@@ -3,8 +3,8 @@ Module 7: Quick wins
 
 One ranked to-do list that combines four kinds of opportunity:
   Keyword  - queries ranking just off the top spots, where a small push brings real clicks (Search Console)
-  Backlink - links we are losing (backlinks to broken pages), and sites that link to competitors but not us (Semrush)
-  GEO      - AI prompts where competitors are mentioned and we are not (Semrush AI visibility)
+  Backlink - links being lost (backlinks to broken pages), and sites that link to competitors but not to the site (Semrush)
+  GEO      - AI prompts where competitors are mentioned and the site is not (Semrush AI visibility)
   Fix      - the most important findings from the six checking modules
 
 Every win gets an impact (High / Medium / Low) and an effort:
@@ -24,6 +24,7 @@ import pandas as pd
 from common import CONFIG, ROOT, short_path, write_output
 
 RULES = CONFIG["quick_wins"]
+BRAND = CONFIG["reporting"]["brand"]
 PATHS = CONFIG["paths"]
 LATEST = ROOT / PATHS["outputs_latest"]
 
@@ -120,7 +121,7 @@ def backlink_wins(cluster):
             if authority < RULES["min_gap_authority"] or count < RULES["min_gap_competitors"]:
                 continue
             wins.append(win("Backlink", f"Get a link from {r['domain']}", r["suggested_page"],
-                            f"Authority {authority}. Already links to {r['links_to_competitors']}, but not to us.",
+                            f"Authority {authority}. Already links to {r['links_to_competitors']}, but not to {BRAND}.",
                             f"Pitch {short_path(r['suggested_page'])} to {r['domain']}: show why it is a better or "
                             f"newer resource than the competitor pages they link to.",
                             "High" if authority >= 60 else "Medium", "L", "Semrush backlink gap"))
@@ -141,7 +142,7 @@ def geo_wins():
             continue
         rivals = sorted({c for cell in g["competitors_mentioned"] for c in cell.split("; ") if c})
         wins.append(win("GEO", f"Get cited for \"{prompt}\"", page,
-                        f"AI answers on {theirs} of {len(g)} platforms mention {', '.join(rivals)}, and none mention us.",
+                        f"AI answers on {theirs} of {len(g)} platforms mention {', '.join(rivals)}, and none mention {BRAND}.",
                         f"Make {short_path(page)} the clearest answer to \"{prompt}\": a direct 2 to 3 sentence answer "
                         f"near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that "
                         f"answer the question plainly.",

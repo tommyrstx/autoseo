@@ -36,4 +36,4 @@ An orphan is simply a page with zero internal links pointing to it, from anywher
 
 ## 5. Interview question
 **"Why compare against a YAML plan instead of working the clusters out automatically?"**
-Because the plan is a business decision: which topics you want to own and which page leads each one. The tool's job is to check the site matches the plan. Grouping pages automatically (for example with embeddings) would be a useful extra to *suggest* a plan, but I would still want a human to confirm it.
+Because the plan is a business decision: which topics you want to own and which page leads each one. The tool's job is to check the site matches the plan. Grouping pages automatically (for example with embeddings) would be a useful extra to *suggest* a plan, but a human should still confirm it.

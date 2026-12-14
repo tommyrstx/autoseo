@@ -18,7 +18,7 @@ Six modules and three data sources produce dozens of findings, and a team cannot
 | Type | Rule (settings in `config.yml` under `quick_wins`) | Impact, effort |
 |---|---|---|
 | **Keyword** | A query ranking 4 to 15 with 500+ impressions. Extra clicks are estimated as if the page climbs 3 places (never above position 2), using a standard click-through curve. Only the best query per page, top 10, and at least +25 clicks. | High at 60+ clicks, Medium at 30+; effort M |
-| **Backlink** | 1) Websites link to a page that is missing or redirects: *reclaim them*. 2) A page with 1,000+ impressions but no backlinks: *earn its first links*. 3) A site with authority 40+ that links to 2+ competitors but not to us: *pitch it*. | 1) High, S. 2) Medium, L. 3) High or Medium by authority, L |
+| **Backlink** | 1) Websites link to a page that is missing or redirects: *reclaim them*. 2) A page with 1,000+ impressions but no backlinks: *earn its first links*. 3) A site with authority 40+ that links to 2+ competitors but not to the site: *pitch it*. | 1) High, S. 2) Medium, L. 3) High or Medium by authority, L |
 | **GEO** | An AI prompt where **no** platform mentions Brewline but **4 or more of 5** mention a competitor | Medium, M |
 | **Fix** | The important findings from the six modules: sitemap errors and warnings, schema problems, missing cluster links, cannibalisation, content decay | Follows each module's severity |
 
@@ -47,7 +47,7 @@ A realistic upside: "climb 3 places", never "reach number 1", so the estimates c
 ```python
 if ours > RULES["geo_max_our_platforms"] or theirs < RULES["geo_min_competitor_platforms"]:
 ```
-The GEO rule: only flag prompts where competitors are clearly being named and we are not.
+The GEO rule: only flag prompts where competitors are clearly being named and the brand is not.
 
 ## 5. Interview question
 **"How do you compare a backlink with a title fix? They are not the same unit."**

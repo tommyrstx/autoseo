@@ -11,9 +11,9 @@ const MODULES = [
     { id: "quick_wins", title: "Quick wins", render: renderQuickWins, overview: false,
       intro: "Keywords, backlinks, GEO and fixes in one list, ranked by impact and effort. Each one is a button away from a task." },
     { id: "rank_tracker", title: "Rank tracker", render: renderRank,
-      intro: "Weekly Semrush positions for UK, US and DE. Based on the tracker I run at work." },
+      intro: "Weekly Semrush positions from the US keyword database: page 1 entries and drops, big movers and the 8-week trend." },
     { id: "cannibalisation", title: "Cannibalisation", render: renderCannibalisation,
-      intro: "Queries where two of our pages compete in Google (Search Console, last 28 days)." },
+      intro: "Queries where two pages on the site compete in Google (Search Console, last 28 days)." },
     { id: "sitemap_health", title: "Sitemap health", render: renderSitemap,
       intro: "Every URL in sitemap.xml, fetched live and checked for the basics." },
     { id: "content_decay", title: "Content decay", render: renderDecay,
@@ -32,7 +32,7 @@ const STATUS = {
 };
 
 // Fixed market colours (validated for colour-blind separation on the dark surface)
-const MARKET_COLOURS = { UK: "#338ced", US: "#e76624", DE: "#00a888" };
+const MARKET_COLOURS = { US: "#338ced", UK: "#e76624", DE: "#00a888" };
 const CSS = getComputedStyle(document.documentElement);
 const css = (name) => CSS.getPropertyValue(name).trim();
 
@@ -299,10 +299,12 @@ function renderRank(d, panel, mod) {
 
     panel.append(panelHead(mod, d), kpiTiles(d.kpis), newBox(d),
         h("div", { class: "card" },
-            h("div", { class: "panel-head" }, h("h3", {}, "Market"), switcher),
+            markets.length > 1 ? h("div", { class: "panel-head" }, h("h3", {}, "Market"), switcher)
+                : h("h3", {}, `Keyword database: ${markets[0]}`),
             marketKpis,
             h("h3", {}, "Average position, last 8 weeks"),
-            h("p", { class: "hint" }, "Lower is better, so the axis is flipped: up means climbing. Selected market in bold."),
+            h("p", { class: "hint" }, "Lower is better, so the axis is flipped: up means climbing."
+                + (markets.length > 1 ? " Selected market in bold." : "")),
             h("div", { class: "chart-box" }, canvas)),
         h("div", { class: "card" }, h("h3", {}, "Movers"), tableBox));
 
@@ -322,7 +324,7 @@ function renderRank(d, panel, mod) {
             interaction: { mode: "index", intersect: false },
             scales: { y: { reverse: true, title: { display: true, text: "Average position" } } },
             plugins: {
-                legend: { position: "top", align: "end", labels: { usePointStyle: true, pointStyle: "circle", boxWidth: 8, boxHeight: 8 } },
+                legend: { display: markets.length > 1, position: "top", align: "end", labels: { usePointStyle: true, pointStyle: "circle", boxWidth: 8, boxHeight: 8 } },
                 tooltip: { callbacks: { label: (c) => ` ${c.dataset.label}: average position ${c.parsed.y}` } },
             },
         },

@@ -1,10 +1,10 @@
 """
 Module 1: Rank tracker
 
-Based on the SEO tracker I run at work (Google Sheets + Apps Script, fed by
-Semrush exports for UK, DE and US). Rebuilt here in Python with dummy data.
+A Python rebuild of a Google Sheets + Apps Script rank tracker fed by Semrush
+exports. Tracks the Semrush US keyword database, with dummy data.
 
-For each market it compares this week's Semrush snapshot with last week's,
+For each tracked database it compares this week's Semrush snapshot with last week's,
 works out who moved, flags the stories worth telling (entered page 1,
 dropped off page 1, big moves) and builds an 8-week trend.
 
@@ -16,6 +16,7 @@ import pandas as pd
 from common import CONFIG, ROOT, short_path, write_output
 
 RULES = CONFIG["rank_tracker"]
+MARKET_NAMES = {"us": "the US", "uk": "the UK", "de": "Germany"}
 SEMRUSH_DIR = ROOT / CONFIG["paths"]["semrush_dir"]
 
 
@@ -119,8 +120,11 @@ def main():
 
     status = "warning" if dropped > entered else "ok"
     this_week = weeks[RULES["markets"][0].upper()]["this_week"]
-    headline = (f"Week {this_week}: {entered} keywords entered page 1, {dropped} dropped off, "
-                f"{big} moved {RULES['big_move']}+ places across {len(per_market)} markets")
+    where = (MARKET_NAMES.get(RULES["markets"][0], RULES["markets"][0].upper()) if len(per_market) == 1
+             else f"{len(per_market)} markets")
+    kw = lambda n: f"{n} keyword{'' if n == 1 else 's'}"
+    headline = (f"Week {this_week}: {kw(entered)} entered page 1, {dropped} dropped off, "
+                f"{big} moved {RULES['big_move']}+ places in {where}")
 
     kpis = []
     for m, k in per_market.items():

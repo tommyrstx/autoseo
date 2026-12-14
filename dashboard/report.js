@@ -119,7 +119,7 @@ function draw() {
 
     const seo = seoFor(r.start, r.end), seoPrev = hasPrev ? seoFor(r.prevStart, r.prevEnd) : null;
     const geo = geoFor(r.start, r.end), geoPrev = hasPrev ? geoFor(r.prevStart, r.prevEnd) : null;
-    const us = geo.brands[0], usPrev = geoPrev?.brands[0];
+    const own = geo.brands[0], ownPrev = geoPrev?.brands[0];      // the own brand is always first in the list
     const showSeo = F.channel !== "geo", showGeo = F.channel !== "seo";
 
     // 1. At a glance: SEO and GEO together
@@ -131,10 +131,10 @@ function draw() {
         deltaTile("Avg position", seo.position, seo.position, seoPrev?.position,
             { goodWhenUp: false, show: (v) => (v ? v.toFixed(1) : "–") }));
     if (showGeo) tiles.push(
-        deltaTile(`AI mention rate${F.platform ? ` (${F.platform})` : ""}`, us.rate, us.rate, usPrev?.rate,
+        deltaTile(`AI mention rate${F.platform ? ` (${F.platform})` : ""}`, own.rate, own.rate, ownPrev?.rate,
             { points: true, show: (v) => pct(v) }),
-        deltaTile("AI citations", us.citations, us.citations, usPrev?.citations),
-        deltaTile("AI share of voice", us.share, us.share, usPrev?.share, { points: true, show: (v) => pct(v) }),
+        deltaTile("AI citations", own.citations, own.citations, ownPrev?.citations),
+        deltaTile("AI share of voice", own.share, own.share, ownPrev?.share, { points: true, show: (v) => pct(v) }),
         h("div", { class: "kpi" }, h("div", { class: "label" }, "Rank vs competitors"),
             h("div", { class: "value" }, `${geo.ourRank} of ${R.data.brands.length}`)));
     out.append(h("h2", { class: "section-title" }, "At a glance"), h("div", { class: "kpis" }, tiles));
@@ -201,10 +201,10 @@ function drawGeo(out, r, geo, geoPrev) {
     const trend = h("canvas", { "aria-label": "AI mention rate per brand over time" });
     const byPlatform = h("canvas", { "aria-label": "AI citations per platform and brand" });
     out.append(h("div", { class: "grid-2" },
-        h("div", { class: "card" }, h("h3", {}, "Are we being mentioned? AI mention rate vs competitors"),
+        h("div", { class: "card" }, h("h3", {}, `Is ${R.data.brand} being mentioned? AI mention rate vs competitors`),
             h("p", { class: "hint" }, `Share of the ${R.data.platforms.length > 1 && !F.platform ? "tracked prompts across platforms" : "tracked prompts"} whose AI answer names the brand. 7-day average.`),
             h("div", { class: "chart-box", style: "height:280px" }, trend)),
-        h("div", { class: "card" }, h("h3", {}, "Are we being cited? Citations by platform"),
+        h("div", { class: "card" }, h("h3", {}, `Is ${R.data.brand} being cited? Citations by platform`),
             h("p", { class: "hint" }, "Times an AI answer linked to the brand's site in the selected period."),
             h("div", { class: "chart-box", style: "height:280px" }, byPlatform))));
 
@@ -238,7 +238,7 @@ function drawGeo(out, r, geo, geoPrev) {
         return { brand: b, rate: x.rate, citations: x.citations, share: x.share, position: x.position,
                  change: p && p.rate !== null && x.rate !== null ? x.rate - p.rate : null };
     });
-    out.append(h("div", { class: "card" }, h("h3", {}, "Brewline vs competitors"), dataTable({
+    out.append(h("div", { class: "card" }, h("h3", {}, `${R.data.brand} vs competitors`), dataTable({
         rows: comp, filename: "ai_visibility_competitors.csv", columns: [
             { key: "brand", label: "Brand", render: (x) => h("span", {}, h("span", { class: "swatch", style: `background:${BRAND_COLOURS[brands.indexOf(x.brand)]}` }), x.brand) },
             { key: "rate", label: "Mention rate", num: true, render: (x) => pct(x.rate) },
@@ -253,15 +253,15 @@ function drawGeo(out, r, geo, geoPrev) {
     const prompts = R.data.prompts.filter((p) => (!F.platform || p.platform === F.platform)
         && (!F.cluster || R.data.pages.find((x) => x.page === p.page)?.cluster === F.cluster));
     out.append(h("div", { class: "card" }, h("h3", {}, "Prompt by prompt"),
-        h("p", { class: "hint" }, `Latest snapshot (${R.data.prompts_date}). Which AI answers mention or cite us, and who they name instead.`),
+        h("p", { class: "hint" }, `Latest snapshot (${R.data.prompts_date}). Which AI answers mention or cite ${R.data.brand}, and who they name instead.`),
         dataTable({ rows: prompts, filename: "ai_prompts.csv", columns: [
             { key: "prompt", label: "Prompt" }, { key: "platform", label: "Platform" },
-            { key: "mentioned", label: "Brewline mentioned", render: (x) => x.mentioned ? h("span", { class: "up" }, `✓ yes (#${x.position})`) : h("span", { class: "down" }, "✕ no") },
+            { key: "mentioned", label: `${R.data.brand} mentioned`, render: (x) => x.mentioned ? h("span", { class: "up" }, `✓ yes (#${x.position})`) : h("span", { class: "down" }, "✕ no") },
             { key: "cited_url", label: "Cited page", render: (x) => x.cited_url || "–" },
             { key: "competitors", label: "Competitors named", value: (x) => x.competitors.join(", ") },
-            { key: "page", label: "Our page for this topic" },
+            { key: "page", label: `${R.data.brand} page for this topic` },
         ], filters: [
-            { label: "Brewline", options: ["Mentioned", "Not mentioned"], test: (x, v) => (v === "Mentioned") === x.mentioned },
+            { label: R.data.brand, options: ["Mentioned", "Not mentioned"], test: (x, v) => (v === "Mentioned") === x.mentioned },
             { label: "Competitor", options: brands.slice(1), test: (x, v) => x.competitors.includes(v) },
         ] })));
 }

@@ -34,7 +34,7 @@ paths:
 # ---------- Module settings ----------
 
 rank_tracker:
-  markets: ["uk", "us", "de"]
+  markets: ["us"]                # Semrush keyword database(s): US only
   trend_weeks: 8            # weeks shown on the line chart
   big_move: 5               # flag keywords that move this many places or more
 

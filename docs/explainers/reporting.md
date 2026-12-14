@@ -1,7 +1,7 @@
 # Reporting page (`dashboard/report.html`, data from `scripts/report_data.py`)
 
 ## 1. What problem it solves
-The weekly dashboard answers "what needs fixing?". Reporting answers "how are we doing?", for any date range, with SEO and GEO side by side, so you can report to a client or manager without exporting from three tools.
+The weekly dashboard answers "what needs fixing?". Reporting answers "how is the site doing?", for any date range, with SEO and GEO side by side, so you can report to a client or manager without exporting from three tools.
 
 ## 2. What goes in and what comes out
 - **In:**
@@ -18,14 +18,14 @@ The weekly dashboard answers "what needs fixing?". Reporting answers "how are we
   - Cluster
 - **At a glance:**
   - SEO: organic clicks, impressions, CTR and average position.
-  - GEO: AI mention rate, citations, share of voice, and our rank against competitors.
+  - GEO: AI mention rate, citations, share of voice, and the brand's rank against competitors.
   - Each tile shows its change against the previous period. For average position, going down counts as good.
 - **SEO:** clicks per day, with the previous period as a dashed line; pages with their change against the previous period; top queries.
-- **GEO: "Are we being cited, compared with competitors?"**
+- **GEO: "Is the brand being cited, compared with competitors?"**
   - *Mention rate:* the share of tracked prompts whose AI answer names the brand, shown as a 7-day average against each competitor.
   - *Citations by platform:* how often an AI answer links to the brand's site.
   - *Competitor table:* mention rate, its change, citations, share of voice, and average position in the answer.
-  - *Prompt by prompt:* which answers mention us, which page they cite, and which competitors they name instead.
+  - *Prompt by prompt:* which answers mention the brand, which page they cite, and which competitors they name instead.
 - **Every table** has a "Download CSV" button.
 
 ## 4. The three most important lines
@@ -47,7 +47,7 @@ Share of voice: of all brand mentions in AI answers, how many were ours.
 
 ## 5. Interview question
 **"What's the difference between a mention and a citation in GEO?"**
-A mention is the AI answer naming the brand. A citation is the answer linking to the brand's page as a source. Mentions build awareness; citations can send traffic. So the report tracks both, and the prompt-by-prompt table shows which of our pages AI tools actually quote.
+A mention is the AI answer naming the brand. A citation is the answer linking to the brand's page as a source. Mentions build awareness; citations can send traffic. So the report tracks both, and the prompt-by-prompt table shows which of the site's pages AI tools actually quote.
 
 ## Going live with real data
 - **Search Console API:** stores 16 months of history, so a weekly pull is enough.

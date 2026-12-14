@@ -1,0 +1,1357 @@
+{
+  "module": "technical_audit",
+  "run_at": "2026-12-14T12:18:55Z",
+  "status": "critical",
+  "headline": "17 issue types (3 issues, 8 warnings, 6 opportunities), 5 high priority, 12 of 12 confirmed by the own crawler",
+  "kpis": [
+    {
+      "label": "URLs crawled",
+      "value": 37
+    },
+    {
+      "label": "Issues",
+      "value": 3
+    },
+    {
+      "label": "Warnings",
+      "value": 8
+    },
+    {
+      "label": "Opportunities",
+      "value": 6
+    },
+    {
+      "label": "High priority",
+      "value": 5
+    },
+    {
+      "label": "Confirmed by own crawler",
+      "value": "12/12"
+    },
+    {
+      "label": "Screaming Frog only",
+      "value": 5
+    }
+  ],
+  "rows": [
+    {
+      "issue": "Response Codes: Internal Client Error (4xx)",
+      "category": "Response Codes",
+      "type": "Issue",
+      "priority": "High",
+      "urls": 1,
+      "pct_of_total": 2.7,
+      "description": "Internal URLs that return a 4XX error, such as 404 Not Found.",
+      "how_to_fix": "Fix or remove internal links and sitemap entries pointing to these URLs, or 301 redirect them to the closest live page.",
+      "cross_check": "Confirmed by Sitemap health",
+      "own_module": "Sitemap health",
+      "confirmed_urls": 1,
+      "pages": [
+        {
+          "page": "/blog/coffee-beans/kona-coffee-guide/",
+          "detail": "404 Not Found"
+        }
+      ]
+    },
+    {
+      "issue": "Structured Data: Parse Errors",
+      "category": "Structured Data",
+      "type": "Issue",
+      "priority": "High",
+      "urls": 1,
+      "pct_of_total": 2.7,
+      "description": "URLs with structured data that cannot be parsed, so search engines ignore it.",
+      "how_to_fix": "Fix the JSON-LD syntax so it is valid JSON.",
+      "cross_check": "Confirmed by Schema checker",
+      "own_module": "Schema checker",
+      "confirmed_urls": 1,
+      "pages": [
+        {
+          "page": "/blog/coffee-beans/arabica-vs-robusta/",
+          "detail": "JSON-LD: trailing comma at line 18"
+        }
+      ]
+    },
+    {
+      "issue": "Structured Data: Validation Errors",
+      "category": "Structured Data",
+      "type": "Issue",
+      "priority": "Medium",
+      "urls": 1,
+      "pct_of_total": 2.7,
+      "description": "Structured data missing properties that Google requires for rich results.",
+      "how_to_fix": "Add the missing required properties.",
+      "cross_check": "Confirmed by Schema checker",
+      "own_module": "Schema checker",
+      "confirmed_urls": 1,
+      "pages": [
+        {
+          "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+          "detail": "BlogPosting: missing datePublished, author"
+        }
+      ]
+    },
+    {
+      "issue": "Sitemaps: Non-Indexable URLs in Sitemap",
+      "category": "Sitemaps",
+      "type": "Warning",
+      "priority": "High",
+      "urls": 3,
+      "pct_of_total": 8.11,
+      "description": "URLs in the XML sitemap that are not indexable (error, redirect or noindex).",
+      "how_to_fix": "Only include canonical, indexable 200 URLs in XML sitemaps.",
+      "cross_check": "Confirmed by Sitemap health",
+      "own_module": "Sitemap health",
+      "confirmed_urls": 3,
+      "pages": [
+        {
+          "page": "/blog/coffee-beans/kona-coffee-guide/",
+          "detail": "Client Error"
+        },
+        {
+          "page": "/blog/brewing-methods/v60-brewing-guide/",
+          "detail": "Redirected"
+        },
+        {
+          "page": "/blog/coffee-beans/decaf-explained/",
+          "detail": "noindex"
+        }
+      ]
+    },
+    {
+      "issue": "Sitemaps: Orphan URLs",
+      "category": "Sitemaps",
+      "type": "Warning",
+      "priority": "High",
+      "urls": 1,
+      "pct_of_total": 2.7,
+      "description": "URLs in the XML sitemap that were not found by crawling internal links.",
+      "how_to_fix": "Link to these pages from relevant pages, or remove them from the sitemap if they are not needed.",
+      "cross_check": "Confirmed by Cluster map",
+      "own_module": "Cluster map",
+      "confirmed_urls": 1,
+      "pages": [
+        {
+          "page": "/blog/coffee-equipment/coffee-filters-guide/",
+          "detail": "0 inlinks"
+        }
+      ]
+    },
+    {
+      "issue": "Directives: Noindex",
+      "category": "Directives",
+      "type": "Warning",
+      "priority": "High",
+      "urls": 1,
+      "pct_of_total": 2.7,
+      "description": "URLs that tell search engines not to index them.",
+      "how_to_fix": "Check the noindex is intended. If the page should rank, remove the directive.",
+      "cross_check": "Confirmed by Sitemap health",
+      "own_module": "Sitemap health",
+      "confirmed_urls": 1,
+      "pages": [
+        {
+          "page": "/blog/coffee-beans/decaf-explained/",
+          "detail": "meta robots: noindex, follow"
+        }
+      ]
+    },
+    {
+      "issue": "Response Codes: Internal Redirection (Meta Refresh)",
+      "category": "Response Codes",
+      "type": "Warning",
+      "priority": "Medium",
+      "urls": 1,
+      "pct_of_total": 2.7,
+      "description": "Internal URLs that redirect using a meta refresh instead of a server-side redirect.",
+      "how_to_fix": "Use a 301 redirect where possible, and update links to point to the final URL.",
+      "cross_check": "Confirmed by Sitemap health",
+      "own_module": "Sitemap health",
+      "confirmed_urls": 1,
+      "pages": [
+        {
+          "page": "/blog/brewing-methods/v60-brewing-guide/",
+          "detail": "Meta refresh to /blog/brewing-methods/pour-over-guide/"
+        }
+      ]
+    },
+    {
+      "issue": "H1: Multiple",
+      "category": "H1",
+      "type": "Warning",
+      "priority": "Medium",
+      "urls": 1,
+      "pct_of_total": 2.7,
+      "description": "Pages with more than one H1.",
+      "how_to_fix": "Use one H1 that describes the page, and H2s for sections.",
+      "cross_check": "Confirmed by Sitemap health",
+      "own_module": "Sitemap health",
+      "confirmed_urls": 1,
+      "pages": [
+        {
+          "page": "/blog/coffee-equipment/gooseneck-kettles/",
+          "detail": "2 H1s"
+        }
+      ]
+    },
+    {
+      "issue": "Canonicals: Missing",
+      "category": "Canonicals",
+      "type": "Warning",
+      "priority": "Medium",
+      "urls": 1,
+      "pct_of_total": 2.7,
+      "description": "Pages without a canonical link element.",
+      "how_to_fix": "Add a self-referencing canonical to every indexable page.",
+      "cross_check": "Confirmed by Sitemap health",
+      "own_module": "Sitemap health",
+      "confirmed_urls": 1,
+      "pages": [
+        {
+          "page": "/blog/brewing-methods/turkish-coffee/",
+          "detail": "No canonical"
+        }
+      ]
+    },
+    {
+      "issue": "Security: Missing Content-Security-Policy Header",
+      "category": "Security",
+      "type": "Warning",
+      "priority": "Low",
+      "urls": 32,
+      "pct_of_total": 86.49,
+      "description": "URLs missing a Content-Security-Policy response header.",
+      "how_to_fix": "Set a Content-Security-Policy header to reduce the risk of cross-site scripting.",
+      "cross_check": "Screaming Frog only",
+      "own_module": null,
+      "confirmed_urls": 0,
+      "pages": [
+        {
+          "page": "/",
+          "detail": ""
+        },
+        {
+          "page": "/about/",
+          "detail": ""
+        },
+        {
+          "page": "/contact/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/pour-over-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/french-press-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/cold-brew-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/aeropress-recipes/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/espresso-at-home/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/moka-pot-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/chemex-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/turkish-coffee/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/siphon-brewing/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/arabica-vs-robusta/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/single-origin-vs-blend/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/light-vs-dark-roast/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/colombian-coffee-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/how-to-store-coffee-beans/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/decaf-explained/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/coffee-processing-methods/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/best-burr-grinders/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/best-coffee-scales/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/french-press-buying-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/cold-brew-makers/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/gooseneck-kettles/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/milk-frothers/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/coffee-filters-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "issue": "Security: Missing Secure Referrer-Policy Header",
+      "category": "Security",
+      "type": "Warning",
+      "priority": "Low",
+      "urls": 32,
+      "pct_of_total": 86.49,
+      "description": "URLs missing a secure Referrer-Policy response header.",
+      "how_to_fix": "Set Referrer-Policy to 'strict-origin-when-cross-origin' or stricter.",
+      "cross_check": "Screaming Frog only",
+      "own_module": null,
+      "confirmed_urls": 0,
+      "pages": [
+        {
+          "page": "/",
+          "detail": ""
+        },
+        {
+          "page": "/about/",
+          "detail": ""
+        },
+        {
+          "page": "/contact/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/pour-over-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/french-press-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/cold-brew-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/aeropress-recipes/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/espresso-at-home/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/moka-pot-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/chemex-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/turkish-coffee/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/brewing-methods/siphon-brewing/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/arabica-vs-robusta/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/single-origin-vs-blend/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/light-vs-dark-roast/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/colombian-coffee-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/how-to-store-coffee-beans/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/decaf-explained/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-beans/coffee-processing-methods/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/best-burr-grinders/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/best-coffee-scales/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/french-press-buying-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/cold-brew-makers/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/gooseneck-kettles/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/milk-frothers/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/coffee-filters-guide/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "issue": "Content: Low Content Pages",
+      "category": "Content",
+      "type": "Opportunity",
+      "priority": "Medium",
+      "urls": 26,
+      "pct_of_total": 70.27,
+      "description": "Pages with a word count below 200, which may be too thin to rank.",
+      "how_to_fix": "Expand the content to fully answer the topic, or merge thin pages into stronger ones.",
+      "cross_check": "Screaming Frog only",
+      "own_module": null,
+      "confirmed_urls": 0,
+      "pages": [
+        {
+          "page": "/blog/brewing-methods/pour-over-guide/",
+          "detail": "142 words"
+        },
+        {
+          "page": "/blog/brewing-methods/french-press-guide/",
+          "detail": "156 words"
+        },
+        {
+          "page": "/blog/brewing-methods/cold-brew-guide/",
+          "detail": "171 words"
+        },
+        {
+          "page": "/blog/brewing-methods/aeropress-recipes/",
+          "detail": "138 words"
+        },
+        {
+          "page": "/blog/brewing-methods/espresso-at-home/",
+          "detail": "149 words"
+        },
+        {
+          "page": "/blog/brewing-methods/moka-pot-guide/",
+          "detail": "133 words"
+        },
+        {
+          "page": "/blog/brewing-methods/chemex-guide/",
+          "detail": "161 words"
+        },
+        {
+          "page": "/blog/brewing-methods/turkish-coffee/",
+          "detail": "147 words"
+        },
+        {
+          "page": "/blog/brewing-methods/siphon-brewing/",
+          "detail": "152 words"
+        },
+        {
+          "page": "/blog/coffee-beans/arabica-vs-robusta/",
+          "detail": "129 words"
+        },
+        {
+          "page": "/blog/coffee-beans/single-origin-vs-blend/",
+          "detail": "158 words"
+        },
+        {
+          "page": "/blog/coffee-beans/light-vs-dark-roast/",
+          "detail": "144 words"
+        },
+        {
+          "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+          "detail": "166 words"
+        },
+        {
+          "page": "/blog/coffee-beans/colombian-coffee-guide/",
+          "detail": "137 words"
+        },
+        {
+          "page": "/blog/coffee-beans/how-to-store-coffee-beans/",
+          "detail": "150 words"
+        },
+        {
+          "page": "/blog/coffee-beans/decaf-explained/",
+          "detail": "141 words"
+        },
+        {
+          "page": "/blog/coffee-beans/coffee-processing-methods/",
+          "detail": "163 words"
+        },
+        {
+          "page": "/blog/coffee-equipment/best-burr-grinders/",
+          "detail": "135 words"
+        },
+        {
+          "page": "/blog/coffee-equipment/best-coffee-scales/",
+          "detail": "148 words"
+        },
+        {
+          "page": "/blog/coffee-equipment/french-press-buying-guide/",
+          "detail": "155 words"
+        },
+        {
+          "page": "/blog/coffee-equipment/cold-brew-makers/",
+          "detail": "139 words"
+        },
+        {
+          "page": "/blog/coffee-equipment/gooseneck-kettles/",
+          "detail": "160 words"
+        },
+        {
+          "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+          "detail": "146 words"
+        },
+        {
+          "page": "/blog/coffee-equipment/milk-frothers/",
+          "detail": "134 words"
+        },
+        {
+          "page": "/blog/coffee-equipment/coffee-filters-guide/",
+          "detail": "153 words"
+        },
+        {
+          "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+          "detail": "143 words"
+        }
+      ]
+    },
+    {
+      "issue": "Page Titles: Duplicate",
+      "category": "Page Titles",
+      "type": "Opportunity",
+      "priority": "Medium",
+      "urls": 2,
+      "pct_of_total": 5.41,
+      "description": "Pages with the same page title as another page.",
+      "how_to_fix": "Write a unique, descriptive title for each page.",
+      "cross_check": "Confirmed by Sitemap health",
+      "own_module": "Sitemap health",
+      "confirmed_urls": 2,
+      "pages": [
+        {
+          "page": "/blog/brewing-methods/pour-over-guide/",
+          "detail": "Pour Over Coffee Guide: Step by Step | Brewline"
+        },
+        {
+          "page": "/blog/brewing-methods/chemex-guide/",
+          "detail": "Pour Over Coffee Guide: Step by Step | Brewline"
+        }
+      ]
+    },
+    {
+      "issue": "Page Titles: Over 60 Characters",
+      "category": "Page Titles",
+      "type": "Opportunity",
+      "priority": "Medium",
+      "urls": 2,
+      "pct_of_total": 5.41,
+      "description": "Page titles over 60 characters, which may be truncated in search results.",
+      "how_to_fix": "Shorten titles so the key message fits within about 60 characters.",
+      "cross_check": "Confirmed by Sitemap health",
+      "own_module": "Sitemap health",
+      "confirmed_urls": 2,
+      "pages": [
+        {
+          "page": "/blog/brewing-methods/siphon-brewing/",
+          "detail": "78 characters"
+        },
+        {
+          "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+          "detail": "85 characters"
+        }
+      ]
+    },
+    {
+      "issue": "Content: Near Duplicates",
+      "category": "Content",
+      "type": "Opportunity",
+      "priority": "Low",
+      "urls": 8,
+      "pct_of_total": 21.62,
+      "description": "Pages with content at least 90% similar to another page.",
+      "how_to_fix": "Make each page's content unique, or canonicalise or merge the duplicates.",
+      "cross_check": "Screaming Frog only",
+      "own_module": null,
+      "confirmed_urls": 0,
+      "pages": [
+        {
+          "page": "/blog/brewing-methods/pour-over-guide/",
+          "detail": "94% similar to /blog/brewing-methods/chemex-guide/"
+        },
+        {
+          "page": "/blog/brewing-methods/chemex-guide/",
+          "detail": "94% similar to /blog/brewing-methods/pour-over-guide/"
+        },
+        {
+          "page": "/blog/brewing-methods/french-press-guide/",
+          "detail": "92% similar to /blog/coffee-equipment/french-press-buying-guide/"
+        },
+        {
+          "page": "/blog/coffee-equipment/french-press-buying-guide/",
+          "detail": "92% similar to /blog/brewing-methods/french-press-guide/"
+        },
+        {
+          "page": "/blog/brewing-methods/cold-brew-guide/",
+          "detail": "91% similar to /blog/coffee-equipment/cold-brew-makers/"
+        },
+        {
+          "page": "/blog/coffee-equipment/cold-brew-makers/",
+          "detail": "91% similar to /blog/brewing-methods/cold-brew-guide/"
+        },
+        {
+          "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+          "detail": "93% similar to /blog/coffee-beans/colombian-coffee-guide/"
+        },
+        {
+          "page": "/blog/coffee-beans/colombian-coffee-guide/",
+          "detail": "93% similar to /blog/coffee-beans/ethiopian-coffee-guide/"
+        }
+      ]
+    },
+    {
+      "issue": "Meta Description: Missing",
+      "category": "Meta Description",
+      "type": "Opportunity",
+      "priority": "Low",
+      "urls": 2,
+      "pct_of_total": 5.41,
+      "description": "Pages without a meta description.",
+      "how_to_fix": "Write a unique 70 to 160 character description for each page.",
+      "cross_check": "Confirmed by Sitemap health",
+      "own_module": "Sitemap health",
+      "confirmed_urls": 2,
+      "pages": [
+        {
+          "page": "/blog/coffee-beans/coffee-processing-methods/",
+          "detail": ""
+        },
+        {
+          "page": "/blog/coffee-equipment/milk-frothers/",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "issue": "Links: Pages With High Crawl Depth",
+      "category": "Links",
+      "type": "Opportunity",
+      "priority": "Low",
+      "urls": 2,
+      "pct_of_total": 5.41,
+      "description": "Pages 3 or more clicks from the start page.",
+      "how_to_fix": "Link to important pages from higher in the site structure.",
+      "cross_check": "Screaming Frog only",
+      "own_module": null,
+      "confirmed_urls": 0,
+      "pages": [
+        {
+          "page": "/blog/coffee-beans/decaf-explained/",
+          "detail": "Crawl depth 3"
+        },
+        {
+          "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+          "detail": "Crawl depth 3"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "sf|Response Codes: Internal Client Error (4xx)|/blog/coffee-beans/kona-coffee-guide/",
+      "page": "/blog/coffee-beans/kona-coffee-guide/",
+      "issue": "Response Codes: Internal Client Error (4xx)"
+    },
+    {
+      "id": "sf|Structured Data: Parse Errors|/blog/coffee-beans/arabica-vs-robusta/",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "issue": "Structured Data: Parse Errors"
+    },
+    {
+      "id": "sf|Structured Data: Validation Errors|/blog/coffee-beans/ethiopian-coffee-guide/",
+      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "issue": "Structured Data: Validation Errors"
+    },
+    {
+      "id": "sf|Sitemaps: Non-Indexable URLs in Sitemap|/blog/coffee-beans/kona-coffee-guide/",
+      "page": "/blog/coffee-beans/kona-coffee-guide/",
+      "issue": "Sitemaps: Non-Indexable URLs in Sitemap"
+    },
+    {
+      "id": "sf|Sitemaps: Non-Indexable URLs in Sitemap|/blog/brewing-methods/v60-brewing-guide/",
+      "page": "/blog/brewing-methods/v60-brewing-guide/",
+      "issue": "Sitemaps: Non-Indexable URLs in Sitemap"
+    },
+    {
+      "id": "sf|Sitemaps: Non-Indexable URLs in Sitemap|/blog/coffee-beans/decaf-explained/",
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "issue": "Sitemaps: Non-Indexable URLs in Sitemap"
+    },
+    {
+      "id": "sf|Sitemaps: Orphan URLs|/blog/coffee-equipment/coffee-filters-guide/",
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "issue": "Sitemaps: Orphan URLs"
+    },
+    {
+      "id": "sf|Directives: Noindex|/blog/coffee-beans/decaf-explained/",
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "issue": "Directives: Noindex"
+    },
+    {
+      "id": "sf|Response Codes: Internal Redirection (Meta Refresh)|/blog/brewing-methods/v60-brewing-guide/",
+      "page": "/blog/brewing-methods/v60-brewing-guide/",
+      "issue": "Response Codes: Internal Redirection (Meta Refresh)"
+    },
+    {
+      "id": "sf|H1: Multiple|/blog/coffee-equipment/gooseneck-kettles/",
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "issue": "H1: Multiple"
+    },
+    {
+      "id": "sf|Canonicals: Missing|/blog/brewing-methods/turkish-coffee/",
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "issue": "Canonicals: Missing"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/",
+      "page": "/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/about/",
+      "page": "/about/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/contact/",
+      "page": "/contact/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/brewing-methods/",
+      "page": "/blog/brewing-methods/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-beans/",
+      "page": "/blog/coffee-beans/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-equipment/",
+      "page": "/blog/coffee-equipment/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/brewing-methods/pour-over-guide/",
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/brewing-methods/french-press-guide/",
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/brewing-methods/cold-brew-guide/",
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/brewing-methods/aeropress-recipes/",
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/brewing-methods/espresso-at-home/",
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/brewing-methods/moka-pot-guide/",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/brewing-methods/chemex-guide/",
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/brewing-methods/turkish-coffee/",
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/brewing-methods/siphon-brewing/",
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-beans/arabica-vs-robusta/",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-beans/single-origin-vs-blend/",
+      "page": "/blog/coffee-beans/single-origin-vs-blend/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-beans/light-vs-dark-roast/",
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-beans/ethiopian-coffee-guide/",
+      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-beans/colombian-coffee-guide/",
+      "page": "/blog/coffee-beans/colombian-coffee-guide/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-beans/how-to-store-coffee-beans/",
+      "page": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-beans/decaf-explained/",
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-beans/coffee-processing-methods/",
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-equipment/best-burr-grinders/",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-equipment/best-coffee-scales/",
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-equipment/french-press-buying-guide/",
+      "page": "/blog/coffee-equipment/french-press-buying-guide/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-equipment/cold-brew-makers/",
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-equipment/gooseneck-kettles/",
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-equipment/milk-frothers/",
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-equipment/coffee-filters-guide/",
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Content-Security-Policy Header|/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "issue": "Security: Missing Content-Security-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/",
+      "page": "/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/about/",
+      "page": "/about/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/contact/",
+      "page": "/contact/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/brewing-methods/",
+      "page": "/blog/brewing-methods/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-beans/",
+      "page": "/blog/coffee-beans/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-equipment/",
+      "page": "/blog/coffee-equipment/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/brewing-methods/pour-over-guide/",
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/brewing-methods/french-press-guide/",
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/brewing-methods/cold-brew-guide/",
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/brewing-methods/aeropress-recipes/",
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/brewing-methods/espresso-at-home/",
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/brewing-methods/moka-pot-guide/",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/brewing-methods/chemex-guide/",
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/brewing-methods/turkish-coffee/",
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/brewing-methods/siphon-brewing/",
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-beans/arabica-vs-robusta/",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-beans/single-origin-vs-blend/",
+      "page": "/blog/coffee-beans/single-origin-vs-blend/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-beans/light-vs-dark-roast/",
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-beans/ethiopian-coffee-guide/",
+      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-beans/colombian-coffee-guide/",
+      "page": "/blog/coffee-beans/colombian-coffee-guide/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-beans/how-to-store-coffee-beans/",
+      "page": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-beans/decaf-explained/",
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-beans/coffee-processing-methods/",
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-equipment/best-burr-grinders/",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-equipment/best-coffee-scales/",
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-equipment/french-press-buying-guide/",
+      "page": "/blog/coffee-equipment/french-press-buying-guide/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-equipment/cold-brew-makers/",
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-equipment/gooseneck-kettles/",
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-equipment/milk-frothers/",
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-equipment/coffee-filters-guide/",
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Security: Missing Secure Referrer-Policy Header|/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "issue": "Security: Missing Secure Referrer-Policy Header"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/brewing-methods/pour-over-guide/",
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/brewing-methods/french-press-guide/",
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/brewing-methods/cold-brew-guide/",
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/brewing-methods/aeropress-recipes/",
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/brewing-methods/espresso-at-home/",
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/brewing-methods/moka-pot-guide/",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/brewing-methods/chemex-guide/",
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/brewing-methods/turkish-coffee/",
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/brewing-methods/siphon-brewing/",
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-beans/arabica-vs-robusta/",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-beans/single-origin-vs-blend/",
+      "page": "/blog/coffee-beans/single-origin-vs-blend/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-beans/light-vs-dark-roast/",
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-beans/ethiopian-coffee-guide/",
+      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-beans/colombian-coffee-guide/",
+      "page": "/blog/coffee-beans/colombian-coffee-guide/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-beans/how-to-store-coffee-beans/",
+      "page": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-beans/decaf-explained/",
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-beans/coffee-processing-methods/",
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-equipment/best-burr-grinders/",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-equipment/best-coffee-scales/",
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-equipment/french-press-buying-guide/",
+      "page": "/blog/coffee-equipment/french-press-buying-guide/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-equipment/cold-brew-makers/",
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-equipment/gooseneck-kettles/",
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-equipment/milk-frothers/",
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-equipment/coffee-filters-guide/",
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Content: Low Content Pages|/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "issue": "Content: Low Content Pages"
+    },
+    {
+      "id": "sf|Page Titles: Duplicate|/blog/brewing-methods/pour-over-guide/",
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "issue": "Page Titles: Duplicate"
+    },
+    {
+      "id": "sf|Page Titles: Duplicate|/blog/brewing-methods/chemex-guide/",
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "issue": "Page Titles: Duplicate"
+    },
+    {
+      "id": "sf|Page Titles: Over 60 Characters|/blog/brewing-methods/siphon-brewing/",
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "issue": "Page Titles: Over 60 Characters"
+    },
+    {
+      "id": "sf|Page Titles: Over 60 Characters|/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "issue": "Page Titles: Over 60 Characters"
+    },
+    {
+      "id": "sf|Content: Near Duplicates|/blog/brewing-methods/pour-over-guide/",
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "issue": "Content: Near Duplicates"
+    },
+    {
+      "id": "sf|Content: Near Duplicates|/blog/brewing-methods/chemex-guide/",
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "issue": "Content: Near Duplicates"
+    },
+    {
+      "id": "sf|Content: Near Duplicates|/blog/brewing-methods/french-press-guide/",
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "issue": "Content: Near Duplicates"
+    },
+    {
+      "id": "sf|Content: Near Duplicates|/blog/coffee-equipment/french-press-buying-guide/",
+      "page": "/blog/coffee-equipment/french-press-buying-guide/",
+      "issue": "Content: Near Duplicates"
+    },
+    {
+      "id": "sf|Content: Near Duplicates|/blog/brewing-methods/cold-brew-guide/",
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "issue": "Content: Near Duplicates"
+    },
+    {
+      "id": "sf|Content: Near Duplicates|/blog/coffee-equipment/cold-brew-makers/",
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "issue": "Content: Near Duplicates"
+    },
+    {
+      "id": "sf|Content: Near Duplicates|/blog/coffee-beans/ethiopian-coffee-guide/",
+      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "issue": "Content: Near Duplicates"
+    },
+    {
+      "id": "sf|Content: Near Duplicates|/blog/coffee-beans/colombian-coffee-guide/",
+      "page": "/blog/coffee-beans/colombian-coffee-guide/",
+      "issue": "Content: Near Duplicates"
+    },
+    {
+      "id": "sf|Meta Description: Missing|/blog/coffee-beans/coffee-processing-methods/",
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "issue": "Meta Description: Missing"
+    },
+    {
+      "id": "sf|Meta Description: Missing|/blog/coffee-equipment/milk-frothers/",
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "issue": "Meta Description: Missing"
+    },
+    {
+      "id": "sf|Links: Pages With High Crawl Depth|/blog/coffee-beans/decaf-explained/",
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "issue": "Links: Pages With High Crawl Depth"
+    },
+    {
+      "id": "sf|Links: Pages With High Crawl Depth|/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "issue": "Links: Pages With High Crawl Depth"
+    }
+  ],
+  "new_since_last_run": [],
+  "compared_with": null,
+  "source": "dummy SEO Spider export",
+  "crawl_info": {
+    "source": "dummy",
+    "crawled_at": "2026-12-13",
+    "total_urls": 37,
+    "note": "Dummy SEO Spider export. Replaced by a real crawl when the SEO Spider MCP is connected."
+  }
+}

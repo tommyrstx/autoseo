@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-14T12:03:01Z",
-  "duration_seconds": 20,
-  "run_url": "https://github.com/tommyrstx/autoseo/actions/runs/49281549171",
+  "run_at": "2026-12-14T12:18:55Z",
+  "duration_seconds": 21,
+  "run_url": "https://github.com/tommyrstx/autoseo/actions/runs/49284364010",
   "actions_url": "https://github.com/tommyrstx/autoseo/actions",
   "repo_url": "https://github.com/tommyrstx/autoseo",
   "dashboard_url": "https://tommyrstx.github.io/autoseo/",
@@ -56,10 +56,18 @@
       "first_run": false
     },
     {
+      "module": "technical_audit",
+      "title": "Technical audit",
+      "status": "critical",
+      "headline": "17 issue types (3 issues, 8 warnings, 6 opportunities), 5 high priority, 12 of 12 confirmed by the own crawler",
+      "new_count": 0,
+      "first_run": true
+    },
+    {
       "module": "quick_wins",
       "title": "Quick wins",
       "status": "warning",
-      "headline": "56 quick wins: 19 high impact, 23 take under an hour",
+      "headline": "57 quick wins: 19 high impact, 23 take under an hour",
       "new_count": 0,
       "first_run": true
     }

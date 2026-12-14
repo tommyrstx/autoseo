@@ -1,6 +1,6 @@
 {
   "module": "schema_checker",
-  "run_at": "2026-12-14T12:03:01Z",
+  "run_at": "2026-12-14T12:18:55Z",
   "status": "critical",
   "headline": "6 of 32 pages have schema problems (5 missing types, 1 invalid, 1 incomplete)",
   "kpis": [

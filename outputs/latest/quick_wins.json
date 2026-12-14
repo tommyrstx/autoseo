@@ -1,12 +1,12 @@
 {
   "module": "quick_wins",
-  "run_at": "2026-12-14T12:03:01Z",
+  "run_at": "2026-12-14T12:18:55Z",
   "status": "warning",
-  "headline": "56 quick wins: 19 high impact, 23 take under an hour",
+  "headline": "57 quick wins: 19 high impact, 23 take under an hour",
   "kpis": [
     {
       "label": "Quick wins",
-      "value": 56
+      "value": 57
     },
     {
       "label": "High impact",
@@ -34,7 +34,7 @@
     },
     {
       "label": "Fix",
-      "value": 27
+      "value": 28
     }
   ],
   "rows": [
@@ -759,6 +759,22 @@
       "rank": 45
     },
     {
+      "id": "Fix|Content: Low Content Pages (26 URLs)",
+      "type": "Fix",
+      "title": "Content: Low Content Pages (26 URLs)",
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "why": "Pages with a word count below 200, which may be too thin to rank. Found by the Screaming Frog crawl on 26 URLs, e.g. /blog/brewing-methods/pour-over-guide/, /blog/brewing-methods/french-press-guide/, /blog/brewing-methods/cold-brew-guide/ ...",
+      "action": "Expand the content to fully answer the topic, or merge thin pages into stronger ones.",
+      "impact": "Medium",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": null,
+      "source": "Screaming Frog",
+      "score": 2.0,
+      "copy_text": "Expand the content to fully answer the topic, or merge thin pages into stronger ones.",
+      "rank": 46
+    },
+    {
       "id": "Backlink|Earn first backlinks for /blog/brewing-methods/turkish-coffee/",
       "type": "Backlink",
       "title": "Earn first backlinks for /blog/brewing-methods/turkish-coffee/",
@@ -772,7 +788,7 @@
       "source": "Semrush backlinks",
       "score": 1.33,
       "copy_text": "Build 2 or 3 links to /blog/brewing-methods/turkish-coffee/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
-      "rank": 46
+      "rank": 47
     },
     {
       "id": "Backlink|Earn first backlinks for /blog/brewing-methods/siphon-brewing/",
@@ -788,7 +804,7 @@
       "source": "Semrush backlinks",
       "score": 1.33,
       "copy_text": "Build 2 or 3 links to /blog/brewing-methods/siphon-brewing/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
-      "rank": 47
+      "rank": 48
     },
     {
       "id": "Backlink|Earn first backlinks for /blog/coffee-beans/colombian-coffee-guide/",
@@ -804,7 +820,7 @@
       "source": "Semrush backlinks",
       "score": 1.33,
       "copy_text": "Build 2 or 3 links to /blog/coffee-beans/colombian-coffee-guide/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
-      "rank": 48
+      "rank": 49
     },
     {
       "id": "Backlink|Earn first backlinks for /blog/coffee-equipment/milk-frothers/",
@@ -820,7 +836,7 @@
       "source": "Semrush backlinks",
       "score": 1.33,
       "copy_text": "Build 2 or 3 links to /blog/coffee-equipment/milk-frothers/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
-      "rank": 49
+      "rank": 50
     },
     {
       "id": "Backlink|Earn first backlinks for /blog/coffee-equipment/cleaning-your-coffee-kit/",
@@ -836,7 +852,7 @@
       "source": "Semrush backlinks",
       "score": 1.33,
       "copy_text": "Build 2 or 3 links to /blog/coffee-equipment/cleaning-your-coffee-kit/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
-      "rank": 50
+      "rank": 51
     },
     {
       "id": "Backlink|Get a link from brewreviewonline.example",
@@ -852,7 +868,7 @@
       "source": "Semrush backlink gap",
       "score": 1.33,
       "copy_text": "Pitch /blog/coffee-equipment/best-burr-grinders/ to brewreviewonline.example: show why it is a better or newer resource than the competitor pages they link to.",
-      "rank": 51
+      "rank": 52
     },
     {
       "id": "Backlink|Get a link from beangrindonline.example",
@@ -868,7 +884,7 @@
       "source": "Semrush backlink gap",
       "score": 1.33,
       "copy_text": "Pitch /blog/coffee-equipment/milk-frothers/ to beangrindonline.example: show why it is a better or newer resource than the competitor pages they link to.",
-      "rank": 52
+      "rank": 53
     },
     {
       "id": "Backlink|Get a link from kettlecorner.example",
@@ -884,7 +900,7 @@
       "source": "Semrush backlink gap",
       "score": 1.33,
       "copy_text": "Pitch /blog/coffee-equipment/milk-frothers/ to kettlecorner.example: show why it is a better or newer resource than the competitor pages they link to.",
-      "rank": 53
+      "rank": 54
     },
     {
       "id": "Fix|Fix schema on /blog/coffee-beans/ethiopian-coffee-guide/",
@@ -900,7 +916,7 @@
       "source": "Schema checker",
       "score": 1.0,
       "copy_text": "Add datePublished, author to the BlogPosting schema.",
-      "rank": 54
+      "rank": 55
     },
     {
       "id": "Fix|Stop \"arabica beans\" being split across pages",
@@ -916,7 +932,7 @@
       "source": "Cannibalisation",
       "score": 1.0,
       "copy_text": "Re-target secondary page. The secondary page only picks up stray impressions. Adjust its title and headings to focus on its own query instead.",
-      "rank": 55
+      "rank": 56
     },
     {
       "id": "Fix|Possible wrong cluster: 4 of 5 links go to \"Coffee equipment guide\": /blog/brewing-methods/espresso-at-home/",
@@ -932,7 +948,7 @@
       "source": "Cluster map",
       "score": 0.5,
       "copy_text": "Move /blog/brewing-methods/espresso-at-home/ under /blog/coffee-equipment/, or rewrite its links to support \"Coffee brewing methods\"",
-      "rank": 56
+      "rank": 57
     }
   ],
   "issues": [
@@ -1160,6 +1176,11 @@
       "id": "GEO|Get cited for \"washed vs natural coffee\"",
       "page": "/blog/coffee-beans/coffee-processing-methods/",
       "issue": "Get cited for \"washed vs natural coffee\""
+    },
+    {
+      "id": "Fix|Content: Low Content Pages (26 URLs)",
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "issue": "Content: Low Content Pages (26 URLs)"
     },
     {
       "id": "Backlink|Earn first backlinks for /blog/brewing-methods/turkish-coffee/",

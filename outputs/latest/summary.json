@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-13T11:27:05Z",
-  "duration_seconds": 18,
-  "run_url": "https://github.com/tommyrstx/autoseo/actions/runs/49103734044",
+  "run_at": "2026-12-14T11:55:52Z",
+  "duration_seconds": 21,
+  "run_url": "https://github.com/tommyrstx/autoseo/actions/runs/49280302573",
   "actions_url": "https://github.com/tommyrstx/autoseo/actions",
   "repo_url": "https://github.com/tommyrstx/autoseo",
   "dashboard_url": "https://tommyrstx.github.io/autoseo/",
@@ -10,9 +10,9 @@
     {
       "module": "rank_tracker",
       "title": "Rank tracker",
-      "status": "ok",
-      "headline": "Week 2026-W50: 9 keywords entered page 1, 9 dropped off, 17 moved 5+ places across 3 markets",
-      "new_count": 0,
+      "status": "warning",
+      "headline": "Week 2026-W51: 6 keywords entered page 1, 8 dropped off, 19 moved 5+ places across 3 markets",
+      "new_count": 32,
       "first_run": false
     },
     {
@@ -43,8 +43,8 @@
       "module": "cluster_map",
       "title": "Cluster map",
       "status": "critical",
-      "headline": "4 missing pillar links, 1 orphan page, 1 possible wrong cluster",
-      "new_count": 0,
+      "headline": "4 missing pillar links, 1 orphan page, 1 possible wrong cluster, 8 spokes with no backlinks",
+      "new_count": 10,
       "first_run": false
     },
     {
@@ -54,6 +54,14 @@
       "headline": "6 of 32 pages have schema problems (5 missing types, 1 invalid, 1 incomplete)",
       "new_count": 0,
       "first_run": false
+    },
+    {
+      "module": "quick_wins",
+      "title": "Quick wins",
+      "status": "warning",
+      "headline": "56 quick wins: 19 high impact, 23 take under an hour",
+      "new_count": 0,
+      "first_run": true
     }
   ]
 }

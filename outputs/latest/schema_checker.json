@@ -1,6 +1,6 @@
 {
   "module": "schema_checker",
-  "run_at": "2026-12-13T11:27:05Z",
+  "run_at": "2026-12-14T11:55:52Z",
   "status": "critical",
   "headline": "6 of 32 pages have schema problems (5 missing types, 1 invalid, 1 incomplete)",
   "kpis": [
@@ -979,7 +979,7 @@
     }
   ],
   "new_since_last_run": [],
-  "compared_with": "2026-12-12T02:11:11Z",
+  "compared_with": "2026-12-13T11:27:05Z",
   "matrix_columns": [
     "Organization",
     "WebSite",

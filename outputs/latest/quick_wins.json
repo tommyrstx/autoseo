@@ -1,0 +1,1222 @@
+{
+  "module": "quick_wins",
+  "run_at": "2026-12-14T11:55:52Z",
+  "status": "warning",
+  "headline": "56 quick wins: 19 high impact, 23 take under an hour",
+  "kpis": [
+    {
+      "label": "Quick wins",
+      "value": 56
+    },
+    {
+      "label": "High impact",
+      "value": 19
+    },
+    {
+      "label": "Under an hour",
+      "value": 23
+    },
+    {
+      "label": "Keyword upside (clicks / 28 days)",
+      "value": 1409
+    },
+    {
+      "label": "Keyword",
+      "value": 10
+    },
+    {
+      "label": "Backlink",
+      "value": 13
+    },
+    {
+      "label": "GEO",
+      "value": 6
+    },
+    {
+      "label": "Fix",
+      "value": 27
+    }
+  ],
+  "rows": [
+    {
+      "id": "Backlink|Reclaim backlinks to /blog/brewing-methods/v60-brewing-guide/",
+      "type": "Backlink",
+      "title": "Reclaim backlinks to /blog/brewing-methods/v60-brewing-guide/",
+      "page": "/blog/brewing-methods/v60-brewing-guide/",
+      "why": "3 websites link to a page that is missing or redirects. Their authority is not reaching the site.",
+      "action": "Restore /blog/brewing-methods/v60-brewing-guide/, or 301 redirect it to the closest live page to reclaim those 3 backlinks Also take the URL out of the sitemap if it stays gone.",
+      "impact": "High",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Semrush backlinks",
+      "score": 9.0,
+      "copy_text": "Restore /blog/brewing-methods/v60-brewing-guide/, or 301 redirect it to the closest live page to reclaim those 3 backlinks Also take the URL out of the sitemap if it stays gone.",
+      "rank": 1
+    },
+    {
+      "id": "Backlink|Reclaim backlinks to /blog/coffee-beans/kona-coffee-guide/",
+      "type": "Backlink",
+      "title": "Reclaim backlinks to /blog/coffee-beans/kona-coffee-guide/",
+      "page": "/blog/coffee-beans/kona-coffee-guide/",
+      "why": "9 websites link to a page that is missing or redirects. Their authority is not reaching the site.",
+      "action": "Restore /blog/coffee-beans/kona-coffee-guide/, or 301 redirect it to the closest live page to reclaim those 9 backlinks Also take the URL out of the sitemap if it stays gone.",
+      "impact": "High",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Semrush backlinks",
+      "score": 9.0,
+      "copy_text": "Restore /blog/coffee-beans/kona-coffee-guide/, or 301 redirect it to the closest live page to reclaim those 9 backlinks Also take the URL out of the sitemap if it stays gone.",
+      "rank": 2
+    },
+    {
+      "id": "Fix|Noindex page in sitemap: /blog/coffee-beans/decaf-explained/",
+      "type": "Fix",
+      "title": "Noindex page in sitemap: /blog/coffee-beans/decaf-explained/",
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "why": "meta robots contains noindex",
+      "action": "Remove it from the sitemap, or remove the noindex tag if it should rank.",
+      "impact": "High",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Sitemap health",
+      "score": 9.0,
+      "copy_text": "Remove it from the sitemap, or remove the noindex tag if it should rank.",
+      "rank": 3
+    },
+    {
+      "id": "Keyword|Push \"pour over coffee\" from position 4.0 towards 2",
+      "type": "Keyword",
+      "title": "Push \"pour over coffee\" from position 4.0 towards 2",
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "why": "5,220 impressions but only 448 clicks in 28 days. Climbing 3 places is worth about 417 extra clicks a month.",
+      "action": "Optimise /blog/brewing-methods/pour-over-guide/ for \"pour over coffee\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"pour over coffee\" as the anchor.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 417,
+      "source": "Search Console",
+      "score": 4.5,
+      "copy_text": "Optimise /blog/brewing-methods/pour-over-guide/ for \"pour over coffee\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"pour over coffee\" as the anchor.",
+      "rank": 4
+    },
+    {
+      "id": "Fix|Refresh /blog/brewing-methods/moka-pot-guide/ (decaying)",
+      "type": "Fix",
+      "title": "Refresh /blog/brewing-methods/moka-pot-guide/ (decaying)",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "why": "Clicks 607 to 276 (-54.5%), mostly \"moka pot\" (position 4.2 to 6.9).",
+      "action": "Update /blog/brewing-methods/moka-pot-guide/: refresh facts and dates, expand the section that answers \"moka pot\", and compare it with the pages now ranking above it.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 331,
+      "source": "Content decay",
+      "score": 4.5,
+      "copy_text": "Update /blog/brewing-methods/moka-pot-guide/: refresh facts and dates, expand the section that answers \"moka pot\", and compare it with the pages now ranking above it.",
+      "rank": 5
+    },
+    {
+      "id": "Fix|Refresh /blog/coffee-beans/arabica-vs-robusta/ (decaying)",
+      "type": "Fix",
+      "title": "Refresh /blog/coffee-beans/arabica-vs-robusta/ (decaying)",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "why": "Clicks 356 to 170 (-52.2%), mostly \"arabica vs robusta\" (position 4.6 to 7.4).",
+      "action": "Update /blog/coffee-beans/arabica-vs-robusta/: refresh facts and dates, expand the section that answers \"arabica vs robusta\", and compare it with the pages now ranking above it.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 186,
+      "source": "Content decay",
+      "score": 4.5,
+      "copy_text": "Update /blog/coffee-beans/arabica-vs-robusta/: refresh facts and dates, expand the section that answers \"arabica vs robusta\", and compare it with the pages now ranking above it.",
+      "rank": 6
+    },
+    {
+      "id": "Keyword|Push \"coffee scale\" from position 5.3 towards 2",
+      "type": "Keyword",
+      "title": "Push \"coffee scale\" from position 5.3 towards 2",
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "why": "2,243 impressions but only 146 clicks in 28 days. Climbing 3 places is worth about 179 extra clicks a month.",
+      "action": "Optimise /blog/coffee-equipment/best-coffee-scales/ for \"coffee scale\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"coffee scale\" as the anchor.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 179,
+      "source": "Search Console",
+      "score": 4.5,
+      "copy_text": "Optimise /blog/coffee-equipment/best-coffee-scales/ for \"coffee scale\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"coffee scale\" as the anchor.",
+      "rank": 7
+    },
+    {
+      "id": "Keyword|Push \"french press ratio\" from position 4.7 towards 2",
+      "type": "Keyword",
+      "title": "Push \"french press ratio\" from position 4.7 towards 2",
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "why": "1,533 impressions but only 114 clicks in 28 days. Climbing 3 places is worth about 140 extra clicks a month.",
+      "action": "Optimise /blog/brewing-methods/french-press-guide/ for \"french press ratio\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"french press ratio\" as the anchor.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 140,
+      "source": "Search Console",
+      "score": 4.5,
+      "copy_text": "Optimise /blog/brewing-methods/french-press-guide/ for \"french press ratio\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"french press ratio\" as the anchor.",
+      "rank": 8
+    },
+    {
+      "id": "Keyword|Push \"coffee brewing methods\" from position 6.3 towards 3",
+      "type": "Keyword",
+      "title": "Push \"coffee brewing methods\" from position 6.3 towards 3",
+      "page": "/blog/brewing-methods/",
+      "why": "2,679 impressions but only 149 clicks in 28 days. Climbing 3 places is worth about 127 extra clicks a month.",
+      "action": "Optimise /blog/brewing-methods/ for \"coffee brewing methods\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"coffee brewing methods\" as the anchor.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 127,
+      "source": "Search Console",
+      "score": 4.5,
+      "copy_text": "Optimise /blog/brewing-methods/ for \"coffee brewing methods\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"coffee brewing methods\" as the anchor.",
+      "rank": 9
+    },
+    {
+      "id": "Keyword|Push \"moka pot\" from position 6.9 towards 4",
+      "type": "Keyword",
+      "title": "Push \"moka pot\" from position 6.9 towards 4",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "why": "3,454 impressions but only 176 clicks in 28 days. Climbing 3 places is worth about 127 extra clicks a month.",
+      "action": "Optimise /blog/brewing-methods/moka-pot-guide/ for \"moka pot\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"moka pot\" as the anchor.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 127,
+      "source": "Search Console",
+      "score": 4.5,
+      "copy_text": "Optimise /blog/brewing-methods/moka-pot-guide/ for \"moka pot\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"moka pot\" as the anchor.",
+      "rank": 10
+    },
+    {
+      "id": "Keyword|Push \"cold brew ratio\" from position 6.0 towards 3",
+      "type": "Keyword",
+      "title": "Push \"cold brew ratio\" from position 6.0 towards 3",
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "why": "2,027 impressions but only 118 clicks in 28 days. Climbing 3 places is worth about 110 extra clicks a month.",
+      "action": "Optimise /blog/brewing-methods/cold-brew-guide/ for \"cold brew ratio\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"cold brew ratio\" as the anchor.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 110,
+      "source": "Search Console",
+      "score": 4.5,
+      "copy_text": "Optimise /blog/brewing-methods/cold-brew-guide/ for \"cold brew ratio\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"cold brew ratio\" as the anchor.",
+      "rank": 11
+    },
+    {
+      "id": "Keyword|Push \"gooseneck kettle\" from position 6.8 towards 4",
+      "type": "Keyword",
+      "title": "Push \"gooseneck kettle\" from position 6.8 towards 4",
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "why": "2,143 impressions but only 111 clicks in 28 days. Climbing 3 places is worth about 82 extra clicks a month.",
+      "action": "Optimise /blog/coffee-equipment/gooseneck-kettles/ for \"gooseneck kettle\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"gooseneck kettle\" as the anchor.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 82,
+      "source": "Search Console",
+      "score": 4.5,
+      "copy_text": "Optimise /blog/coffee-equipment/gooseneck-kettles/ for \"gooseneck kettle\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"gooseneck kettle\" as the anchor.",
+      "rank": 12
+    },
+    {
+      "id": "Keyword|Push \"arabica vs robusta\" from position 7.4 towards 4",
+      "type": "Keyword",
+      "title": "Push \"arabica vs robusta\" from position 7.4 towards 4",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "why": "2,687 impressions but only 129 clicks in 28 days. Climbing 3 places is worth about 81 extra clicks a month.",
+      "action": "Optimise /blog/coffee-beans/arabica-vs-robusta/ for \"arabica vs robusta\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"arabica vs robusta\" as the anchor.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 81,
+      "source": "Search Console",
+      "score": 4.5,
+      "copy_text": "Optimise /blog/coffee-beans/arabica-vs-robusta/ for \"arabica vs robusta\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"arabica vs robusta\" as the anchor.",
+      "rank": 13
+    },
+    {
+      "id": "Keyword|Push \"cold brew maker\" from position 7.8 towards 5",
+      "type": "Keyword",
+      "title": "Push \"cold brew maker\" from position 7.8 towards 5",
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "why": "2,852 impressions but only 130 clicks in 28 days. Climbing 3 places is worth about 76 extra clicks a month.",
+      "action": "Optimise /blog/coffee-equipment/cold-brew-makers/ for \"cold brew maker\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"cold brew maker\" as the anchor.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 76,
+      "source": "Search Console",
+      "score": 4.5,
+      "copy_text": "Optimise /blog/coffee-equipment/cold-brew-makers/ for \"cold brew maker\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"cold brew maker\" as the anchor.",
+      "rank": 14
+    },
+    {
+      "id": "Keyword|Push \"freeze coffee beans\" from position 4.7 towards 2",
+      "type": "Keyword",
+      "title": "Push \"freeze coffee beans\" from position 4.7 towards 2",
+      "page": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "why": "775 impressions but only 58 clicks in 28 days. Climbing 3 places is worth about 70 extra clicks a month.",
+      "action": "Optimise /blog/coffee-beans/how-to-store-coffee-beans/ for \"freeze coffee beans\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"freeze coffee beans\" as the anchor.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 70,
+      "source": "Search Console",
+      "score": 4.5,
+      "copy_text": "Optimise /blog/coffee-beans/how-to-store-coffee-beans/ for \"freeze coffee beans\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"freeze coffee beans\" as the anchor.",
+      "rank": 15
+    },
+    {
+      "id": "Fix|Stop \"cold brew\" being split across pages",
+      "type": "Fix",
+      "title": "Stop \"cold brew\" being split across pages",
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "why": "/blog/brewing-methods/cold-brew-guide/ and /blog/coffee-equipment/cold-brew-makers/ compete for \"cold brew\" (High severity).",
+      "action": "Merge and 301. Both pages sit on page 1 to 2 and neither wins. Combine the best content into the primary page and 301 the secondary page to it.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": null,
+      "source": "Cannibalisation",
+      "score": 4.5,
+      "copy_text": "Merge and 301. Both pages sit on page 1 to 2 and neither wins. Combine the best content into the primary page and 301 the secondary page to it.",
+      "rank": 16
+    },
+    {
+      "id": "Fix|Duplicate title: /blog/brewing-methods/chemex-guide/",
+      "type": "Fix",
+      "title": "Duplicate title: /blog/brewing-methods/chemex-guide/",
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "why": "Same as /blog/brewing-methods/pour-over-guide/: \"Pour Over Coffee Guide: Step by Step | Brewline\"",
+      "action": "Give each page its own title that matches its own topic.",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Sitemap health",
+      "score": 4.0,
+      "copy_text": "Give each page its own title that matches its own topic.",
+      "rank": 17
+    },
+    {
+      "id": "Fix|Duplicate title: /blog/brewing-methods/pour-over-guide/",
+      "type": "Fix",
+      "title": "Duplicate title: /blog/brewing-methods/pour-over-guide/",
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "why": "Same as /blog/brewing-methods/chemex-guide/: \"Pour Over Coffee Guide: Step by Step | Brewline\"",
+      "action": "Give each page its own title that matches its own topic.",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Sitemap health",
+      "score": 4.0,
+      "copy_text": "Give each page its own title that matches its own topic.",
+      "rank": 18
+    },
+    {
+      "id": "Fix|Title too long: /blog/brewing-methods/siphon-brewing/",
+      "type": "Fix",
+      "title": "Title too long: /blog/brewing-methods/siphon-brewing/",
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "why": "78 characters: \"Siphon Coffee Brewing: The Complete Beginner's Guide to Vacuum Pots | Brewline\"",
+      "action": "Shorten the title to 60 characters or fewer so it is not cut off in results.",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Sitemap health",
+      "score": 4.0,
+      "copy_text": "Shorten the title to 60 characters or fewer so it is not cut off in results.",
+      "rank": 19
+    },
+    {
+      "id": "Fix|Missing canonical: /blog/brewing-methods/turkish-coffee/",
+      "type": "Fix",
+      "title": "Missing canonical: /blog/brewing-methods/turkish-coffee/",
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "why": "No canonical tag",
+      "action": "Add a self-referencing canonical tag.",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Sitemap health",
+      "score": 4.0,
+      "copy_text": "Add a self-referencing canonical tag.",
+      "rank": 20
+    },
+    {
+      "id": "Fix|Missing meta description: /blog/coffee-beans/coffee-processing-methods/",
+      "type": "Fix",
+      "title": "Missing meta description: /blog/coffee-beans/coffee-processing-methods/",
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "why": "No meta description",
+      "action": "Write a 70 to 160 character description that sells the click.",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Sitemap health",
+      "score": 4.0,
+      "copy_text": "Write a 70 to 160 character description that sells the click.",
+      "rank": 21
+    },
+    {
+      "id": "Fix|Title too long: /blog/coffee-equipment/espresso-machines-for-beginners/",
+      "type": "Fix",
+      "title": "Title too long: /blog/coffee-equipment/espresso-machines-for-beginners/",
+      "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "why": "85 characters: \"Espresso Machines for Beginners: Everything You Need to Know Before Buying | Brewline\"",
+      "action": "Shorten the title to 60 characters or fewer so it is not cut off in results.",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Sitemap health",
+      "score": 4.0,
+      "copy_text": "Shorten the title to 60 characters or fewer so it is not cut off in results.",
+      "rank": 22
+    },
+    {
+      "id": "Fix|More than one H1: /blog/coffee-equipment/gooseneck-kettles/",
+      "type": "Fix",
+      "title": "More than one H1: /blog/coffee-equipment/gooseneck-kettles/",
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "why": "2 H1s: Gooseneck kettles / Our top pick",
+      "action": "Keep one H1 and turn the others into H2s.",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Sitemap health",
+      "score": 4.0,
+      "copy_text": "Keep one H1 and turn the others into H2s.",
+      "rank": 23
+    },
+    {
+      "id": "Fix|Missing meta description: /blog/coffee-equipment/milk-frothers/",
+      "type": "Fix",
+      "title": "Missing meta description: /blog/coffee-equipment/milk-frothers/",
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "why": "No meta description",
+      "action": "Write a 70 to 160 character description that sells the click.",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Sitemap health",
+      "score": 4.0,
+      "copy_text": "Write a 70 to 160 character description that sells the click.",
+      "rank": 24
+    },
+    {
+      "id": "Fix|Fix schema on /blog/brewing-methods/aeropress-recipes/",
+      "type": "Fix",
+      "title": "Fix schema on /blog/brewing-methods/aeropress-recipes/",
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "why": "Missing or broken structured data: VideoObject.",
+      "action": "Add VideoObject schema (snippet below).",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Schema checker",
+      "score": 4.0,
+      "copy_text": "Add VideoObject schema (snippet below).\n\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"VideoObject\",\n  \"name\": \"AeroPress recipes video\",\n  \"description\": \"Five AeroPress recipes we brew every week, from a quick daily cup to an inverted method for a stronger, sweeter coffee.\",\n  \"thumbnailUrl\": \"THUMBNAIL URL\",\n  \"uploadDate\": \"2025-04-23\",\n  \"embedUrl\": \"https://www.youtube-nocookie.com/embed/brewline-demo\"\n}\n</script>",
+      "rank": 25
+    },
+    {
+      "id": "Fix|Fix schema on /blog/coffee-beans/arabica-vs-robusta/",
+      "type": "Fix",
+      "title": "Fix schema on /blog/coffee-beans/arabica-vs-robusta/",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "why": "Missing or broken structured data: invalid JSON-LD, BlogPosting/Article.",
+      "action": "Fix invalid JSON-LD: Expecting property name enclosed in double quotes (line 19). Google ignores the whole block. Add BlogPosting/Article schema (snippet below).",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Schema checker",
+      "score": 4.0,
+      "copy_text": "Fix invalid JSON-LD: Expecting property name enclosed in double quotes (line 19). Google ignores the whole block. Add BlogPosting/Article schema (snippet below).\n\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BlogPosting\",\n  \"headline\": \"Arabica vs robusta\",\n  \"datePublished\": \"2025-06-04\",\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"AUTHOR NAME\"\n  },\n  \"image\": \"IMAGE URL\",\n  \"mainEntityOfPage\": \"https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/arabica-vs-robusta/\"\n}\n</script>",
+      "rank": 26
+    },
+    {
+      "id": "Fix|Fix schema on /blog/coffee-beans/single-origin-vs-blend/",
+      "type": "Fix",
+      "title": "Fix schema on /blog/coffee-beans/single-origin-vs-blend/",
+      "page": "/blog/coffee-beans/single-origin-vs-blend/",
+      "why": "Missing or broken structured data: BlogPosting/Article.",
+      "action": "Add BlogPosting/Article schema (snippet below).",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Schema checker",
+      "score": 4.0,
+      "copy_text": "Add BlogPosting/Article schema (snippet below).\n\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BlogPosting\",\n  \"headline\": \"Single origin vs blend coffee\",\n  \"datePublished\": \"2025-06-11\",\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"AUTHOR NAME\"\n  },\n  \"image\": \"IMAGE URL\",\n  \"mainEntityOfPage\": \"https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/single-origin-vs-blend/\"\n}\n</script>",
+      "rank": 27
+    },
+    {
+      "id": "Fix|Fix schema on /blog/coffee-equipment/best-burr-grinders/",
+      "type": "Fix",
+      "title": "Fix schema on /blog/coffee-equipment/best-burr-grinders/",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "why": "Missing or broken structured data: FAQPage.",
+      "action": "Add FAQPage schema (snippet below).",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Schema checker",
+      "score": 4.0,
+      "copy_text": "Add FAQPage schema (snippet below).\n\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Are burr grinders better than blade grinders?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Yes. Burrs give an even grind, which means a more even extraction.\"\n      }\n    },\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Flat or conical burrs?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Both work well at home. Conical burrs are usually cheaper and quieter.\"\n      }\n    }\n  ]\n}\n</script>",
+      "rank": 28
+    },
+    {
+      "id": "Fix|Fix schema on /blog/coffee-equipment/best-coffee-scales/",
+      "type": "Fix",
+      "title": "Fix schema on /blog/coffee-equipment/best-coffee-scales/",
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "why": "Missing or broken structured data: BlogPosting/Article.",
+      "action": "Add BlogPosting/Article schema (snippet below).",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Schema checker",
+      "score": 4.0,
+      "copy_text": "Add BlogPosting/Article schema (snippet below).\n\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BlogPosting\",\n  \"headline\": \"Best coffee scales\",\n  \"datePublished\": \"2025-08-13\",\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"AUTHOR NAME\"\n  },\n  \"image\": \"IMAGE URL\",\n  \"mainEntityOfPage\": \"https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-coffee-scales/\"\n}\n</script>",
+      "rank": 29
+    },
+    {
+      "id": "Fix|Spoke does not link back to its pillar: /blog/brewing-methods/moka-pot-guide/",
+      "type": "Fix",
+      "title": "Spoke does not link back to its pillar: /blog/brewing-methods/moka-pot-guide/",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "why": "Spoke does not link back to its pillar.",
+      "action": "Add a link from /blog/brewing-methods/moka-pot-guide/ to /blog/brewing-methods/ with the anchor \"Coffee brewing methods\"",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Cluster map",
+      "score": 4.0,
+      "copy_text": "Add a link from /blog/brewing-methods/moka-pot-guide/ to /blog/brewing-methods/ with the anchor \"Coffee brewing methods\"",
+      "rank": 30
+    },
+    {
+      "id": "Fix|Spoke does not link back to its pillar: /blog/coffee-beans/light-vs-dark-roast/",
+      "type": "Fix",
+      "title": "Spoke does not link back to its pillar: /blog/coffee-beans/light-vs-dark-roast/",
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "why": "Spoke does not link back to its pillar.",
+      "action": "Add a link from /blog/coffee-beans/light-vs-dark-roast/ to /blog/coffee-beans/ with the anchor \"Coffee beans explained\"",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Cluster map",
+      "score": 4.0,
+      "copy_text": "Add a link from /blog/coffee-beans/light-vs-dark-roast/ to /blog/coffee-beans/ with the anchor \"Coffee beans explained\"",
+      "rank": 31
+    },
+    {
+      "id": "Fix|Orphan page: no internal links point to it: /blog/coffee-equipment/coffee-filters-guide/",
+      "type": "Fix",
+      "title": "Orphan page: no internal links point to it: /blog/coffee-equipment/coffee-filters-guide/",
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "why": "Orphan page: no internal links point to it.",
+      "action": "Add a link from /blog/coffee-equipment/ to /blog/coffee-equipment/coffee-filters-guide/ with the anchor \"Coffee filters guide\"",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Cluster map",
+      "score": 4.0,
+      "copy_text": "Add a link from /blog/coffee-equipment/ to /blog/coffee-equipment/coffee-filters-guide/ with the anchor \"Coffee filters guide\"",
+      "rank": 32
+    },
+    {
+      "id": "Fix|Pillar does not link to this spoke: /blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "type": "Fix",
+      "title": "Pillar does not link to this spoke: /blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "why": "Pillar does not link to this spoke.",
+      "action": "Add a link from /blog/coffee-equipment/ to /blog/coffee-equipment/cleaning-your-coffee-kit/ with the anchor \"How to clean your coffee kit\"",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Cluster map",
+      "score": 4.0,
+      "copy_text": "Add a link from /blog/coffee-equipment/ to /blog/coffee-equipment/cleaning-your-coffee-kit/ with the anchor \"How to clean your coffee kit\"",
+      "rank": 33
+    },
+    {
+      "id": "Fix|Stop \"french press\" being split across pages",
+      "type": "Fix",
+      "title": "Stop \"french press\" being split across pages",
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "why": "/blog/brewing-methods/french-press-guide/ and /blog/coffee-equipment/french-press-buying-guide/ compete for \"french press\" (Medium severity).",
+      "action": "Add internal link from secondary to primary. The primary page is already winning. Point the secondary page at it with the query as anchor text, so Google knows which page to rank.",
+      "impact": "Medium",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Cannibalisation",
+      "score": 4.0,
+      "copy_text": "Add internal link from secondary to primary. The primary page is already winning. Point the secondary page at it with the query as anchor text, so Google knows which page to rank.",
+      "rank": 34
+    },
+    {
+      "id": "Backlink|Get a link from dripcremaonline.example",
+      "type": "Backlink",
+      "title": "Get a link from dripcremaonline.example",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "why": "Authority 65. Already links to Kettlebrook Roasters; Morrow & Grind, but not to us.",
+      "action": "Pitch /blog/coffee-equipment/best-burr-grinders/ to dripcremaonline.example: show why it is a better or newer resource than the competitor pages they link to.",
+      "impact": "High",
+      "effort": "L",
+      "effort_label": "Ongoing (outreach)",
+      "est_clicks": null,
+      "source": "Semrush backlink gap",
+      "score": 3.0,
+      "copy_text": "Pitch /blog/coffee-equipment/best-burr-grinders/ to dripcremaonline.example: show why it is a better or newer resource than the competitor pages they link to.",
+      "rank": 35
+    },
+    {
+      "id": "Backlink|Get a link from roastmughq.example",
+      "type": "Backlink",
+      "title": "Get a link from roastmughq.example",
+      "page": "/blog/coffee-beans/",
+      "why": "Authority 70. Already links to Crema Journal; Kettlebrook Roasters, but not to us.",
+      "action": "Pitch /blog/coffee-beans/ to roastmughq.example: show why it is a better or newer resource than the competitor pages they link to.",
+      "impact": "High",
+      "effort": "L",
+      "effort_label": "Ongoing (outreach)",
+      "est_clicks": null,
+      "source": "Semrush backlink gap",
+      "score": 3.0,
+      "copy_text": "Pitch /blog/coffee-beans/ to roastmughq.example: show why it is a better or newer resource than the competitor pages they link to.",
+      "rank": 36
+    },
+    {
+      "id": "Backlink|Get a link from grindbrewmag.example",
+      "type": "Backlink",
+      "title": "Get a link from grindbrewmag.example",
+      "page": "/blog/coffee-beans/colombian-coffee-guide/",
+      "why": "Authority 65. Already links to Crema Journal; Kettlebrook Roasters; Morrow & Grind, but not to us.",
+      "action": "Pitch /blog/coffee-beans/colombian-coffee-guide/ to grindbrewmag.example: show why it is a better or newer resource than the competitor pages they link to.",
+      "impact": "High",
+      "effort": "L",
+      "effort_label": "Ongoing (outreach)",
+      "est_clicks": null,
+      "source": "Semrush backlink gap",
+      "score": 3.0,
+      "copy_text": "Pitch /blog/coffee-beans/colombian-coffee-guide/ to grindbrewmag.example: show why it is a better or newer resource than the competitor pages they link to.",
+      "rank": 37
+    },
+    {
+      "id": "Fix|Refresh /blog/coffee-equipment/best-coffee-scales/ (declining)",
+      "type": "Fix",
+      "title": "Refresh /blog/coffee-equipment/best-coffee-scales/ (declining)",
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "why": "Clicks 265 to 188 (-29.1%), mostly \"coffee scale\" (position 4.2 to 5.3).",
+      "action": "Update /blog/coffee-equipment/best-coffee-scales/: refresh facts and dates, expand the section that answers \"coffee scale\", and compare it with the pages now ranking above it.",
+      "impact": "Medium",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 77,
+      "source": "Content decay",
+      "score": 2.0,
+      "copy_text": "Update /blog/coffee-equipment/best-coffee-scales/: refresh facts and dates, expand the section that answers \"coffee scale\", and compare it with the pages now ranking above it.",
+      "rank": 38
+    },
+    {
+      "id": "Fix|Refresh /blog/brewing-methods/aeropress-recipes/ (declining)",
+      "type": "Fix",
+      "title": "Refresh /blog/brewing-methods/aeropress-recipes/ (declining)",
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "why": "Clicks 134 to 102 (-23.9%), mostly \"aeropress recipes\" (position 5.1 to 6.0).",
+      "action": "Update /blog/brewing-methods/aeropress-recipes/: refresh facts and dates, expand the section that answers \"aeropress recipes\", and compare it with the pages now ranking above it.",
+      "impact": "Medium",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 32,
+      "source": "Content decay",
+      "score": 2.0,
+      "copy_text": "Update /blog/brewing-methods/aeropress-recipes/: refresh facts and dates, expand the section that answers \"aeropress recipes\", and compare it with the pages now ranking above it.",
+      "rank": 39
+    },
+    {
+      "id": "GEO|Get cited for \"best aeropress recipe\"",
+      "type": "GEO",
+      "title": "Get cited for \"best aeropress recipe\"",
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "why": "AI answers on 5 of 5 platforms mention Crema Journal, Kettlebrook Roasters, Morrow & Grind, and none mention us.",
+      "action": "Make /blog/brewing-methods/aeropress-recipes/ the clearest answer to \"best aeropress recipe\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "impact": "Medium",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": null,
+      "source": "Semrush AI visibility",
+      "score": 2.0,
+      "copy_text": "Make /blog/brewing-methods/aeropress-recipes/ the clearest answer to \"best aeropress recipe\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "rank": 40
+    },
+    {
+      "id": "GEO|Get cited for \"best way to make coffee at home\"",
+      "type": "GEO",
+      "title": "Get cited for \"best way to make coffee at home\"",
+      "page": "/blog/brewing-methods/",
+      "why": "AI answers on 5 of 5 platforms mention Crema Journal, Kettlebrook Roasters, Morrow & Grind, and none mention us.",
+      "action": "Make /blog/brewing-methods/ the clearest answer to \"best way to make coffee at home\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "impact": "Medium",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": null,
+      "source": "Semrush AI visibility",
+      "score": 2.0,
+      "copy_text": "Make /blog/brewing-methods/ the clearest answer to \"best way to make coffee at home\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "rank": 41
+    },
+    {
+      "id": "GEO|Get cited for \"can you make espresso without a machine\"",
+      "type": "GEO",
+      "title": "Get cited for \"can you make espresso without a machine\"",
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "why": "AI answers on 5 of 5 platforms mention Kettlebrook Roasters, Morrow & Grind, and none mention us.",
+      "action": "Make /blog/brewing-methods/espresso-at-home/ the clearest answer to \"can you make espresso without a machine\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "impact": "Medium",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": null,
+      "source": "Semrush AI visibility",
+      "score": 2.0,
+      "copy_text": "Make /blog/brewing-methods/espresso-at-home/ the clearest answer to \"can you make espresso without a machine\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "rank": 42
+    },
+    {
+      "id": "GEO|Get cited for \"how to make chemex coffee\"",
+      "type": "GEO",
+      "title": "Get cited for \"how to make chemex coffee\"",
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "why": "AI answers on 4 of 5 platforms mention Kettlebrook Roasters, Morrow & Grind, and none mention us.",
+      "action": "Make /blog/brewing-methods/chemex-guide/ the clearest answer to \"how to make chemex coffee\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "impact": "Medium",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": null,
+      "source": "Semrush AI visibility",
+      "score": 2.0,
+      "copy_text": "Make /blog/brewing-methods/chemex-guide/ the clearest answer to \"how to make chemex coffee\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "rank": 43
+    },
+    {
+      "id": "GEO|Get cited for \"how to use a moka pot\"",
+      "type": "GEO",
+      "title": "Get cited for \"how to use a moka pot\"",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "why": "AI answers on 4 of 5 platforms mention Kettlebrook Roasters, Morrow & Grind, and none mention us.",
+      "action": "Make /blog/brewing-methods/moka-pot-guide/ the clearest answer to \"how to use a moka pot\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "impact": "Medium",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": null,
+      "source": "Semrush AI visibility",
+      "score": 2.0,
+      "copy_text": "Make /blog/brewing-methods/moka-pot-guide/ the clearest answer to \"how to use a moka pot\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "rank": 44
+    },
+    {
+      "id": "GEO|Get cited for \"washed vs natural coffee\"",
+      "type": "GEO",
+      "title": "Get cited for \"washed vs natural coffee\"",
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "why": "AI answers on 4 of 5 platforms mention Crema Journal, Kettlebrook Roasters, Morrow & Grind, and none mention us.",
+      "action": "Make /blog/coffee-beans/coffee-processing-methods/ the clearest answer to \"washed vs natural coffee\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "impact": "Medium",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": null,
+      "source": "Semrush AI visibility",
+      "score": 2.0,
+      "copy_text": "Make /blog/coffee-beans/coffee-processing-methods/ the clearest answer to \"washed vs natural coffee\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "rank": 45
+    },
+    {
+      "id": "Backlink|Earn first backlinks for /blog/brewing-methods/turkish-coffee/",
+      "type": "Backlink",
+      "title": "Earn first backlinks for /blog/brewing-methods/turkish-coffee/",
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "why": "3,831 impressions in 28 days but no other website links to it.",
+      "action": "Build 2 or 3 links to /blog/brewing-methods/turkish-coffee/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
+      "impact": "Medium",
+      "effort": "L",
+      "effort_label": "Ongoing (outreach)",
+      "est_clicks": null,
+      "source": "Semrush backlinks",
+      "score": 1.33,
+      "copy_text": "Build 2 or 3 links to /blog/brewing-methods/turkish-coffee/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
+      "rank": 46
+    },
+    {
+      "id": "Backlink|Earn first backlinks for /blog/brewing-methods/siphon-brewing/",
+      "type": "Backlink",
+      "title": "Earn first backlinks for /blog/brewing-methods/siphon-brewing/",
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "why": "1,031 impressions in 28 days but no other website links to it.",
+      "action": "Build 2 or 3 links to /blog/brewing-methods/siphon-brewing/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
+      "impact": "Medium",
+      "effort": "L",
+      "effort_label": "Ongoing (outreach)",
+      "est_clicks": null,
+      "source": "Semrush backlinks",
+      "score": 1.33,
+      "copy_text": "Build 2 or 3 links to /blog/brewing-methods/siphon-brewing/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
+      "rank": 47
+    },
+    {
+      "id": "Backlink|Earn first backlinks for /blog/coffee-beans/colombian-coffee-guide/",
+      "type": "Backlink",
+      "title": "Earn first backlinks for /blog/coffee-beans/colombian-coffee-guide/",
+      "page": "/blog/coffee-beans/colombian-coffee-guide/",
+      "why": "2,814 impressions in 28 days but no other website links to it.",
+      "action": "Build 2 or 3 links to /blog/coffee-beans/colombian-coffee-guide/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
+      "impact": "Medium",
+      "effort": "L",
+      "effort_label": "Ongoing (outreach)",
+      "est_clicks": null,
+      "source": "Semrush backlinks",
+      "score": 1.33,
+      "copy_text": "Build 2 or 3 links to /blog/coffee-beans/colombian-coffee-guide/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
+      "rank": 48
+    },
+    {
+      "id": "Backlink|Earn first backlinks for /blog/coffee-equipment/milk-frothers/",
+      "type": "Backlink",
+      "title": "Earn first backlinks for /blog/coffee-equipment/milk-frothers/",
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "why": "5,963 impressions in 28 days but no other website links to it.",
+      "action": "Build 2 or 3 links to /blog/coffee-equipment/milk-frothers/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
+      "impact": "Medium",
+      "effort": "L",
+      "effort_label": "Ongoing (outreach)",
+      "est_clicks": null,
+      "source": "Semrush backlinks",
+      "score": 1.33,
+      "copy_text": "Build 2 or 3 links to /blog/coffee-equipment/milk-frothers/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
+      "rank": 49
+    },
+    {
+      "id": "Backlink|Earn first backlinks for /blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "type": "Backlink",
+      "title": "Earn first backlinks for /blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "why": "3,120 impressions in 28 days but no other website links to it.",
+      "action": "Build 2 or 3 links to /blog/coffee-equipment/cleaning-your-coffee-kit/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
+      "impact": "Medium",
+      "effort": "L",
+      "effort_label": "Ongoing (outreach)",
+      "est_clicks": null,
+      "source": "Semrush backlinks",
+      "score": 1.33,
+      "copy_text": "Build 2 or 3 links to /blog/coffee-equipment/cleaning-your-coffee-kit/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
+      "rank": 50
+    },
+    {
+      "id": "Backlink|Get a link from brewreviewonline.example",
+      "type": "Backlink",
+      "title": "Get a link from brewreviewonline.example",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "why": "Authority 56. Already links to Morrow & Grind; Crema Journal, but not to us.",
+      "action": "Pitch /blog/coffee-equipment/best-burr-grinders/ to brewreviewonline.example: show why it is a better or newer resource than the competitor pages they link to.",
+      "impact": "Medium",
+      "effort": "L",
+      "effort_label": "Ongoing (outreach)",
+      "est_clicks": null,
+      "source": "Semrush backlink gap",
+      "score": 1.33,
+      "copy_text": "Pitch /blog/coffee-equipment/best-burr-grinders/ to brewreviewonline.example: show why it is a better or newer resource than the competitor pages they link to.",
+      "rank": 51
+    },
+    {
+      "id": "Backlink|Get a link from beangrindonline.example",
+      "type": "Backlink",
+      "title": "Get a link from beangrindonline.example",
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "why": "Authority 47. Already links to Kettlebrook Roasters; Crema Journal, but not to us.",
+      "action": "Pitch /blog/coffee-equipment/milk-frothers/ to beangrindonline.example: show why it is a better or newer resource than the competitor pages they link to.",
+      "impact": "Medium",
+      "effort": "L",
+      "effort_label": "Ongoing (outreach)",
+      "est_clicks": null,
+      "source": "Semrush backlink gap",
+      "score": 1.33,
+      "copy_text": "Pitch /blog/coffee-equipment/milk-frothers/ to beangrindonline.example: show why it is a better or newer resource than the competitor pages they link to.",
+      "rank": 52
+    },
+    {
+      "id": "Backlink|Get a link from kettlecorner.example",
+      "type": "Backlink",
+      "title": "Get a link from kettlecorner.example",
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "why": "Authority 53. Already links to Kettlebrook Roasters; Crema Journal; Morrow & Grind, but not to us.",
+      "action": "Pitch /blog/coffee-equipment/milk-frothers/ to kettlecorner.example: show why it is a better or newer resource than the competitor pages they link to.",
+      "impact": "Medium",
+      "effort": "L",
+      "effort_label": "Ongoing (outreach)",
+      "est_clicks": null,
+      "source": "Semrush backlink gap",
+      "score": 1.33,
+      "copy_text": "Pitch /blog/coffee-equipment/milk-frothers/ to kettlecorner.example: show why it is a better or newer resource than the competitor pages they link to.",
+      "rank": 53
+    },
+    {
+      "id": "Fix|Fix schema on /blog/coffee-beans/ethiopian-coffee-guide/",
+      "type": "Fix",
+      "title": "Fix schema on /blog/coffee-beans/ethiopian-coffee-guide/",
+      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "why": "Missing or broken structured data: BlogPosting missing datePublished, author.",
+      "action": "Add datePublished, author to the BlogPosting schema.",
+      "impact": "Low",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Schema checker",
+      "score": 1.0,
+      "copy_text": "Add datePublished, author to the BlogPosting schema.",
+      "rank": 54
+    },
+    {
+      "id": "Fix|Stop \"arabica beans\" being split across pages",
+      "type": "Fix",
+      "title": "Stop \"arabica beans\" being split across pages",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "why": "/blog/coffee-beans/arabica-vs-robusta/ and /blog/coffee-beans/coffee-processing-methods/ compete for \"arabica beans\" (Low severity).",
+      "action": "Re-target secondary page. The secondary page only picks up stray impressions. Adjust its title and headings to focus on its own query instead.",
+      "impact": "Low",
+      "effort": "S",
+      "effort_label": "Under an hour",
+      "est_clicks": null,
+      "source": "Cannibalisation",
+      "score": 1.0,
+      "copy_text": "Re-target secondary page. The secondary page only picks up stray impressions. Adjust its title and headings to focus on its own query instead.",
+      "rank": 55
+    },
+    {
+      "id": "Fix|Possible wrong cluster: 4 of 5 links go to \"Coffee equipment guide\": /blog/brewing-methods/espresso-at-home/",
+      "type": "Fix",
+      "title": "Possible wrong cluster: 4 of 5 links go to \"Coffee equipment guide\": /blog/brewing-methods/espresso-at-home/",
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "why": "Possible wrong cluster: 4 of 5 links go to \"Coffee equipment guide\".",
+      "action": "Move /blog/brewing-methods/espresso-at-home/ under /blog/coffee-equipment/, or rewrite its links to support \"Coffee brewing methods\"",
+      "impact": "Low",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": null,
+      "source": "Cluster map",
+      "score": 0.5,
+      "copy_text": "Move /blog/brewing-methods/espresso-at-home/ under /blog/coffee-equipment/, or rewrite its links to support \"Coffee brewing methods\"",
+      "rank": 56
+    }
+  ],
+  "issues": [
+    {
+      "id": "Backlink|Reclaim backlinks to /blog/brewing-methods/v60-brewing-guide/",
+      "page": "/blog/brewing-methods/v60-brewing-guide/",
+      "issue": "Reclaim backlinks to /blog/brewing-methods/v60-brewing-guide/"
+    },
+    {
+      "id": "Backlink|Reclaim backlinks to /blog/coffee-beans/kona-coffee-guide/",
+      "page": "/blog/coffee-beans/kona-coffee-guide/",
+      "issue": "Reclaim backlinks to /blog/coffee-beans/kona-coffee-guide/"
+    },
+    {
+      "id": "Fix|Noindex page in sitemap: /blog/coffee-beans/decaf-explained/",
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "issue": "Noindex page in sitemap: /blog/coffee-beans/decaf-explained/"
+    },
+    {
+      "id": "Keyword|Push \"pour over coffee\" from position 4.0 towards 2",
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "issue": "Push \"pour over coffee\" from position 4.0 towards 2"
+    },
+    {
+      "id": "Fix|Refresh /blog/brewing-methods/moka-pot-guide/ (decaying)",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "issue": "Refresh /blog/brewing-methods/moka-pot-guide/ (decaying)"
+    },
+    {
+      "id": "Fix|Refresh /blog/coffee-beans/arabica-vs-robusta/ (decaying)",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "issue": "Refresh /blog/coffee-beans/arabica-vs-robusta/ (decaying)"
+    },
+    {
+      "id": "Keyword|Push \"coffee scale\" from position 5.3 towards 2",
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "issue": "Push \"coffee scale\" from position 5.3 towards 2"
+    },
+    {
+      "id": "Keyword|Push \"french press ratio\" from position 4.7 towards 2",
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "issue": "Push \"french press ratio\" from position 4.7 towards 2"
+    },
+    {
+      "id": "Keyword|Push \"coffee brewing methods\" from position 6.3 towards 3",
+      "page": "/blog/brewing-methods/",
+      "issue": "Push \"coffee brewing methods\" from position 6.3 towards 3"
+    },
+    {
+      "id": "Keyword|Push \"moka pot\" from position 6.9 towards 4",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "issue": "Push \"moka pot\" from position 6.9 towards 4"
+    },
+    {
+      "id": "Keyword|Push \"cold brew ratio\" from position 6.0 towards 3",
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "issue": "Push \"cold brew ratio\" from position 6.0 towards 3"
+    },
+    {
+      "id": "Keyword|Push \"gooseneck kettle\" from position 6.8 towards 4",
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "issue": "Push \"gooseneck kettle\" from position 6.8 towards 4"
+    },
+    {
+      "id": "Keyword|Push \"arabica vs robusta\" from position 7.4 towards 4",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "issue": "Push \"arabica vs robusta\" from position 7.4 towards 4"
+    },
+    {
+      "id": "Keyword|Push \"cold brew maker\" from position 7.8 towards 5",
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "issue": "Push \"cold brew maker\" from position 7.8 towards 5"
+    },
+    {
+      "id": "Keyword|Push \"freeze coffee beans\" from position 4.7 towards 2",
+      "page": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "issue": "Push \"freeze coffee beans\" from position 4.7 towards 2"
+    },
+    {
+      "id": "Fix|Stop \"cold brew\" being split across pages",
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "issue": "Stop \"cold brew\" being split across pages"
+    },
+    {
+      "id": "Fix|Duplicate title: /blog/brewing-methods/chemex-guide/",
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "issue": "Duplicate title: /blog/brewing-methods/chemex-guide/"
+    },
+    {
+      "id": "Fix|Duplicate title: /blog/brewing-methods/pour-over-guide/",
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "issue": "Duplicate title: /blog/brewing-methods/pour-over-guide/"
+    },
+    {
+      "id": "Fix|Title too long: /blog/brewing-methods/siphon-brewing/",
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "issue": "Title too long: /blog/brewing-methods/siphon-brewing/"
+    },
+    {
+      "id": "Fix|Missing canonical: /blog/brewing-methods/turkish-coffee/",
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "issue": "Missing canonical: /blog/brewing-methods/turkish-coffee/"
+    },
+    {
+      "id": "Fix|Missing meta description: /blog/coffee-beans/coffee-processing-methods/",
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "issue": "Missing meta description: /blog/coffee-beans/coffee-processing-methods/"
+    },
+    {
+      "id": "Fix|Title too long: /blog/coffee-equipment/espresso-machines-for-beginners/",
+      "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "issue": "Title too long: /blog/coffee-equipment/espresso-machines-for-beginners/"
+    },
+    {
+      "id": "Fix|More than one H1: /blog/coffee-equipment/gooseneck-kettles/",
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "issue": "More than one H1: /blog/coffee-equipment/gooseneck-kettles/"
+    },
+    {
+      "id": "Fix|Missing meta description: /blog/coffee-equipment/milk-frothers/",
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "issue": "Missing meta description: /blog/coffee-equipment/milk-frothers/"
+    },
+    {
+      "id": "Fix|Fix schema on /blog/brewing-methods/aeropress-recipes/",
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "issue": "Fix schema on /blog/brewing-methods/aeropress-recipes/"
+    },
+    {
+      "id": "Fix|Fix schema on /blog/coffee-beans/arabica-vs-robusta/",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "issue": "Fix schema on /blog/coffee-beans/arabica-vs-robusta/"
+    },
+    {
+      "id": "Fix|Fix schema on /blog/coffee-beans/single-origin-vs-blend/",
+      "page": "/blog/coffee-beans/single-origin-vs-blend/",
+      "issue": "Fix schema on /blog/coffee-beans/single-origin-vs-blend/"
+    },
+    {
+      "id": "Fix|Fix schema on /blog/coffee-equipment/best-burr-grinders/",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "issue": "Fix schema on /blog/coffee-equipment/best-burr-grinders/"
+    },
+    {
+      "id": "Fix|Fix schema on /blog/coffee-equipment/best-coffee-scales/",
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "issue": "Fix schema on /blog/coffee-equipment/best-coffee-scales/"
+    },
+    {
+      "id": "Fix|Spoke does not link back to its pillar: /blog/brewing-methods/moka-pot-guide/",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "issue": "Spoke does not link back to its pillar: /blog/brewing-methods/moka-pot-guide/"
+    },
+    {
+      "id": "Fix|Spoke does not link back to its pillar: /blog/coffee-beans/light-vs-dark-roast/",
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "issue": "Spoke does not link back to its pillar: /blog/coffee-beans/light-vs-dark-roast/"
+    },
+    {
+      "id": "Fix|Orphan page: no internal links point to it: /blog/coffee-equipment/coffee-filters-guide/",
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "issue": "Orphan page: no internal links point to it: /blog/coffee-equipment/coffee-filters-guide/"
+    },
+    {
+      "id": "Fix|Pillar does not link to this spoke: /blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "issue": "Pillar does not link to this spoke: /blog/coffee-equipment/cleaning-your-coffee-kit/"
+    },
+    {
+      "id": "Fix|Stop \"french press\" being split across pages",
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "issue": "Stop \"french press\" being split across pages"
+    },
+    {
+      "id": "Backlink|Get a link from dripcremaonline.example",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "issue": "Get a link from dripcremaonline.example"
+    },
+    {
+      "id": "Backlink|Get a link from roastmughq.example",
+      "page": "/blog/coffee-beans/",
+      "issue": "Get a link from roastmughq.example"
+    },
+    {
+      "id": "Backlink|Get a link from grindbrewmag.example",
+      "page": "/blog/coffee-beans/colombian-coffee-guide/",
+      "issue": "Get a link from grindbrewmag.example"
+    },
+    {
+      "id": "Fix|Refresh /blog/coffee-equipment/best-coffee-scales/ (declining)",
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "issue": "Refresh /blog/coffee-equipment/best-coffee-scales/ (declining)"
+    },
+    {
+      "id": "Fix|Refresh /blog/brewing-methods/aeropress-recipes/ (declining)",
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "issue": "Refresh /blog/brewing-methods/aeropress-recipes/ (declining)"
+    },
+    {
+      "id": "GEO|Get cited for \"best aeropress recipe\"",
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "issue": "Get cited for \"best aeropress recipe\""
+    },
+    {
+      "id": "GEO|Get cited for \"best way to make coffee at home\"",
+      "page": "/blog/brewing-methods/",
+      "issue": "Get cited for \"best way to make coffee at home\""
+    },
+    {
+      "id": "GEO|Get cited for \"can you make espresso without a machine\"",
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "issue": "Get cited for \"can you make espresso without a machine\""
+    },
+    {
+      "id": "GEO|Get cited for \"how to make chemex coffee\"",
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "issue": "Get cited for \"how to make chemex coffee\""
+    },
+    {
+      "id": "GEO|Get cited for \"how to use a moka pot\"",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "issue": "Get cited for \"how to use a moka pot\""
+    },
+    {
+      "id": "GEO|Get cited for \"washed vs natural coffee\"",
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "issue": "Get cited for \"washed vs natural coffee\""
+    },
+    {
+      "id": "Backlink|Earn first backlinks for /blog/brewing-methods/turkish-coffee/",
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "issue": "Earn first backlinks for /blog/brewing-methods/turkish-coffee/"
+    },
+    {
+      "id": "Backlink|Earn first backlinks for /blog/brewing-methods/siphon-brewing/",
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "issue": "Earn first backlinks for /blog/brewing-methods/siphon-brewing/"
+    },
+    {
+      "id": "Backlink|Earn first backlinks for /blog/coffee-beans/colombian-coffee-guide/",
+      "page": "/blog/coffee-beans/colombian-coffee-guide/",
+      "issue": "Earn first backlinks for /blog/coffee-beans/colombian-coffee-guide/"
+    },
+    {
+      "id": "Backlink|Earn first backlinks for /blog/coffee-equipment/milk-frothers/",
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "issue": "Earn first backlinks for /blog/coffee-equipment/milk-frothers/"
+    },
+    {
+      "id": "Backlink|Earn first backlinks for /blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "issue": "Earn first backlinks for /blog/coffee-equipment/cleaning-your-coffee-kit/"
+    },
+    {
+      "id": "Backlink|Get a link from brewreviewonline.example",
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "issue": "Get a link from brewreviewonline.example"
+    },
+    {
+      "id": "Backlink|Get a link from beangrindonline.example",
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "issue": "Get a link from beangrindonline.example"
+    },
+    {
+      "id": "Backlink|Get a link from kettlecorner.example",
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "issue": "Get a link from kettlecorner.example"
+    },
+    {
+      "id": "Fix|Fix schema on /blog/coffee-beans/ethiopian-coffee-guide/",
+      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "issue": "Fix schema on /blog/coffee-beans/ethiopian-coffee-guide/"
+    },
+    {
+      "id": "Fix|Stop \"arabica beans\" being split across pages",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "issue": "Stop \"arabica beans\" being split across pages"
+    },
+    {
+      "id": "Fix|Possible wrong cluster: 4 of 5 links go to \"Coffee equipment guide\": /blog/brewing-methods/espresso-at-home/",
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "issue": "Possible wrong cluster: 4 of 5 links go to \"Coffee equipment guide\": /blog/brewing-methods/espresso-at-home/"
+    }
+  ],
+  "new_since_last_run": [],
+  "compared_with": null
+}

@@ -1,6 +1,6 @@
 {
   "module": "cluster_map",
-  "run_at": "2026-12-14T11:55:52Z",
+  "run_at": "2026-12-14T12:03:01Z",
   "status": "critical",
   "headline": "4 missing pillar links, 1 orphan page, 1 possible wrong cluster, 8 spokes with no backlinks",
   "kpis": [

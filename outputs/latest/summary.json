@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-14T11:55:52Z",
-  "duration_seconds": 21,
-  "run_url": "https://github.com/tommyrstx/autoseo/actions/runs/49280302573",
+  "run_at": "2026-12-14T12:03:01Z",
+  "duration_seconds": 20,
+  "run_url": "https://github.com/tommyrstx/autoseo/actions/runs/49281549171",
   "actions_url": "https://github.com/tommyrstx/autoseo/actions",
   "repo_url": "https://github.com/tommyrstx/autoseo",
   "dashboard_url": "https://tommyrstx.github.io/autoseo/",
@@ -11,8 +11,8 @@
       "module": "rank_tracker",
       "title": "Rank tracker",
       "status": "warning",
-      "headline": "Week 2026-W51: 6 keywords entered page 1, 8 dropped off, 19 moved 5+ places across 3 markets",
-      "new_count": 32,
+      "headline": "Week 2026-W51: 1 keyword entered page 1, 2 dropped off, 6 moved 5+ places in the US",
+      "new_count": 9,
       "first_run": false
     },
     {

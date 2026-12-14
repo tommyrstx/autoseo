@@ -1,6 +1,6 @@
 {
   "module": "content_decay",
-  "run_at": "2026-12-14T11:55:52Z",
+  "run_at": "2026-12-14T12:03:01Z",
   "status": "critical",
   "headline": "4 pages lost more than 20% of clicks (2 decaying, 2 declining), 3 growing",
   "kpis": [

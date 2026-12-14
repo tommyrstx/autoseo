@@ -42,6 +42,8 @@ def main():
     k = load("schema_checker")
     cb = load("cannibalisation")
     qw = load("quick_wins")
+    ta = load("technical_audit")
+    ta_rows = {r["issue"]: r for r in ta["rows"]} if ta else {}
     win_types = {w["type"] for w in qw["rows"]} if qw else set()
     win_titles = " | ".join(w["title"] for w in qw["rows"]) if qw else ""
 
@@ -75,6 +77,12 @@ def main():
         ("Spoke with no backlinks (filters guide)", "Cluster map", has_issue(c, "no_backlinks", "/blog/coffee-equipment/coffee-filters-guide/")),
         ("Quick win: reclaim Kona backlinks", "Quick wins", "Reclaim backlinks to /blog/coffee-beans/kona-coffee-guide/" in win_titles),
         ("Quick wins include all 4 types", "Quick wins", win_types == {"Keyword", "Backlink", "GEO", "Fix"}),
+        ("Screaming Frog 404 confirmed by own crawler", "Technical audit",
+         ta_rows.get("Response Codes: Internal Client Error (4xx)", {}).get("cross_check", "").startswith("Confirmed")),
+        ("Screaming Frog parse error confirmed by schema checker", "Technical audit",
+         ta_rows.get("Structured Data: Parse Errors", {}).get("cross_check", "").startswith("Confirmed")),
+        ("Screaming Frog-only issues reported (thin content)", "Technical audit",
+         ta_rows.get("Content: Low Content Pages", {}).get("cross_check") == "Screaming Frog only"),
     ]
 
     # Healthy controls: these must NOT be flagged
@@ -107,7 +115,7 @@ def main():
 def load_for(module_label):
     name = {"Sitemap health": "sitemap_health", "Cluster map": "cluster_map",
             "Schema checker": "schema_checker", "Cannibalisation": "cannibalisation",
-            "Quick wins": "quick_wins"}[module_label]
+            "Quick wins": "quick_wins", "Technical audit": "technical_audit"}[module_label]
     return load(name)
 
 

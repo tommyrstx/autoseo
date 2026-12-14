@@ -4,7 +4,7 @@ A one-line guide to every function in the project, file by file, in the order th
 
 ## Weekly run order
 
-`generate_dummy_data.py` → `run_all.py` (six modules → quick wins → reporting data → summary) → `claude_report.py` → Pages deploy
+`generate_dummy_data.py` → `screaming_frog_agent.py` (optional) → `run_all.py` (six modules → technical audit → quick wins → reporting data → summary) → `claude_report.py` → Pages deploy
 
 ---
 
@@ -80,6 +80,7 @@ A one-line guide to every function in the project, file by file, in the order th
 | `page_period_totals()` / `spread()` / `write_gsc_daily()` | Spread the 28-day totals across days, so daily history matches the period files exactly. |
 | `fake_domain()` / `write_backlinks()` | Backlinks per page (some pages have none) and the backlink gap list, using made-up `.example` domains. |
 | `write_ai_visibility()` | Semrush AI visibility: prompt-by-prompt results for the latest day, plus 6 months of daily mention and citation totals for Brewline and 3 competitors. |
+| `write_screaming_frog()` | A dummy SEO Spider "Issues" export (same columns as the real one) plus the URLs behind each issue. |
 | `write_csv()` / `main()` | Save a CSV; generate everything for this week. |
 
 ---
@@ -147,6 +148,22 @@ A one-line guide to every function in the project, file by file, in the order th
 | `check_page()` / `analyse_page()` | Fetches a page; analyses its schema (separate so tests can pass in any HTML). |
 | `main()` | Checks every sitemap page and saves `schema_checker.json`. |
 
+### `scripts/technical_audit.py` (module 8, Screaming Frog)
+| Function | What it does |
+|---|---|
+| `read_export()` | Reads the SEO Spider export: issues, their URLs, and whether it is a real crawl or dummy. |
+| `own_findings()` | Collects what the own crawler found (sitemap health, schema checker, cluster map) as (issue type, page) pairs. |
+| `cross_check(name, pages, found)` | Confirmed / Partly confirmed / Not found by own crawler / Screaming Frog only, using the `CROSS_CHECK` table. |
+| `main()` | Cross-checks every issue and saves `technical_audit.json`. |
+
+### `scripts/screaming_frog_agent.py` (option B, optional)
+| Function | What it does |
+|---|---|
+| `configured()` | True when `SF_MCP_URL` and `ANTHROPIC_API_KEY` are set. |
+| `crawl_with_claude()` | Connects Claude to the SEO Spider MCP server, asks it to crawl the live site and return the Issues report as JSON. |
+| `save_export(data)` | Saves the crawl in the SEO Spider's export format, so `technical_audit.py` works the same with real or dummy data. |
+| `main()` | Skips quietly when not connected; otherwise crawls and saves. |
+
 ---
 
 ## Combining and reporting
@@ -160,7 +177,7 @@ A one-line guide to every function in the project, file by file, in the order th
 | `keyword_wins()` | Queries at positions 4 to 15 with 500+ impressions; estimates extra clicks for climbing 3 places (never above 2); best query per page, top 10. |
 | `backlink_wins(cluster)` | Reclaim backlinks to missing pages; first backlinks for pages with demand but none; strong sites linking to 2+ competitors but not to Brewline. |
 | `geo_wins()` | AI prompts where no platform mentions Brewline but 4 or more mention a competitor. |
-| `fix_wins(skip_pages)` | The important findings from sitemap, schema, cluster, cannibalisation and decay, without double-counting. |
+| `fix_wins(skip_pages)` | The important findings from sitemap, schema, cluster, cannibalisation, decay and Screaming Frog-only issues, without double-counting. |
 | `main()` | Combines and ranks all wins and saves `quick_wins.json`. |
 
 ### `scripts/report_data.py`
@@ -214,6 +231,7 @@ A one-line guide to every function in the project, file by file, in the order th
 | `decayColour()` / `renderDecay()` | Content decay tab: bar chart by class, pages with losing queries. |
 | `linkStatus()` / `renderCluster()` / `drawTree()` / `showDetails()` | Cluster map tab: the D3 tree (link health colours, backlink counts, hollow = no backlinks, unconnected missing pages), side panel with links in and out, backlinks and fixes. |
 | `renderSchema()` | Schema tab: page vs type matrix, fix cards with copyable JSON-LD. |
+| `renderTechnical()` | Technical audit tab: data source (real or dummy), issues grouped by type with priority, cross-check chip, how to fix and URL list. |
 | `showTab(id)` | Switches tabs and draws a tab the first time it is opened. |
 | `aiCard(ai)` | Claude's weekly report card at the top (when it exists). |
 | `loadJson(name)` / `init()` | Load a results file; build the header, overview cards and tabs. |

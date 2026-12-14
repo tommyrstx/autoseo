@@ -28,6 +28,7 @@ paths:
   ai_prompts_file: "data/semrush/ai_prompts.csv"
   ai_daily_file: "data/semrush/ai_visibility_daily.csv"
   gsc_daily_file: "data/gsc/gsc_daily.csv"
+  screaming_frog_dir: "data/screaming_frog"
   outputs_latest: "outputs/latest"
   outputs_history: "outputs/history"
 
@@ -87,6 +88,15 @@ quick_wins:
 
 reporting:
   brand: "Brewline"              # our brand in the Semrush AI visibility data
+
+screaming_frog:
+  # Option B: Claude crawls the live site through the Screaming Frog SEO Spider MCP.
+  # Switched on by repository secrets; without them the dummy export is used.
+  mcp_url_env: "SF_MCP_URL"          # public MCP address from the Cloudflare Tunnel
+  mcp_token_env: "SF_MCP_TOKEN"      # token the tunnel accepts
+  anthropic_key_env: "ANTHROPIC_API_KEY"
+  model: "claude-opus-5-5"
+  effort: "medium"
 
 claude_report:
   # Optional AI analyst step. Needs the ANTHROPIC_API_KEY secret; skips quietly without it.

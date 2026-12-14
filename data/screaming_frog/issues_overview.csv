@@ -1,0 +1,18 @@
+Issue Name,Issue Type,Issue Priority,URLs,% of Total,Description,How To Fix
+Response Codes: Internal Client Error (4xx),Issue,High,1,2.7,"Internal URLs that return a 4XX error, such as 404 Not Found.","Fix or remove internal links and sitemap entries pointing to these URLs, or 301 redirect them to the closest live page."
+Structured Data: Parse Errors,Issue,High,1,2.7,"URLs with structured data that cannot be parsed, so search engines ignore it.",Fix the JSON-LD syntax so it is valid JSON.
+Sitemaps: Orphan URLs,Warning,High,1,2.7,URLs in the XML sitemap that were not found by crawling internal links.,"Link to these pages from relevant pages, or remove them from the sitemap if they are not needed."
+Sitemaps: Non-Indexable URLs in Sitemap,Warning,High,3,8.11,"URLs in the XML sitemap that are not indexable (error, redirect or noindex).","Only include canonical, indexable 200 URLs in XML sitemaps."
+Directives: Noindex,Warning,High,1,2.7,URLs that tell search engines not to index them.,"Check the noindex is intended. If the page should rank, remove the directive."
+Response Codes: Internal Redirection (Meta Refresh),Warning,Medium,1,2.7,Internal URLs that redirect using a meta refresh instead of a server-side redirect.,"Use a 301 redirect where possible, and update links to point to the final URL."
+Page Titles: Duplicate,Opportunity,Medium,2,5.41,Pages with the same page title as another page.,"Write a unique, descriptive title for each page."
+Page Titles: Over 60 Characters,Opportunity,Medium,2,5.41,"Page titles over 60 characters, which may be truncated in search results.",Shorten titles so the key message fits within about 60 characters.
+H1: Multiple,Warning,Medium,1,2.7,Pages with more than one H1.,"Use one H1 that describes the page, and H2s for sections."
+Canonicals: Missing,Warning,Medium,1,2.7,Pages without a canonical link element.,Add a self-referencing canonical to every indexable page.
+Meta Description: Missing,Opportunity,Low,2,5.41,Pages without a meta description.,Write a unique 70 to 160 character description for each page.
+Structured Data: Validation Errors,Issue,Medium,1,2.7,Structured data missing properties that Google requires for rich results.,Add the missing required properties.
+Content: Low Content Pages,Opportunity,Medium,26,70.27,"Pages with a word count below 200, which may be too thin to rank.","Expand the content to fully answer the topic, or merge thin pages into stronger ones."
+Content: Near Duplicates,Opportunity,Low,8,21.62,Pages with content at least 90% similar to another page.,"Make each page's content unique, or canonicalise or merge the duplicates."
+Security: Missing Content-Security-Policy Header,Warning,Low,32,86.49,URLs missing a Content-Security-Policy response header.,Set a Content-Security-Policy header to reduce the risk of cross-site scripting.
+Security: Missing Secure Referrer-Policy Header,Warning,Low,32,86.49,URLs missing a secure Referrer-Policy response header.,Set Referrer-Policy to 'strict-origin-when-cross-origin' or stricter.
+Links: Pages With High Crawl Depth,Opportunity,Low,2,5.41,Pages 3 or more clicks from the start page.,Link to important pages from higher in the site structure.

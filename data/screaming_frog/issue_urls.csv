@@ -1,0 +1,118 @@
+Issue Name,Address,Detail
+Response Codes: Internal Client Error (4xx),https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/kona-coffee-guide/,404 Not Found
+Structured Data: Parse Errors,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/arabica-vs-robusta/,JSON-LD: trailing comma at line 18
+Sitemaps: Orphan URLs,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/coffee-filters-guide/,0 inlinks
+Sitemaps: Non-Indexable URLs in Sitemap,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/kona-coffee-guide/,Client Error
+Sitemaps: Non-Indexable URLs in Sitemap,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/v60-brewing-guide/,Redirected
+Sitemaps: Non-Indexable URLs in Sitemap,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/decaf-explained/,noindex
+Directives: Noindex,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/decaf-explained/,"meta robots: noindex, follow"
+Response Codes: Internal Redirection (Meta Refresh),https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/v60-brewing-guide/,Meta refresh to /blog/brewing-methods/pour-over-guide/
+Page Titles: Duplicate,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/pour-over-guide/,Pour Over Coffee Guide: Step by Step | Brewline
+Page Titles: Duplicate,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/chemex-guide/,Pour Over Coffee Guide: Step by Step | Brewline
+Page Titles: Over 60 Characters,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/siphon-brewing/,78 characters
+Page Titles: Over 60 Characters,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/espresso-machines-for-beginners/,85 characters
+H1: Multiple,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/gooseneck-kettles/,2 H1s
+Canonicals: Missing,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/turkish-coffee/,No canonical
+Meta Description: Missing,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/coffee-processing-methods/,
+Meta Description: Missing,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/milk-frothers/,
+Structured Data: Validation Errors,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/ethiopian-coffee-guide/,"BlogPosting: missing datePublished, author"
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/pour-over-guide/,142 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/french-press-guide/,156 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/,171 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/aeropress-recipes/,138 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/espresso-at-home/,149 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/moka-pot-guide/,133 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/chemex-guide/,161 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/turkish-coffee/,147 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/siphon-brewing/,152 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/arabica-vs-robusta/,129 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/single-origin-vs-blend/,158 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/light-vs-dark-roast/,144 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/ethiopian-coffee-guide/,166 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/colombian-coffee-guide/,137 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/how-to-store-coffee-beans/,150 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/decaf-explained/,141 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/coffee-processing-methods/,163 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-burr-grinders/,135 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-coffee-scales/,148 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/french-press-buying-guide/,155 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cold-brew-makers/,139 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/gooseneck-kettles/,160 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/espresso-machines-for-beginners/,146 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/milk-frothers/,134 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/coffee-filters-guide/,153 words
+Content: Low Content Pages,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cleaning-your-coffee-kit/,143 words
+Content: Near Duplicates,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/pour-over-guide/,94% similar to /blog/brewing-methods/chemex-guide/
+Content: Near Duplicates,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/chemex-guide/,94% similar to /blog/brewing-methods/pour-over-guide/
+Content: Near Duplicates,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/french-press-guide/,92% similar to /blog/coffee-equipment/french-press-buying-guide/
+Content: Near Duplicates,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/french-press-buying-guide/,92% similar to /blog/brewing-methods/french-press-guide/
+Content: Near Duplicates,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/,91% similar to /blog/coffee-equipment/cold-brew-makers/
+Content: Near Duplicates,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cold-brew-makers/,91% similar to /blog/brewing-methods/cold-brew-guide/
+Content: Near Duplicates,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/ethiopian-coffee-guide/,93% similar to /blog/coffee-beans/colombian-coffee-guide/
+Content: Near Duplicates,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/colombian-coffee-guide/,93% similar to /blog/coffee-beans/ethiopian-coffee-guide/
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/about/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/contact/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/pour-over-guide/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/french-press-guide/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/aeropress-recipes/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/espresso-at-home/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/moka-pot-guide/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/chemex-guide/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/turkish-coffee/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/siphon-brewing/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/arabica-vs-robusta/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/single-origin-vs-blend/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/light-vs-dark-roast/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/ethiopian-coffee-guide/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/colombian-coffee-guide/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/how-to-store-coffee-beans/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/decaf-explained/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/coffee-processing-methods/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-burr-grinders/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-coffee-scales/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/french-press-buying-guide/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cold-brew-makers/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/gooseneck-kettles/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/espresso-machines-for-beginners/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/milk-frothers/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/coffee-filters-guide/,
+Security: Missing Content-Security-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cleaning-your-coffee-kit/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/about/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/contact/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/pour-over-guide/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/french-press-guide/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/aeropress-recipes/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/espresso-at-home/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/moka-pot-guide/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/chemex-guide/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/turkish-coffee/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/siphon-brewing/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/arabica-vs-robusta/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/single-origin-vs-blend/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/light-vs-dark-roast/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/ethiopian-coffee-guide/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/colombian-coffee-guide/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/how-to-store-coffee-beans/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/decaf-explained/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/coffee-processing-methods/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-burr-grinders/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-coffee-scales/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/french-press-buying-guide/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cold-brew-makers/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/gooseneck-kettles/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/espresso-machines-for-beginners/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/milk-frothers/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/coffee-filters-guide/,
+Security: Missing Secure Referrer-Policy Header,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cleaning-your-coffee-kit/,
+Links: Pages With High Crawl Depth,https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/decaf-explained/,Crawl depth 3
+Links: Pages With High Crawl Depth,https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cleaning-your-coffee-kit/,Crawl depth 3

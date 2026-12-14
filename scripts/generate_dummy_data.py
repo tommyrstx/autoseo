@@ -528,6 +528,128 @@ def write_ai_visibility(end_day):
 
 
 # ---------------------------------------------------------------------------
+# 6. Screaming Frog SEO Spider export (technical audit)
+# ---------------------------------------------------------------------------
+# The same shape as the SEO Spider's "Issues" report, plus the URLs behind each
+# issue. Some issues match what the own crawler finds (so the two can be
+# cross-checked); others are things only a full SEO Spider crawl reports.
+# When the SEO Spider MCP is connected, scripts/screaming_frog_agent.py replaces
+# these files with a real crawl.
+
+SF_DIR = ROOT / "data" / "screaming_frog"
+SF_TOTAL_URLS = 37          # HTML pages plus CSS, SVG and the sitemap, as the SEO Spider counts them
+
+ALL_POSTS = [p for p in REFERRING_DOMAINS if p.startswith("blog/") and p.count("/") == 3
+             and p not in ("blog/coffee-beans/kona-coffee-guide/", "blog/brewing-methods/v60-brewing-guide/")]
+ALL_HTML = ["", "about/", "contact/", "blog/brewing-methods/", "blog/coffee-beans/", "blog/coffee-equipment/"] + ALL_POSTS
+
+# (Issue Name, Issue Type, Priority, Description, How To Fix, [(path, detail)])
+SF_ISSUES = [
+    ("Response Codes: Internal Client Error (4xx)", "Issue", "High",
+     "Internal URLs that return a 4XX error, such as 404 Not Found.",
+     "Fix or remove internal links and sitemap entries pointing to these URLs, or 301 redirect them to the closest live page.",
+     [("blog/coffee-beans/kona-coffee-guide/", "404 Not Found")]),
+    ("Structured Data: Parse Errors", "Issue", "High",
+     "URLs with structured data that cannot be parsed, so search engines ignore it.",
+     "Fix the JSON-LD syntax so it is valid JSON.",
+     [("blog/coffee-beans/arabica-vs-robusta/", "JSON-LD: trailing comma at line 18")]),
+    ("Sitemaps: Orphan URLs", "Warning", "High",
+     "URLs in the XML sitemap that were not found by crawling internal links.",
+     "Link to these pages from relevant pages, or remove them from the sitemap if they are not needed.",
+     [("blog/coffee-equipment/coffee-filters-guide/", "0 inlinks")]),
+    ("Sitemaps: Non-Indexable URLs in Sitemap", "Warning", "High",
+     "URLs in the XML sitemap that are not indexable (error, redirect or noindex).",
+     "Only include canonical, indexable 200 URLs in XML sitemaps.",
+     [("blog/coffee-beans/kona-coffee-guide/", "Client Error"), ("blog/brewing-methods/v60-brewing-guide/", "Redirected"),
+      ("blog/coffee-beans/decaf-explained/", "noindex")]),
+    ("Directives: Noindex", "Warning", "High",
+     "URLs that tell search engines not to index them.",
+     "Check the noindex is intended. If the page should rank, remove the directive.",
+     [("blog/coffee-beans/decaf-explained/", "meta robots: noindex, follow")]),
+    ("Response Codes: Internal Redirection (Meta Refresh)", "Warning", "Medium",
+     "Internal URLs that redirect using a meta refresh instead of a server-side redirect.",
+     "Use a 301 redirect where possible, and update links to point to the final URL.",
+     [("blog/brewing-methods/v60-brewing-guide/", "Meta refresh to /blog/brewing-methods/pour-over-guide/")]),
+    ("Page Titles: Duplicate", "Opportunity", "Medium",
+     "Pages with the same page title as another page.",
+     "Write a unique, descriptive title for each page.",
+     [("blog/brewing-methods/pour-over-guide/", "Pour Over Coffee Guide: Step by Step | Brewline"),
+      ("blog/brewing-methods/chemex-guide/", "Pour Over Coffee Guide: Step by Step | Brewline")]),
+    ("Page Titles: Over 60 Characters", "Opportunity", "Medium",
+     "Page titles over 60 characters, which may be truncated in search results.",
+     "Shorten titles so the key message fits within about 60 characters.",
+     [("blog/brewing-methods/siphon-brewing/", "78 characters"),
+      ("blog/coffee-equipment/espresso-machines-for-beginners/", "85 characters")]),
+    ("H1: Multiple", "Warning", "Medium",
+     "Pages with more than one H1.",
+     "Use one H1 that describes the page, and H2s for sections.",
+     [("blog/coffee-equipment/gooseneck-kettles/", "2 H1s")]),
+    ("Canonicals: Missing", "Warning", "Medium",
+     "Pages without a canonical link element.",
+     "Add a self-referencing canonical to every indexable page.",
+     [("blog/brewing-methods/turkish-coffee/", "No canonical")]),
+    ("Meta Description: Missing", "Opportunity", "Low",
+     "Pages without a meta description.",
+     "Write a unique 70 to 160 character description for each page.",
+     [("blog/coffee-beans/coffee-processing-methods/", ""), ("blog/coffee-equipment/milk-frothers/", "")]),
+    ("Structured Data: Validation Errors", "Issue", "Medium",
+     "Structured data missing properties that Google requires for rich results.",
+     "Add the missing required properties.",
+     [("blog/coffee-beans/ethiopian-coffee-guide/", "BlogPosting: missing datePublished, author")]),
+    # Only a full SEO Spider crawl reports these
+    ("Content: Low Content Pages", "Opportunity", "Medium",
+     "Pages with a word count below 200, which may be too thin to rank.",
+     "Expand the content to fully answer the topic, or merge thin pages into stronger ones.",
+     [(p, f"{wc} words") for p, wc in zip(ALL_POSTS, [142, 156, 171, 138, 149, 133, 161, 147, 152, 129, 158, 144,
+                                                       166, 137, 150, 141, 163, 135, 148, 155, 139, 160, 146, 134,
+                                                       153, 143])]),
+    ("Content: Near Duplicates", "Opportunity", "Low",
+     "Pages with content at least 90% similar to another page.",
+     "Make each page's content unique, or canonicalise or merge the duplicates.",
+     [(p, f"{sim}% similar to {other}") for p, sim, other in [
+         ("blog/brewing-methods/pour-over-guide/", 94, "/blog/brewing-methods/chemex-guide/"),
+         ("blog/brewing-methods/chemex-guide/", 94, "/blog/brewing-methods/pour-over-guide/"),
+         ("blog/brewing-methods/french-press-guide/", 92, "/blog/coffee-equipment/french-press-buying-guide/"),
+         ("blog/coffee-equipment/french-press-buying-guide/", 92, "/blog/brewing-methods/french-press-guide/"),
+         ("blog/brewing-methods/cold-brew-guide/", 91, "/blog/coffee-equipment/cold-brew-makers/"),
+         ("blog/coffee-equipment/cold-brew-makers/", 91, "/blog/brewing-methods/cold-brew-guide/"),
+         ("blog/coffee-beans/ethiopian-coffee-guide/", 93, "/blog/coffee-beans/colombian-coffee-guide/"),
+         ("blog/coffee-beans/colombian-coffee-guide/", 93, "/blog/coffee-beans/ethiopian-coffee-guide/")]]),
+    ("Security: Missing Content-Security-Policy Header", "Warning", "Low",
+     "URLs missing a Content-Security-Policy response header.",
+     "Set a Content-Security-Policy header to reduce the risk of cross-site scripting.",
+     [(p, "") for p in ALL_HTML]),
+    ("Security: Missing Secure Referrer-Policy Header", "Warning", "Low",
+     "URLs missing a secure Referrer-Policy response header.",
+     "Set Referrer-Policy to 'strict-origin-when-cross-origin' or stricter.",
+     [(p, "") for p in ALL_HTML]),
+    ("Links: Pages With High Crawl Depth", "Opportunity", "Low",
+     "Pages 3 or more clicks from the start page.",
+     "Link to important pages from higher in the site structure.",
+     [(p, "Crawl depth 3") for p in ["blog/coffee-beans/decaf-explained/", "blog/coffee-equipment/cleaning-your-coffee-kit/"]]),
+]
+
+
+def write_screaming_frog(end_day):
+    SF_DIR.mkdir(parents=True, exist_ok=True)
+    overview, urls = [], []
+    for name, kind, priority, desc, fix, pages in SF_ISSUES:
+        overview.append({"Issue Name": name, "Issue Type": kind, "Issue Priority": priority, "URLs": len(pages),
+                         "% of Total": round(100 * len(pages) / SF_TOTAL_URLS, 2),
+                         "Description": desc, "How To Fix": fix})
+        for path, detail in pages:
+            urls.append({"Issue Name": name, "Address": BASE_URL + path, "Detail": detail})
+    write_csv(SF_DIR / "issues_overview.csv", overview,
+              ["Issue Name", "Issue Type", "Issue Priority", "URLs", "% of Total", "Description", "How To Fix"])
+    write_csv(SF_DIR / "issue_urls.csv", urls, ["Issue Name", "Address", "Detail"])
+    (SF_DIR / "crawl_info.json").write_text(
+        '{"source": "dummy", "crawled_at": "%s", "total_urls": %d, "note": "Dummy SEO Spider export. '
+        'Replaced by a real crawl when the SEO Spider MCP is connected."}\n' % (end_day.isoformat(), SF_TOTAL_URLS),
+        encoding="utf-8")
+    return len(overview), len(urls)
+
+
+# ---------------------------------------------------------------------------
 
 def write_csv(path, rows, columns):
     with open(path, "w", newline="", encoding="utf-8") as f:
@@ -550,6 +672,7 @@ def main():
     n_daily = write_gsc_daily(previous, current, end_day)
     n_links, n_gap = write_backlinks()
     n_prompts, n_ai = write_ai_visibility(end_day)
+    n_sf, n_sf_urls = write_screaming_frog(end_day)
 
     print(f"Week {week_label}")
     print(f"  Semrush: {len(files)} files ({HISTORY_WEEKS} weeks x {len(MARKETS)} markets, {len(KEYWORDS)} keywords each)")
@@ -557,6 +680,7 @@ def main():
           f"{n_daily} daily rows (up to {end_day})")
     print(f"  Backlinks: {n_links} links, {n_gap} gap domains")
     print(f"  AI visibility: {n_prompts} prompt results, {n_ai} daily rows")
+    print(f"  Screaming Frog (dummy export): {n_sf} issues, {n_sf_urls} issue URLs")
 
 
 if __name__ == "__main__":

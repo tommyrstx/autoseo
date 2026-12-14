@@ -50,7 +50,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 20px 24px 40px; }
 .s-serious { color: var(--serious); }
 
 /* Overview strip */
-.overview { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-bottom: 18px; }
+.overview { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 18px; }
 .ov-card { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--neutral);
            border-radius: 10px; padding: 12px; cursor: pointer; text-align: left; color: inherit; font: inherit;
            display: flex; flex-direction: column; justify-content: flex-start; }
@@ -58,7 +58,7 @@ main { max-width: 1240px; margin: 0 auto; padding: 20px 24px 40px; }
 .ov-card.st-ok { border-top-color: var(--good); }
 .ov-card.st-warning { border-top-color: var(--warning); }
 .ov-card.st-critical { border-top-color: var(--critical); }
-.ov-card h3 { margin: 0 0 6px; font-size: 0.95rem; display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
+.ov-card h3 { margin: 0 0 6px; font-size: 0.95rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 6px; }
 .ov-card p { margin: 0; color: var(--muted); font-size: 0.8rem; }
 .ov-card .new { margin-top: 8px; font-size: 0.75rem; color: var(--accent); }
 
@@ -201,3 +201,10 @@ label.check { color: var(--muted); font-size: 0.85rem; display: inline-flex; ali
 .kpi .delta.up { color: var(--good); }
 .kpi .delta.down { color: var(--critical); }
 .table-tools label.check input { min-width: 0; }
+
+/* Technical audit */
+.sf-issue { border-top: 1px solid var(--border); padding: 12px 0; }
+.sf-issue h4 { margin: 8px 0 2px; font-size: 0.98rem; }
+.sf-issue p { margin: 4px 0; }
+.sf-issue details { margin-top: 6px; font-size: 0.85rem; }
+.sf-issue summary { cursor: pointer; color: var(--accent); }

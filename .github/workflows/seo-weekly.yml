@@ -87,6 +87,14 @@ jobs:
       - name: Add this week's dummy data
         run: python scripts/generate_dummy_data.py
 
+      - name: Screaming Frog crawl via Claude (optional)
+        continue-on-error: true   # if the SEO Spider computer is offline, the last export is used
+        env:
+          SF_MCP_URL: ${{ secrets.SF_MCP_URL }}
+          SF_MCP_TOKEN: ${{ secrets.SF_MCP_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/screaming_frog_agent.py
+
       - name: Run all six automations
         id: run
         continue-on-error: true   # still save and publish results if one module crashes

@@ -22,6 +22,8 @@ const MODULES = [
       intro: "Live crawl of internal links, checked against the pillar and spoke plan." },
     { id: "schema_checker", title: "Schema checker", render: renderSchema,
       intro: "JSON-LD on every page: valid, present where expected, and complete." },
+    { id: "technical_audit", title: "Technical audit", render: renderTechnical,
+      intro: "Screaming Frog SEO Spider crawl, cross-checked against the own crawler. Confirmed = both crawlers agree." },
 ];
 
 const STATUS = {
@@ -771,6 +773,63 @@ function renderSchema(d, panel, mod) {
         }
         panel.append(card);
     }
+}
+
+// ---------------------------------------------------------------------------
+// 7. Technical audit (Screaming Frog SEO Spider)
+// ---------------------------------------------------------------------------
+
+const SF_TYPE_STATUS = { Issue: "critical", Warning: "warning", Opportunity: "ok" };
+const SF_PRIORITY_STATUS = { High: "critical", Medium: "serious", Low: "warning" };
+
+function renderTechnical(d, panel, mod) {
+    const real = d.source === "real SEO Spider crawl";
+    panel.append(panelHead(mod, d), kpiTiles(d.kpis),
+        h("div", { class: `newbox ${real ? "" : "empty"}` },
+            h("b", {}, real ? "Source: live SEO Spider crawl via Claude (MCP)" : "Source: dummy SEO Spider export"),
+            ` · crawled ${d.crawl_info?.crawled_at || "–"}. `,
+            real ? "" : "Connects to a real crawl when the SEO Spider MCP is set up (see docs/screaming-frog-setup.md)."),
+        newBox(d));
+
+    for (const type of ["Issue", "Warning", "Opportunity"]) {
+        const rows = d.rows.filter((r) => r.type === type);
+        if (!rows.length) continue;
+        const group = h("div", { class: "card" },
+            h("h3", {}, h("span", { class: `pill s-${SF_TYPE_STATUS[type]}` }, `${rows.length} ${type === "Opportunity" ? "Opportunities" : type + "s"}`)));
+        for (const r of rows) {
+            const confirmed = r.cross_check.startsWith("Confirmed");
+            group.append(h("div", { class: "sf-issue" },
+                h("div", { class: "win-tags" },
+                    h("span", { class: `pill s-${SF_PRIORITY_STATUS[r.priority]}` }, `${r.priority} priority`),
+                    h("span", { class: "chip" }, `${r.urls} URL${r.urls === 1 ? "" : "s"} · ${r.pct_of_total}%`),
+                    h("span", { class: `chip ${confirmed ? "up" : ""}` }, `${confirmed ? "✓ " : ""}${r.cross_check}`)),
+                h("h4", {}, r.issue),
+                h("p", { class: "muted" }, r.description),
+                h("p", {}, h("b", {}, "How to fix: "), r.how_to_fix),
+                h("details", {}, h("summary", {}, `Show ${r.pages.length} URL${r.pages.length === 1 ? "" : "s"}`),
+                    h("ul", {}, r.pages.map((p) => h("li", {}, h("span", { class: "mono" }, p.page),
+                        p.detail ? h("span", { class: "muted" }, `  ${p.detail}`) : ""))))));
+        }
+        panel.append(group);
+    }
+
+    panel.append(h("div", { class: "card" }, h("h3", {}, "All issues"), dataTable({
+        rows: d.rows, filename: "technical_audit.csv",
+        columns: [
+            { key: "issue", label: "Issue" },
+            { key: "type", label: "Type" },
+            { key: "priority", label: "Priority", render: (r) => h("span", { class: `pill s-${SF_PRIORITY_STATUS[r.priority]}` }, r.priority) },
+            { key: "urls", label: "URLs", num: true },
+            { key: "pct_of_total", label: "% of total", num: true },
+            { key: "cross_check", label: "Cross-check" },
+            { key: "how_to_fix", label: "How to fix" },
+        ],
+        filters: [
+            { label: "Type", options: ["Issue", "Warning", "Opportunity"], test: (r, v) => r.type === v },
+            { label: "Priority", options: ["High", "Medium", "Low"], test: (r, v) => r.priority === v },
+            { label: "Cross-check", options: ["Confirmed", "Screaming Frog only"], test: (r, v) => r.cross_check.startsWith(v) },
+        ],
+    })));
 }
 
 // ---------------------------------------------------------------------------

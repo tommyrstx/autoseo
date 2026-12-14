@@ -23,6 +23,7 @@ import rank_tracker
 import report_data
 import schema_checker
 import sitemap_health
+import technical_audit
 from common import CONFIG, ROOT, now_utc
 
 # (file name, display title, function to run) in the order shown on the dashboard
@@ -33,6 +34,7 @@ MODULES = [
     ("content_decay", "Content decay", lambda: content_decay.main(send_alerts=False)),
     ("cluster_map", "Cluster map", cluster_map.main),
     ("schema_checker", "Schema checker", schema_checker.main),
+    ("technical_audit", "Technical audit", technical_audit.main),   # after the own checks: it cross-checks them
     ("quick_wins", "Quick wins", quick_wins.main),       # last: it combines the results above
 ]
 LATEST = ROOT / CONFIG["paths"]["outputs_latest"]

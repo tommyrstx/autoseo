@@ -195,6 +195,16 @@ def fix_wins(skip_pages):
                         f"{pages} compete for \"{r['query']}\" ({r['severity']} severity).",
                         f"{r['recommendation']}. {r['reason']}", r["severity"], effort, "Cannibalisation"))
 
+    # Screaming Frog: issues only the full SEO Spider crawl found (the rest are already listed above)
+    audit = load("technical_audit") or {"rows": []}
+    for r in audit["rows"]:
+        if r["cross_check"] != "Screaming Frog only" or r["priority"] == "Low":
+            continue
+        examples = ", ".join(p["page"] for p in r["pages"][:3]) + (" ..." if len(r["pages"]) > 3 else "")
+        wins.append(win("Fix", f"{r['issue']} ({r['urls']} URLs)", r["pages"][0]["page"] if r["pages"] else "/",
+                        f"{r['description']} Found by the Screaming Frog crawl on {r['urls']} URLs, e.g. {examples}",
+                        r["how_to_fix"], r["priority"], "M" if r["category"] == "Content" else "S", "Screaming Frog"))
+
     decay = load("content_decay") or {"rows": []}
     for r in decay["rows"]:
         if r["class"] not in ("Decaying", "Declining"):

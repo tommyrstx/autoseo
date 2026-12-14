@@ -20,7 +20,7 @@ from common import CONFIG, ROOT, now_utc
 LATEST = ROOT / CONFIG["paths"]["outputs_latest"]
 SETTINGS = CONFIG["claude_report"]
 MODULES = ["quick_wins", "rank_tracker", "cannibalisation", "sitemap_health", "content_decay", "cluster_map",
-           "schema_checker"]
+           "schema_checker", "technical_audit"]
 
 INSTRUCTIONS = """You are a senior SEO analyst. Every Monday you receive the results of six automated SEO checks
 for a website and write a short report for the team's Slack channel.

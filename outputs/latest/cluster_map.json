@@ -1,6 +1,6 @@
 {
   "module": "cluster_map",
-  "run_at": "2026-12-14T15:24:43Z",
+  "run_at": "2026-12-21T07:00:22Z",
   "status": "critical",
   "headline": "4 missing pillar links, 1 orphan page, 1 possible wrong cluster, 8 spokes with no backlinks",
   "kpis": [
@@ -597,79 +597,8 @@
       "suggestion": "Build 2 or 3 links to /blog/coffee-equipment/cleaning-your-coffee-kit/ (guest posts, resource pages, or sites that link to competitors on this topic)"
     }
   ],
-  "new_since_last_run": [
-    {
-      "id": "no_backlinks|/blog/brewing-methods/turkish-coffee/",
-      "type": "no_backlinks",
-      "page": "/blog/brewing-methods/turkish-coffee/",
-      "issue": "No backlinks: no other website links here",
-      "suggestion": "Build 2 or 3 links to /blog/brewing-methods/turkish-coffee/ (guest posts, resource pages, or sites that link to competitors on this topic)"
-    },
-    {
-      "id": "no_backlinks|/blog/brewing-methods/siphon-brewing/",
-      "type": "no_backlinks",
-      "page": "/blog/brewing-methods/siphon-brewing/",
-      "issue": "No backlinks: no other website links here",
-      "suggestion": "Build 2 or 3 links to /blog/brewing-methods/siphon-brewing/ (guest posts, resource pages, or sites that link to competitors on this topic)"
-    },
-    {
-      "id": "broken_backlinks|/blog/brewing-methods/v60-brewing-guide/",
-      "type": "broken_backlinks",
-      "page": "/blog/brewing-methods/v60-brewing-guide/",
-      "issue": "3 websites link to a page that is missing or redirects",
-      "suggestion": "Restore /blog/brewing-methods/v60-brewing-guide/, or 301 redirect it to the closest live page to reclaim those 3 backlinks"
-    },
-    {
-      "id": "no_backlinks|/blog/coffee-beans/colombian-coffee-guide/",
-      "type": "no_backlinks",
-      "page": "/blog/coffee-beans/colombian-coffee-guide/",
-      "issue": "No backlinks: no other website links here",
-      "suggestion": "Build 2 or 3 links to /blog/coffee-beans/colombian-coffee-guide/ (guest posts, resource pages, or sites that link to competitors on this topic)"
-    },
-    {
-      "id": "no_backlinks|/blog/coffee-beans/decaf-explained/",
-      "type": "no_backlinks",
-      "page": "/blog/coffee-beans/decaf-explained/",
-      "issue": "No backlinks: no other website links here",
-      "suggestion": "Build 2 or 3 links to /blog/coffee-beans/decaf-explained/ (guest posts, resource pages, or sites that link to competitors on this topic)"
-    },
-    {
-      "id": "no_backlinks|/blog/coffee-beans/coffee-processing-methods/",
-      "type": "no_backlinks",
-      "page": "/blog/coffee-beans/coffee-processing-methods/",
-      "issue": "No backlinks: no other website links here",
-      "suggestion": "Build 2 or 3 links to /blog/coffee-beans/coffee-processing-methods/ (guest posts, resource pages, or sites that link to competitors on this topic)"
-    },
-    {
-      "id": "broken_backlinks|/blog/coffee-beans/kona-coffee-guide/",
-      "type": "broken_backlinks",
-      "page": "/blog/coffee-beans/kona-coffee-guide/",
-      "issue": "9 websites link to a page that is missing or redirects",
-      "suggestion": "Restore /blog/coffee-beans/kona-coffee-guide/, or 301 redirect it to the closest live page to reclaim those 9 backlinks"
-    },
-    {
-      "id": "no_backlinks|/blog/coffee-equipment/milk-frothers/",
-      "type": "no_backlinks",
-      "page": "/blog/coffee-equipment/milk-frothers/",
-      "issue": "No backlinks: no other website links here",
-      "suggestion": "Build 2 or 3 links to /blog/coffee-equipment/milk-frothers/ (guest posts, resource pages, or sites that link to competitors on this topic)"
-    },
-    {
-      "id": "no_backlinks|/blog/coffee-equipment/coffee-filters-guide/",
-      "type": "no_backlinks",
-      "page": "/blog/coffee-equipment/coffee-filters-guide/",
-      "issue": "No backlinks: no other website links here",
-      "suggestion": "Build 2 or 3 links to /blog/coffee-equipment/coffee-filters-guide/ (guest posts, resource pages, or sites that link to competitors on this topic)"
-    },
-    {
-      "id": "no_backlinks|/blog/coffee-equipment/cleaning-your-coffee-kit/",
-      "type": "no_backlinks",
-      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
-      "issue": "No backlinks: no other website links here",
-      "suggestion": "Build 2 or 3 links to /blog/coffee-equipment/cleaning-your-coffee-kit/ (guest posts, resource pages, or sites that link to competitors on this topic)"
-    }
-  ],
-  "compared_with": "2026-12-13T11:27:05Z",
+  "new_since_last_run": [],
+  "compared_with": "2026-12-14T15:24:43Z",
   "tree": {
     "name": "Brewline Coffee Journal",
     "url": "/",

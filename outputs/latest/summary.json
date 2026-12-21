@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-14T15:24:43Z",
-  "duration_seconds": 21,
-  "run_url": "https://github.com/tommyrstx/autoseo/actions/runs/49321047585",
+  "run_at": "2026-12-21T07:00:22Z",
+  "duration_seconds": 18,
+  "run_url": "https://github.com/tommyrstx/autoseo/actions/runs/50747381764",
   "actions_url": "https://github.com/tommyrstx/autoseo/actions",
   "repo_url": "https://github.com/tommyrstx/autoseo",
   "dashboard_url": "https://tommyrstx.github.io/autoseo/",
@@ -11,8 +11,8 @@
       "module": "rank_tracker",
       "title": "Rank tracker",
       "status": "warning",
-      "headline": "Week 2026-W51: 1 keyword entered page 1, 2 dropped off, 6 moved 5+ places in the US",
-      "new_count": 9,
+      "headline": "Week 2026-W52: 2 keywords entered page 1, 4 dropped off, 7 moved 5+ places in the US",
+      "new_count": 13,
       "first_run": false
     },
     {
@@ -44,7 +44,7 @@
       "title": "Cluster map",
       "status": "critical",
       "headline": "4 missing pillar links, 1 orphan page, 1 possible wrong cluster, 8 spokes with no backlinks",
-      "new_count": 10,
+      "new_count": 0,
       "first_run": false
     },
     {
@@ -61,15 +61,15 @@
       "status": "critical",
       "headline": "17 issue types (3 issues, 8 warnings, 6 opportunities), 5 high priority, 12 of 12 confirmed by the own crawler",
       "new_count": 0,
-      "first_run": true
+      "first_run": false
     },
     {
       "module": "quick_wins",
       "title": "Quick wins",
       "status": "warning",
-      "headline": "57 quick wins: 19 high impact, 23 take under an hour",
-      "new_count": 0,
-      "first_run": true
+      "headline": "54 quick wins: 19 high impact, 23 take under an hour",
+      "new_count": 12,
+      "first_run": false
     }
   ]
 }

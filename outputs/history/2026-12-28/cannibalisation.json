@@ -1,0 +1,133 @@
+{
+  "module": "cannibalisation",
+  "run_at": "2026-12-28T07:52:23Z",
+  "status": "critical",
+  "headline": "3 queries split across more than one page (1 high, 1 medium, 1 low)",
+  "kpis": [
+    {
+      "label": "Queries checked",
+      "value": 64
+    },
+    {
+      "label": "Cannibalised queries",
+      "value": 3
+    },
+    {
+      "label": "High severity",
+      "value": 1
+    },
+    {
+      "label": "Pages involved",
+      "value": 6
+    },
+    {
+      "label": "Impressions at stake",
+      "value": 8513
+    }
+  ],
+  "rows": [
+    {
+      "query": "cold brew",
+      "total_impressions": 3664,
+      "total_clicks": 148,
+      "urls": [
+        {
+          "page": "/blog/brewing-methods/cold-brew-guide/",
+          "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/",
+          "role": "primary",
+          "clicks": 100,
+          "impressions": 2366,
+          "share": 0.646,
+          "position": 8.4
+        },
+        {
+          "page": "/blog/coffee-equipment/cold-brew-makers/",
+          "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cold-brew-makers/",
+          "role": "secondary",
+          "clicks": 48,
+          "impressions": 1298,
+          "share": 0.354,
+          "position": 9.6
+        }
+      ],
+      "severity": "High",
+      "recommendation": "Merge and 301",
+      "reason": "Both pages sit on page 1 to 2 and neither wins. Combine the best content into the primary page and 301 the secondary page to it."
+    },
+    {
+      "query": "french press",
+      "total_impressions": 4090,
+      "total_clicks": 367,
+      "urls": [
+        {
+          "page": "/blog/brewing-methods/french-press-guide/",
+          "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/french-press-guide/",
+          "role": "primary",
+          "clicks": 331,
+          "impressions": 3167,
+          "share": 0.774,
+          "position": 3.2
+        },
+        {
+          "page": "/blog/coffee-equipment/french-press-buying-guide/",
+          "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/french-press-buying-guide/",
+          "role": "secondary",
+          "clicks": 36,
+          "impressions": 923,
+          "share": 0.226,
+          "position": 9.3
+        }
+      ],
+      "severity": "Medium",
+      "recommendation": "Add internal link from secondary to primary",
+      "reason": "The primary page is already winning. Point the secondary page at it with the query as anchor text, so Google knows which page to rank."
+    },
+    {
+      "query": "arabica beans",
+      "total_impressions": 759,
+      "total_clicks": 19,
+      "urls": [
+        {
+          "page": "/blog/coffee-beans/arabica-vs-robusta/",
+          "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/arabica-vs-robusta/",
+          "role": "primary",
+          "clicks": 17,
+          "impressions": 610,
+          "share": 0.804,
+          "position": 13.1
+        },
+        {
+          "page": "/blog/coffee-beans/coffee-processing-methods/",
+          "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/coffee-processing-methods/",
+          "role": "secondary",
+          "clicks": 2,
+          "impressions": 149,
+          "share": 0.196,
+          "position": 31.0
+        }
+      ],
+      "severity": "Low",
+      "recommendation": "Re-target secondary page",
+      "reason": "The secondary page only picks up stray impressions. Adjust its title and headings to focus on its own query instead."
+    }
+  ],
+  "issues": [
+    {
+      "id": "cannibal|cold brew",
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "issue": "\"cold brew\" split across 2 pages (High)"
+    },
+    {
+      "id": "cannibal|french press",
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "issue": "\"french press\" split across 2 pages (Medium)"
+    },
+    {
+      "id": "cannibal|arabica beans",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "issue": "\"arabica beans\" split across 2 pages (Low)"
+    }
+  ],
+  "new_since_last_run": [],
+  "compared_with": "2026-12-21T07:00:04Z"
+}

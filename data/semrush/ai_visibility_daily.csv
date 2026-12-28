@@ -1,161 +1,21 @@
 date,platform,brand,prompts,mentions,citations,avg_position
-2026-06-22,ChatGPT,Brewline,50,8,5,3.3
-2026-06-22,ChatGPT,Kettlebrook Roasters,50,19,12,2.0
-2026-06-22,ChatGPT,Morrow & Grind,50,19,9,2.7
-2026-06-22,ChatGPT,Crema Journal,50,8,4,1.6
-2026-06-22,Google AI Overviews,Brewline,50,10,6,2.9
-2026-06-22,Google AI Overviews,Kettlebrook Roasters,50,24,16,2.4
-2026-06-22,Google AI Overviews,Morrow & Grind,50,22,12,1.9
-2026-06-22,Google AI Overviews,Crema Journal,50,7,3,2.2
-2026-06-22,Google AI Mode,Brewline,50,9,5,1.7
-2026-06-22,Google AI Mode,Kettlebrook Roasters,50,23,14,2.5
-2026-06-22,Google AI Mode,Morrow & Grind,50,15,8,2.5
-2026-06-22,Google AI Mode,Crema Journal,50,8,4,2.0
-2026-06-22,Perplexity,Brewline,50,8,4,2.0
-2026-06-22,Perplexity,Kettlebrook Roasters,50,23,15,2.3
-2026-06-22,Perplexity,Morrow & Grind,50,17,8,2.3
-2026-06-22,Perplexity,Crema Journal,50,9,4,1.6
-2026-06-22,Gemini,Brewline,50,7,4,2.4
-2026-06-22,Gemini,Kettlebrook Roasters,50,20,14,2.6
-2026-06-22,Gemini,Morrow & Grind,50,17,9,3.3
-2026-06-22,Gemini,Crema Journal,50,6,3,2.5
-2026-06-23,ChatGPT,Brewline,50,9,5,2.4
-2026-06-23,ChatGPT,Kettlebrook Roasters,50,18,10,2.1
-2026-06-23,ChatGPT,Morrow & Grind,50,17,8,2.2
-2026-06-23,ChatGPT,Crema Journal,50,8,3,2.9
-2026-06-23,Google AI Overviews,Brewline,50,11,7,3.3
-2026-06-23,Google AI Overviews,Kettlebrook Roasters,50,23,15,1.9
-2026-06-23,Google AI Overviews,Morrow & Grind,50,22,12,1.8
-2026-06-23,Google AI Overviews,Crema Journal,50,8,3,2.7
-2026-06-23,Google AI Mode,Brewline,50,9,5,2.1
-2026-06-23,Google AI Mode,Kettlebrook Roasters,50,19,12,2.2
-2026-06-23,Google AI Mode,Morrow & Grind,50,18,9,2.0
-2026-06-23,Google AI Mode,Crema Journal,50,8,4,1.6
-2026-06-23,Perplexity,Brewline,50,11,6,1.9
-2026-06-23,Perplexity,Kettlebrook Roasters,50,23,13,3.0
-2026-06-23,Perplexity,Morrow & Grind,50,17,8,3.3
-2026-06-23,Perplexity,Crema Journal,50,7,3,1.7
-2026-06-23,Gemini,Brewline,50,7,4,2.0
-2026-06-23,Gemini,Kettlebrook Roasters,50,16,11,1.5
-2026-06-23,Gemini,Morrow & Grind,50,17,9,2.8
-2026-06-23,Gemini,Crema Journal,50,6,3,3.1
-2026-06-24,ChatGPT,Brewline,50,8,5,2.4
-2026-06-24,ChatGPT,Kettlebrook Roasters,50,22,14,1.4
-2026-06-24,ChatGPT,Morrow & Grind,50,18,10,1.9
-2026-06-24,ChatGPT,Crema Journal,50,8,3,2.1
-2026-06-24,Google AI Overviews,Brewline,50,10,5,1.9
-2026-06-24,Google AI Overviews,Kettlebrook Roasters,50,26,16,2.1
-2026-06-24,Google AI Overviews,Morrow & Grind,50,18,10,1.7
-2026-06-24,Google AI Overviews,Crema Journal,50,9,4,2.5
-2026-06-24,Google AI Mode,Brewline,50,9,5,3.1
-2026-06-24,Google AI Mode,Kettlebrook Roasters,50,23,15,2.0
-2026-06-24,Google AI Mode,Morrow & Grind,50,20,10,3.1
-2026-06-24,Google AI Mode,Crema Journal,50,8,3,2.2
-2026-06-24,Perplexity,Brewline,50,11,6,2.5
-2026-06-24,Perplexity,Kettlebrook Roasters,50,24,15,1.7
-2026-06-24,Perplexity,Morrow & Grind,50,21,10,2.6
-2026-06-24,Perplexity,Crema Journal,50,7,3,2.6
-2026-06-24,Gemini,Brewline,50,7,4,2.8
-2026-06-24,Gemini,Kettlebrook Roasters,50,15,10,3.0
-2026-06-24,Gemini,Morrow & Grind,50,15,7,1.8
-2026-06-24,Gemini,Crema Journal,50,6,3,2.0
-2026-06-25,ChatGPT,Brewline,50,9,5,2.1
-2026-06-25,ChatGPT,Kettlebrook Roasters,50,22,13,1.3
-2026-06-25,ChatGPT,Morrow & Grind,50,16,8,2.2
-2026-06-25,ChatGPT,Crema Journal,50,8,3,2.9
-2026-06-25,Google AI Overviews,Brewline,50,10,6,1.7
-2026-06-25,Google AI Overviews,Kettlebrook Roasters,50,23,15,1.2
-2026-06-25,Google AI Overviews,Morrow & Grind,50,19,10,1.7
-2026-06-25,Google AI Overviews,Crema Journal,50,10,5,1.8
-2026-06-25,Google AI Mode,Brewline,50,9,5,2.0
-2026-06-25,Google AI Mode,Kettlebrook Roasters,50,21,13,1.7
-2026-06-25,Google AI Mode,Morrow & Grind,50,19,10,2.2
-2026-06-25,Google AI Mode,Crema Journal,50,7,3,2.0
-2026-06-25,Perplexity,Brewline,50,8,4,2.3
-2026-06-25,Perplexity,Kettlebrook Roasters,50,24,16,2.9
-2026-06-25,Perplexity,Morrow & Grind,50,21,10,2.7
-2026-06-25,Perplexity,Crema Journal,50,9,4,1.6
-2026-06-25,Gemini,Brewline,50,7,4,1.7
-2026-06-25,Gemini,Kettlebrook Roasters,50,17,11,2.8
-2026-06-25,Gemini,Morrow & Grind,50,14,8,2.7
-2026-06-25,Gemini,Crema Journal,50,7,3,3.3
-2026-06-26,ChatGPT,Brewline,50,7,4,2.4
-2026-06-26,ChatGPT,Kettlebrook Roasters,50,18,12,2.2
-2026-06-26,ChatGPT,Morrow & Grind,50,17,8,3.3
-2026-06-26,ChatGPT,Crema Journal,50,7,3,2.1
-2026-06-26,Google AI Overviews,Brewline,50,10,5,2.6
-2026-06-26,Google AI Overviews,Kettlebrook Roasters,50,22,12,2.8
-2026-06-26,Google AI Overviews,Morrow & Grind,50,20,9,2.9
-2026-06-26,Google AI Overviews,Crema Journal,50,8,3,2.0
-2026-06-26,Google AI Mode,Brewline,50,7,4,2.6
-2026-06-26,Google AI Mode,Kettlebrook Roasters,50,21,13,2.5
-2026-06-26,Google AI Mode,Morrow & Grind,50,18,9,3.2
-2026-06-26,Google AI Mode,Crema Journal,50,8,3,2.3
-2026-06-26,Perplexity,Brewline,50,9,5,3.2
-2026-06-26,Perplexity,Kettlebrook Roasters,50,25,17,2.0
-2026-06-26,Perplexity,Morrow & Grind,50,18,9,2.4
-2026-06-26,Perplexity,Crema Journal,50,8,4,1.9
-2026-06-26,Gemini,Brewline,50,8,4,2.2
-2026-06-26,Gemini,Kettlebrook Roasters,50,20,13,2.5
-2026-06-26,Gemini,Morrow & Grind,50,13,7,3.3
-2026-06-26,Gemini,Crema Journal,50,7,3,2.2
-2026-06-27,ChatGPT,Brewline,50,7,4,2.2
-2026-06-27,ChatGPT,Kettlebrook Roasters,50,20,12,1.4
-2026-06-27,ChatGPT,Morrow & Grind,50,19,10,3.2
-2026-06-27,ChatGPT,Crema Journal,50,9,4,2.2
-2026-06-27,Google AI Overviews,Brewline,50,9,5,1.9
-2026-06-27,Google AI Overviews,Kettlebrook Roasters,50,25,14,1.2
-2026-06-27,Google AI Overviews,Morrow & Grind,50,21,10,3.1
-2026-06-27,Google AI Overviews,Crema Journal,50,10,4,1.8
-2026-06-27,Google AI Mode,Brewline,50,9,5,1.7
-2026-06-27,Google AI Mode,Kettlebrook Roasters,50,19,12,2.8
-2026-06-27,Google AI Mode,Morrow & Grind,50,19,10,2.9
-2026-06-27,Google AI Mode,Crema Journal,50,8,4,2.8
-2026-06-27,Perplexity,Brewline,50,10,5,2.1
-2026-06-27,Perplexity,Kettlebrook Roasters,50,22,13,1.4
-2026-06-27,Perplexity,Morrow & Grind,50,19,9,2.1
-2026-06-27,Perplexity,Crema Journal,50,8,4,2.3
-2026-06-27,Gemini,Brewline,50,8,4,2.7
-2026-06-27,Gemini,Kettlebrook Roasters,50,16,9,2.2
-2026-06-27,Gemini,Morrow & Grind,50,15,8,3.3
-2026-06-27,Gemini,Crema Journal,50,7,3,2.1
-2026-06-28,ChatGPT,Brewline,50,9,5,1.7
-2026-06-28,ChatGPT,Kettlebrook Roasters,50,18,11,2.5
-2026-06-28,ChatGPT,Morrow & Grind,50,16,9,2.8
-2026-06-28,ChatGPT,Crema Journal,50,7,3,2.7
-2026-06-28,Google AI Overviews,Brewline,50,11,7,1.6
-2026-06-28,Google AI Overviews,Kettlebrook Roasters,50,25,14,1.8
-2026-06-28,Google AI Overviews,Morrow & Grind,50,22,11,1.7
-2026-06-28,Google AI Overviews,Crema Journal,50,9,4,2.3
-2026-06-28,Google AI Mode,Brewline,50,9,5,3.2
-2026-06-28,Google AI Mode,Kettlebrook Roasters,50,21,14,2.0
-2026-06-28,Google AI Mode,Morrow & Grind,50,19,10,2.7
-2026-06-28,Google AI Mode,Crema Journal,50,7,3,2.3
-2026-06-28,Perplexity,Brewline,50,10,6,2.1
-2026-06-28,Perplexity,Kettlebrook Roasters,50,22,14,2.8
-2026-06-28,Perplexity,Morrow & Grind,50,19,10,2.5
-2026-06-28,Perplexity,Crema Journal,50,8,3,2.7
-2026-06-28,Gemini,Brewline,50,7,4,2.5
-2026-06-28,Gemini,Kettlebrook Roasters,50,19,12,2.8
-2026-06-28,Gemini,Morrow & Grind,50,13,6,3.2
-2026-06-28,Gemini,Crema Journal,50,5,2,3.4
-2026-06-29,ChatGPT,Brewline,50,10,6,2.8
+2026-06-29,ChatGPT,Brewline,50,9,5,2.8
 2026-06-29,ChatGPT,Kettlebrook Roasters,50,19,12,2.4
-2026-06-29,ChatGPT,Morrow & Grind,50,18,8,2.7
+2026-06-29,ChatGPT,Morrow & Grind,50,19,9,2.7
 2026-06-29,ChatGPT,Crema Journal,50,7,3,2.9
 2026-06-29,Google AI Overviews,Brewline,50,9,5,3.2
 2026-06-29,Google AI Overviews,Kettlebrook Roasters,50,25,14,1.4
-2026-06-29,Google AI Overviews,Morrow & Grind,50,17,8,2.2
+2026-06-29,Google AI Overviews,Morrow & Grind,50,18,8,2.2
 2026-06-29,Google AI Overviews,Crema Journal,50,9,4,2.3
 2026-06-29,Google AI Mode,Brewline,50,9,5,2.7
 2026-06-29,Google AI Mode,Kettlebrook Roasters,50,21,12,2.5
-2026-06-29,Google AI Mode,Morrow & Grind,50,16,8,1.8
+2026-06-29,Google AI Mode,Morrow & Grind,50,17,8,1.8
 2026-06-29,Google AI Mode,Crema Journal,50,8,4,2.8
-2026-06-29,Perplexity,Brewline,50,9,5,2.7
+2026-06-29,Perplexity,Brewline,50,8,4,2.7
 2026-06-29,Perplexity,Kettlebrook Roasters,50,26,16,1.5
 2026-06-29,Perplexity,Morrow & Grind,50,22,10,2.6
 2026-06-29,Perplexity,Crema Journal,50,8,4,1.7
-2026-06-29,Gemini,Brewline,50,8,4,1.8
+2026-06-29,Gemini,Brewline,50,7,4,1.8
 2026-06-29,Gemini,Kettlebrook Roasters,50,15,9,2.5
 2026-06-29,Gemini,Morrow & Grind,50,16,8,1.7
 2026-06-29,Gemini,Crema Journal,50,7,3,2.3
@@ -169,7 +29,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-06-30,Google AI Overviews,Crema Journal,50,9,4,2.9
 2026-06-30,Google AI Mode,Brewline,50,9,5,2.7
 2026-06-30,Google AI Mode,Kettlebrook Roasters,50,21,12,1.3
-2026-06-30,Google AI Mode,Morrow & Grind,50,16,9,3.3
+2026-06-30,Google AI Mode,Morrow & Grind,50,17,9,3.3
 2026-06-30,Google AI Mode,Crema Journal,50,8,4,2.4
 2026-06-30,Perplexity,Brewline,50,10,5,2.4
 2026-06-30,Perplexity,Kettlebrook Roasters,50,21,12,1.3
@@ -183,7 +43,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-01,ChatGPT,Kettlebrook Roasters,50,23,15,1.8
 2026-07-01,ChatGPT,Morrow & Grind,50,17,8,2.5
 2026-07-01,ChatGPT,Crema Journal,50,6,3,2.8
-2026-07-01,Google AI Overviews,Brewline,50,12,6,1.6
+2026-07-01,Google AI Overviews,Brewline,50,11,6,1.6
 2026-07-01,Google AI Overviews,Kettlebrook Roasters,50,21,14,1.2
 2026-07-01,Google AI Overviews,Morrow & Grind,50,21,11,2.4
 2026-07-01,Google AI Overviews,Crema Journal,50,8,4,1.8
@@ -219,13 +79,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-02,Gemini,Kettlebrook Roasters,50,17,10,2.4
 2026-07-02,Gemini,Morrow & Grind,50,14,7,2.9
 2026-07-02,Gemini,Crema Journal,50,6,3,1.9
-2026-07-03,ChatGPT,Brewline,50,8,4,2.7
+2026-07-03,ChatGPT,Brewline,50,7,4,2.7
 2026-07-03,ChatGPT,Kettlebrook Roasters,50,23,15,3.0
 2026-07-03,ChatGPT,Morrow & Grind,50,19,9,3.3
 2026-07-03,ChatGPT,Crema Journal,50,8,3,2.2
-2026-07-03,Google AI Overviews,Brewline,50,10,5,3.4
+2026-07-03,Google AI Overviews,Brewline,50,9,5,3.4
 2026-07-03,Google AI Overviews,Kettlebrook Roasters,50,24,16,1.6
-2026-07-03,Google AI Overviews,Morrow & Grind,50,20,9,2.5
+2026-07-03,Google AI Overviews,Morrow & Grind,50,21,10,2.5
 2026-07-03,Google AI Overviews,Crema Journal,50,8,3,2.3
 2026-07-03,Google AI Mode,Brewline,50,8,5,2.4
 2026-07-03,Google AI Mode,Kettlebrook Roasters,50,23,15,1.4
@@ -249,19 +109,19 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-04,Google AI Overviews,Crema Journal,50,9,4,2.8
 2026-07-04,Google AI Mode,Brewline,50,8,4,2.0
 2026-07-04,Google AI Mode,Kettlebrook Roasters,50,21,13,1.5
-2026-07-04,Google AI Mode,Morrow & Grind,50,19,9,2.8
+2026-07-04,Google AI Mode,Morrow & Grind,50,20,9,2.8
 2026-07-04,Google AI Mode,Crema Journal,50,7,3,2.4
-2026-07-04,Perplexity,Brewline,50,10,5,2.4
+2026-07-04,Perplexity,Brewline,50,9,5,2.4
 2026-07-04,Perplexity,Kettlebrook Roasters,50,23,15,2.2
 2026-07-04,Perplexity,Morrow & Grind,50,19,10,2.2
 2026-07-04,Perplexity,Crema Journal,50,8,4,3.4
 2026-07-04,Gemini,Brewline,50,7,4,2.0
 2026-07-04,Gemini,Kettlebrook Roasters,50,19,12,2.9
-2026-07-04,Gemini,Morrow & Grind,50,16,7,2.8
+2026-07-04,Gemini,Morrow & Grind,50,17,8,2.8
 2026-07-04,Gemini,Crema Journal,50,7,3,1.9
 2026-07-05,ChatGPT,Brewline,50,8,5,1.7
 2026-07-05,ChatGPT,Kettlebrook Roasters,50,18,11,2.6
-2026-07-05,ChatGPT,Morrow & Grind,50,19,9,3.2
+2026-07-05,ChatGPT,Morrow & Grind,50,20,9,3.2
 2026-07-05,ChatGPT,Crema Journal,50,7,3,2.3
 2026-07-05,Google AI Overviews,Brewline,50,10,5,2.1
 2026-07-05,Google AI Overviews,Kettlebrook Roasters,50,22,13,2.6
@@ -275,12 +135,12 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-05,Perplexity,Kettlebrook Roasters,50,21,14,2.5
 2026-07-05,Perplexity,Morrow & Grind,50,21,10,2.4
 2026-07-05,Perplexity,Crema Journal,50,8,3,2.9
-2026-07-05,Gemini,Brewline,50,7,4,2.1
+2026-07-05,Gemini,Brewline,50,6,3,2.1
 2026-07-05,Gemini,Kettlebrook Roasters,50,16,10,2.9
-2026-07-05,Gemini,Morrow & Grind,50,15,7,2.0
+2026-07-05,Gemini,Morrow & Grind,50,16,7,2.0
 2026-07-05,Gemini,Crema Journal,50,6,3,2.6
-2026-07-06,ChatGPT,Brewline,50,10,5,3.0
-2026-07-06,ChatGPT,Kettlebrook Roasters,50,22,12,1.8
+2026-07-06,ChatGPT,Brewline,50,9,5,3.0
+2026-07-06,ChatGPT,Kettlebrook Roasters,50,21,12,1.8
 2026-07-06,ChatGPT,Morrow & Grind,50,20,10,2.0
 2026-07-06,ChatGPT,Crema Journal,50,7,3,2.6
 2026-07-06,Google AI Overviews,Brewline,50,11,6,2.9
@@ -295,7 +155,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-06,Perplexity,Kettlebrook Roasters,50,24,15,2.2
 2026-07-06,Perplexity,Morrow & Grind,50,19,9,1.6
 2026-07-06,Perplexity,Crema Journal,50,8,3,3.3
-2026-07-06,Gemini,Brewline,50,7,4,1.9
+2026-07-06,Gemini,Brewline,50,6,3,1.9
 2026-07-06,Gemini,Kettlebrook Roasters,50,15,9,1.6
 2026-07-06,Gemini,Morrow & Grind,50,14,6,2.2
 2026-07-06,Gemini,Crema Journal,50,7,3,2.8
@@ -309,7 +169,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-07,Google AI Overviews,Crema Journal,50,9,4,2.4
 2026-07-07,Google AI Mode,Brewline,50,9,5,2.6
 2026-07-07,Google AI Mode,Kettlebrook Roasters,50,18,10,1.5
-2026-07-07,Google AI Mode,Morrow & Grind,50,17,9,3.0
+2026-07-07,Google AI Mode,Morrow & Grind,50,18,9,3.0
 2026-07-07,Google AI Mode,Crema Journal,50,7,3,2.2
 2026-07-07,Perplexity,Brewline,50,11,6,3.4
 2026-07-07,Perplexity,Kettlebrook Roasters,50,23,14,1.8
@@ -323,7 +183,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-08,ChatGPT,Kettlebrook Roasters,50,22,14,2.3
 2026-07-08,ChatGPT,Morrow & Grind,50,18,9,3.3
 2026-07-08,ChatGPT,Crema Journal,50,7,3,1.9
-2026-07-08,Google AI Overviews,Brewline,50,11,6,2.5
+2026-07-08,Google AI Overviews,Brewline,50,10,6,2.5
 2026-07-08,Google AI Overviews,Kettlebrook Roasters,50,23,14,3.0
 2026-07-08,Google AI Overviews,Morrow & Grind,50,20,9,3.3
 2026-07-08,Google AI Overviews,Crema Journal,50,8,4,3.2
@@ -331,7 +191,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-08,Google AI Mode,Kettlebrook Roasters,50,19,11,2.2
 2026-07-08,Google AI Mode,Morrow & Grind,50,18,9,2.2
 2026-07-08,Google AI Mode,Crema Journal,50,8,3,2.2
-2026-07-08,Perplexity,Brewline,50,11,6,2.6
+2026-07-08,Perplexity,Brewline,50,10,5,2.6
 2026-07-08,Perplexity,Kettlebrook Roasters,50,20,13,2.6
 2026-07-08,Perplexity,Morrow & Grind,50,21,11,2.8
 2026-07-08,Perplexity,Crema Journal,50,8,4,2.6
@@ -341,7 +201,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-08,Gemini,Crema Journal,50,7,3,1.7
 2026-07-09,ChatGPT,Brewline,50,8,4,2.0
 2026-07-09,ChatGPT,Kettlebrook Roasters,50,20,13,1.6
-2026-07-09,ChatGPT,Morrow & Grind,50,16,8,2.2
+2026-07-09,ChatGPT,Morrow & Grind,50,17,8,2.2
 2026-07-09,ChatGPT,Crema Journal,50,7,3,1.8
 2026-07-09,Google AI Overviews,Brewline,50,9,5,3.1
 2026-07-09,Google AI Overviews,Kettlebrook Roasters,50,20,13,2.5
@@ -363,7 +223,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-10,ChatGPT,Kettlebrook Roasters,50,19,12,2.1
 2026-07-10,ChatGPT,Morrow & Grind,50,17,9,3.4
 2026-07-10,ChatGPT,Crema Journal,50,8,4,3.2
-2026-07-10,Google AI Overviews,Brewline,50,11,6,1.8
+2026-07-10,Google AI Overviews,Brewline,50,10,5,1.8
 2026-07-10,Google AI Overviews,Kettlebrook Roasters,50,25,16,1.8
 2026-07-10,Google AI Overviews,Morrow & Grind,50,18,8,2.1
 2026-07-10,Google AI Overviews,Crema Journal,50,8,4,2.3
@@ -371,7 +231,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-10,Google AI Mode,Kettlebrook Roasters,50,21,13,2.5
 2026-07-10,Google AI Mode,Morrow & Grind,50,18,8,2.5
 2026-07-10,Google AI Mode,Crema Journal,50,7,3,1.8
-2026-07-10,Perplexity,Brewline,50,11,6,3.0
+2026-07-10,Perplexity,Brewline,50,10,5,3.0
 2026-07-10,Perplexity,Kettlebrook Roasters,50,22,13,2.2
 2026-07-10,Perplexity,Morrow & Grind,50,17,9,2.8
 2026-07-10,Perplexity,Crema Journal,50,8,4,2.1
@@ -381,7 +241,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-10,Gemini,Crema Journal,50,6,3,3.3
 2026-07-11,ChatGPT,Brewline,50,10,5,1.8
 2026-07-11,ChatGPT,Kettlebrook Roasters,50,21,13,1.7
-2026-07-11,ChatGPT,Morrow & Grind,50,15,8,3.0
+2026-07-11,ChatGPT,Morrow & Grind,50,16,8,3.0
 2026-07-11,ChatGPT,Crema Journal,50,7,3,1.8
 2026-07-11,Google AI Overviews,Brewline,50,11,6,2.1
 2026-07-11,Google AI Overviews,Kettlebrook Roasters,50,22,14,2.5
@@ -395,7 +255,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-11,Perplexity,Kettlebrook Roasters,50,21,12,2.9
 2026-07-11,Perplexity,Morrow & Grind,50,18,9,3.3
 2026-07-11,Perplexity,Crema Journal,50,9,4,2.1
-2026-07-11,Gemini,Brewline,50,9,5,2.4
+2026-07-11,Gemini,Brewline,50,8,5,2.4
 2026-07-11,Gemini,Kettlebrook Roasters,50,17,10,2.8
 2026-07-11,Gemini,Morrow & Grind,50,17,8,2.3
 2026-07-11,Gemini,Crema Journal,50,6,3,2.4
@@ -419,7 +279,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-12,Gemini,Kettlebrook Roasters,50,19,13,1.4
 2026-07-12,Gemini,Morrow & Grind,50,13,7,1.8
 2026-07-12,Gemini,Crema Journal,50,6,3,1.7
-2026-07-13,ChatGPT,Brewline,50,9,5,2.7
+2026-07-13,ChatGPT,Brewline,50,8,4,2.7
 2026-07-13,ChatGPT,Kettlebrook Roasters,50,21,13,1.4
 2026-07-13,ChatGPT,Morrow & Grind,50,16,8,2.6
 2026-07-13,ChatGPT,Crema Journal,50,7,3,2.6
@@ -431,24 +291,24 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-13,Google AI Mode,Kettlebrook Roasters,50,21,12,2.8
 2026-07-13,Google AI Mode,Morrow & Grind,50,15,7,3.2
 2026-07-13,Google AI Mode,Crema Journal,50,7,3,3.2
-2026-07-13,Perplexity,Brewline,50,11,7,3.2
+2026-07-13,Perplexity,Brewline,50,10,6,3.2
 2026-07-13,Perplexity,Kettlebrook Roasters,50,23,15,1.6
 2026-07-13,Perplexity,Morrow & Grind,50,22,10,2.8
 2026-07-13,Perplexity,Crema Journal,50,8,4,3.4
-2026-07-13,Gemini,Brewline,50,7,4,2.0
+2026-07-13,Gemini,Brewline,50,6,3,2.0
 2026-07-13,Gemini,Kettlebrook Roasters,50,19,12,2.2
 2026-07-13,Gemini,Morrow & Grind,50,14,7,3.0
 2026-07-13,Gemini,Crema Journal,50,7,3,1.7
 2026-07-14,ChatGPT,Brewline,50,9,5,3.0
 2026-07-14,ChatGPT,Kettlebrook Roasters,50,23,13,2.8
-2026-07-14,ChatGPT,Morrow & Grind,50,16,9,3.3
+2026-07-14,ChatGPT,Morrow & Grind,50,17,9,3.3
 2026-07-14,ChatGPT,Crema Journal,50,7,3,3.0
 2026-07-14,Google AI Overviews,Brewline,50,9,5,3.4
 2026-07-14,Google AI Overviews,Kettlebrook Roasters,50,21,13,1.3
 2026-07-14,Google AI Overviews,Morrow & Grind,50,20,11,2.4
 2026-07-14,Google AI Overviews,Crema Journal,50,9,4,2.7
 2026-07-14,Google AI Mode,Brewline,50,8,5,1.6
-2026-07-14,Google AI Mode,Kettlebrook Roasters,50,18,12,1.5
+2026-07-14,Google AI Mode,Kettlebrook Roasters,50,17,11,1.5
 2026-07-14,Google AI Mode,Morrow & Grind,50,18,9,2.2
 2026-07-14,Google AI Mode,Crema Journal,50,8,4,2.3
 2026-07-14,Perplexity,Brewline,50,11,7,3.1
@@ -465,7 +325,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-15,ChatGPT,Crema Journal,50,7,3,2.2
 2026-07-15,Google AI Overviews,Brewline,50,9,5,1.9
 2026-07-15,Google AI Overviews,Kettlebrook Roasters,50,21,14,1.3
-2026-07-15,Google AI Overviews,Morrow & Grind,50,20,10,3.3
+2026-07-15,Google AI Overviews,Morrow & Grind,50,21,10,3.3
 2026-07-15,Google AI Overviews,Crema Journal,50,9,4,2.5
 2026-07-15,Google AI Mode,Brewline,50,10,5,2.6
 2026-07-15,Google AI Mode,Kettlebrook Roasters,50,18,11,2.9
@@ -483,7 +343,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-16,ChatGPT,Kettlebrook Roasters,50,22,15,2.5
 2026-07-16,ChatGPT,Morrow & Grind,50,17,9,2.9
 2026-07-16,ChatGPT,Crema Journal,50,7,3,2.7
-2026-07-16,Google AI Overviews,Brewline,50,12,7,2.5
+2026-07-16,Google AI Overviews,Brewline,50,11,6,2.5
 2026-07-16,Google AI Overviews,Kettlebrook Roasters,50,24,15,2.2
 2026-07-16,Google AI Overviews,Morrow & Grind,50,20,11,2.6
 2026-07-16,Google AI Overviews,Crema Journal,50,10,5,2.6
@@ -491,11 +351,11 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-16,Google AI Mode,Kettlebrook Roasters,50,18,11,2.0
 2026-07-16,Google AI Mode,Morrow & Grind,50,18,9,2.9
 2026-07-16,Google AI Mode,Crema Journal,50,8,3,3.2
-2026-07-16,Perplexity,Brewline,50,10,6,2.2
+2026-07-16,Perplexity,Brewline,50,9,5,2.2
 2026-07-16,Perplexity,Kettlebrook Roasters,50,25,14,3.0
 2026-07-16,Perplexity,Morrow & Grind,50,17,9,1.8
 2026-07-16,Perplexity,Crema Journal,50,8,4,1.9
-2026-07-16,Gemini,Brewline,50,9,5,2.0
+2026-07-16,Gemini,Brewline,50,8,5,2.0
 2026-07-16,Gemini,Kettlebrook Roasters,50,15,10,2.0
 2026-07-16,Gemini,Morrow & Grind,50,13,7,3.2
 2026-07-16,Gemini,Crema Journal,50,6,3,3.1
@@ -511,9 +371,9 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-17,Google AI Mode,Kettlebrook Roasters,50,22,15,2.0
 2026-07-17,Google AI Mode,Morrow & Grind,50,15,8,1.8
 2026-07-17,Google AI Mode,Crema Journal,50,7,3,3.0
-2026-07-17,Perplexity,Brewline,50,10,5,3.2
+2026-07-17,Perplexity,Brewline,50,9,5,3.2
 2026-07-17,Perplexity,Kettlebrook Roasters,50,21,14,2.2
-2026-07-17,Perplexity,Morrow & Grind,50,20,9,3.4
+2026-07-17,Perplexity,Morrow & Grind,50,21,10,3.4
 2026-07-17,Perplexity,Crema Journal,50,9,4,3.2
 2026-07-17,Gemini,Brewline,50,8,5,3.0
 2026-07-17,Gemini,Kettlebrook Roasters,50,15,9,2.2
@@ -523,7 +383,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-18,ChatGPT,Kettlebrook Roasters,50,18,11,1.7
 2026-07-18,ChatGPT,Morrow & Grind,50,19,9,2.1
 2026-07-18,ChatGPT,Crema Journal,50,8,4,2.0
-2026-07-18,Google AI Overviews,Brewline,50,10,5,2.4
+2026-07-18,Google AI Overviews,Brewline,50,9,4,2.4
 2026-07-18,Google AI Overviews,Kettlebrook Roasters,50,21,14,1.4
 2026-07-18,Google AI Overviews,Morrow & Grind,50,18,10,3.3
 2026-07-18,Google AI Overviews,Crema Journal,50,10,4,1.6
@@ -533,7 +393,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-18,Google AI Mode,Crema Journal,50,7,3,2.8
 2026-07-18,Perplexity,Brewline,50,9,5,2.6
 2026-07-18,Perplexity,Kettlebrook Roasters,50,23,13,1.5
-2026-07-18,Perplexity,Morrow & Grind,50,18,9,3.2
+2026-07-18,Perplexity,Morrow & Grind,50,19,9,3.2
 2026-07-18,Perplexity,Crema Journal,50,8,3,2.1
 2026-07-18,Gemini,Brewline,50,7,4,1.6
 2026-07-18,Gemini,Kettlebrook Roasters,50,19,12,1.5
@@ -549,8 +409,8 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-19,Google AI Overviews,Crema Journal,50,8,3,2.0
 2026-07-19,Google AI Mode,Brewline,50,8,4,2.7
 2026-07-19,Google AI Mode,Kettlebrook Roasters,50,22,14,2.2
-2026-07-19,Google AI Mode,Morrow & Grind,50,19,9,2.8
-2026-07-19,Google AI Mode,Crema Journal,50,8,4,3.0
+2026-07-19,Google AI Mode,Morrow & Grind,50,20,10,2.8
+2026-07-19,Google AI Mode,Crema Journal,50,7,3,3.0
 2026-07-19,Perplexity,Brewline,50,9,5,2.7
 2026-07-19,Perplexity,Kettlebrook Roasters,50,26,16,2.3
 2026-07-19,Perplexity,Morrow & Grind,50,21,11,2.5
@@ -593,7 +453,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-21,Google AI Mode,Crema Journal,50,7,3,3.1
 2026-07-21,Perplexity,Brewline,50,9,5,2.0
 2026-07-21,Perplexity,Kettlebrook Roasters,50,24,14,1.9
-2026-07-21,Perplexity,Morrow & Grind,50,17,8,2.4
+2026-07-21,Perplexity,Morrow & Grind,50,18,8,2.4
 2026-07-21,Perplexity,Crema Journal,50,8,3,1.8
 2026-07-21,Gemini,Brewline,50,7,4,2.2
 2026-07-21,Gemini,Kettlebrook Roasters,50,17,11,2.6
@@ -614,7 +474,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-22,Perplexity,Brewline,50,10,5,1.8
 2026-07-22,Perplexity,Kettlebrook Roasters,50,22,13,2.3
 2026-07-22,Perplexity,Morrow & Grind,50,18,10,2.0
-2026-07-22,Perplexity,Crema Journal,50,10,4,2.8
+2026-07-22,Perplexity,Crema Journal,50,9,4,2.8
 2026-07-22,Gemini,Brewline,50,8,4,2.0
 2026-07-22,Gemini,Kettlebrook Roasters,50,16,10,1.6
 2026-07-22,Gemini,Morrow & Grind,50,14,7,1.8
@@ -679,7 +539,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-25,Gemini,Kettlebrook Roasters,50,16,11,2.4
 2026-07-25,Gemini,Morrow & Grind,50,12,6,2.5
 2026-07-25,Gemini,Crema Journal,50,7,3,3.0
-2026-07-26,ChatGPT,Brewline,50,11,6,3.3
+2026-07-26,ChatGPT,Brewline,50,10,6,3.3
 2026-07-26,ChatGPT,Kettlebrook Roasters,50,20,13,2.5
 2026-07-26,ChatGPT,Morrow & Grind,50,15,8,2.7
 2026-07-26,ChatGPT,Crema Journal,50,7,3,2.4
@@ -699,7 +559,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-26,Gemini,Kettlebrook Roasters,50,17,10,2.4
 2026-07-26,Gemini,Morrow & Grind,50,16,8,2.0
 2026-07-26,Gemini,Crema Journal,50,6,3,2.9
-2026-07-27,ChatGPT,Brewline,50,9,5,2.5
+2026-07-27,ChatGPT,Brewline,50,8,5,2.5
 2026-07-27,ChatGPT,Kettlebrook Roasters,50,19,12,2.6
 2026-07-27,ChatGPT,Morrow & Grind,50,17,9,2.3
 2026-07-27,ChatGPT,Crema Journal,50,8,4,3.3
@@ -719,13 +579,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-27,Gemini,Kettlebrook Roasters,50,15,9,1.4
 2026-07-27,Gemini,Morrow & Grind,50,16,7,3.3
 2026-07-27,Gemini,Crema Journal,50,6,3,2.5
-2026-07-28,ChatGPT,Brewline,50,9,5,2.9
+2026-07-28,ChatGPT,Brewline,50,8,5,2.9
 2026-07-28,ChatGPT,Kettlebrook Roasters,50,19,12,2.7
 2026-07-28,ChatGPT,Morrow & Grind,50,19,10,3.0
 2026-07-28,ChatGPT,Crema Journal,50,8,3,1.9
 2026-07-28,Google AI Overviews,Brewline,50,10,5,1.8
 2026-07-28,Google AI Overviews,Kettlebrook Roasters,50,22,14,3.0
-2026-07-28,Google AI Overviews,Morrow & Grind,50,19,10,2.0
+2026-07-28,Google AI Overviews,Morrow & Grind,50,20,11,2.0
 2026-07-28,Google AI Overviews,Crema Journal,50,8,3,2.1
 2026-07-28,Google AI Mode,Brewline,50,9,5,2.9
 2026-07-28,Google AI Mode,Kettlebrook Roasters,50,21,13,1.7
@@ -733,13 +593,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-28,Google AI Mode,Crema Journal,50,7,3,1.9
 2026-07-28,Perplexity,Brewline,50,12,7,3.3
 2026-07-28,Perplexity,Kettlebrook Roasters,50,26,16,2.3
-2026-07-28,Perplexity,Morrow & Grind,50,20,11,1.8
+2026-07-28,Perplexity,Morrow & Grind,50,21,11,1.8
 2026-07-28,Perplexity,Crema Journal,50,7,3,1.8
-2026-07-28,Gemini,Brewline,50,9,4,2.6
+2026-07-28,Gemini,Brewline,50,8,4,2.6
 2026-07-28,Gemini,Kettlebrook Roasters,50,17,11,2.6
 2026-07-28,Gemini,Morrow & Grind,50,16,8,2.1
 2026-07-28,Gemini,Crema Journal,50,6,3,1.9
-2026-07-29,ChatGPT,Brewline,50,9,5,2.7
+2026-07-29,ChatGPT,Brewline,50,8,5,2.7
 2026-07-29,ChatGPT,Kettlebrook Roasters,50,21,13,1.4
 2026-07-29,ChatGPT,Morrow & Grind,50,15,7,3.3
 2026-07-29,ChatGPT,Crema Journal,50,8,4,2.8
@@ -749,7 +609,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-29,Google AI Overviews,Crema Journal,50,9,4,3.4
 2026-07-29,Google AI Mode,Brewline,50,11,6,2.6
 2026-07-29,Google AI Mode,Kettlebrook Roasters,50,22,14,2.4
-2026-07-29,Google AI Mode,Morrow & Grind,50,14,7,1.9
+2026-07-29,Google AI Mode,Morrow & Grind,50,15,8,1.9
 2026-07-29,Google AI Mode,Crema Journal,50,7,3,2.0
 2026-07-29,Perplexity,Brewline,50,11,6,3.1
 2026-07-29,Perplexity,Kettlebrook Roasters,50,24,15,2.4
@@ -762,7 +622,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-30,ChatGPT,Brewline,50,8,5,3.0
 2026-07-30,ChatGPT,Kettlebrook Roasters,50,19,12,2.2
 2026-07-30,ChatGPT,Morrow & Grind,50,15,8,1.9
-2026-07-30,ChatGPT,Crema Journal,50,9,4,2.0
+2026-07-30,ChatGPT,Crema Journal,50,8,3,2.0
 2026-07-30,Google AI Overviews,Brewline,50,12,6,2.3
 2026-07-30,Google AI Overviews,Kettlebrook Roasters,50,26,16,2.9
 2026-07-30,Google AI Overviews,Morrow & Grind,50,18,8,3.1
@@ -795,7 +655,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-07-31,Perplexity,Kettlebrook Roasters,50,20,12,2.2
 2026-07-31,Perplexity,Morrow & Grind,50,19,9,2.2
 2026-07-31,Perplexity,Crema Journal,50,9,4,2.3
-2026-07-31,Gemini,Brewline,50,8,4,2.4
+2026-07-31,Gemini,Brewline,50,7,4,2.4
 2026-07-31,Gemini,Kettlebrook Roasters,50,19,13,2.6
 2026-07-31,Gemini,Morrow & Grind,50,15,8,2.8
 2026-07-31,Gemini,Crema Journal,50,7,3,1.7
@@ -803,7 +663,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-01,ChatGPT,Kettlebrook Roasters,50,21,14,1.3
 2026-08-01,ChatGPT,Morrow & Grind,50,18,9,2.1
 2026-08-01,ChatGPT,Crema Journal,50,8,4,2.4
-2026-08-01,Google AI Overviews,Brewline,50,13,7,3.2
+2026-08-01,Google AI Overviews,Brewline,50,12,6,3.2
 2026-08-01,Google AI Overviews,Kettlebrook Roasters,50,23,14,1.6
 2026-08-01,Google AI Overviews,Morrow & Grind,50,21,11,1.6
 2026-08-01,Google AI Overviews,Crema Journal,50,8,3,2.5
@@ -811,19 +671,19 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-01,Google AI Mode,Kettlebrook Roasters,50,21,13,2.0
 2026-08-01,Google AI Mode,Morrow & Grind,50,18,9,3.2
 2026-08-01,Google AI Mode,Crema Journal,50,7,3,2.9
-2026-08-01,Perplexity,Brewline,50,10,6,1.7
+2026-08-01,Perplexity,Brewline,50,9,5,1.7
 2026-08-01,Perplexity,Kettlebrook Roasters,50,23,15,1.2
 2026-08-01,Perplexity,Morrow & Grind,50,20,9,1.8
 2026-08-01,Perplexity,Crema Journal,50,8,3,2.7
-2026-08-01,Gemini,Brewline,50,8,4,2.2
+2026-08-01,Gemini,Brewline,50,7,4,2.2
 2026-08-01,Gemini,Kettlebrook Roasters,50,19,11,2.1
 2026-08-01,Gemini,Morrow & Grind,50,13,7,2.7
 2026-08-01,Gemini,Crema Journal,50,7,3,2.9
-2026-08-02,ChatGPT,Brewline,50,11,6,2.2
+2026-08-02,ChatGPT,Brewline,50,10,5,2.2
 2026-08-02,ChatGPT,Kettlebrook Roasters,50,21,13,1.3
 2026-08-02,ChatGPT,Morrow & Grind,50,16,8,2.0
 2026-08-02,ChatGPT,Crema Journal,50,7,3,2.1
-2026-08-02,Google AI Overviews,Brewline,50,11,7,3.3
+2026-08-02,Google AI Overviews,Brewline,50,10,6,3.3
 2026-08-02,Google AI Overviews,Kettlebrook Roasters,50,27,17,2.4
 2026-08-02,Google AI Overviews,Morrow & Grind,50,20,11,2.9
 2026-08-02,Google AI Overviews,Crema Journal,50,8,4,2.5
@@ -839,17 +699,17 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-02,Gemini,Kettlebrook Roasters,50,17,11,2.5
 2026-08-02,Gemini,Morrow & Grind,50,15,8,2.4
 2026-08-02,Gemini,Crema Journal,50,7,3,2.9
-2026-08-03,ChatGPT,Brewline,50,9,5,2.4
+2026-08-03,ChatGPT,Brewline,50,8,4,2.4
 2026-08-03,ChatGPT,Kettlebrook Roasters,50,19,12,1.4
 2026-08-03,ChatGPT,Morrow & Grind,50,19,9,3.0
 2026-08-03,ChatGPT,Crema Journal,50,8,3,3.4
-2026-08-03,Google AI Overviews,Brewline,50,12,7,3.4
+2026-08-03,Google AI Overviews,Brewline,50,11,6,3.4
 2026-08-03,Google AI Overviews,Kettlebrook Roasters,50,26,16,2.7
 2026-08-03,Google AI Overviews,Morrow & Grind,50,17,8,3.1
 2026-08-03,Google AI Overviews,Crema Journal,50,9,4,1.9
 2026-08-03,Google AI Mode,Brewline,50,9,5,2.4
-2026-08-03,Google AI Mode,Kettlebrook Roasters,50,21,12,2.9
-2026-08-03,Google AI Mode,Morrow & Grind,50,17,9,2.9
+2026-08-03,Google AI Mode,Kettlebrook Roasters,50,20,11,2.9
+2026-08-03,Google AI Mode,Morrow & Grind,50,18,10,2.9
 2026-08-03,Google AI Mode,Crema Journal,50,7,3,2.8
 2026-08-03,Perplexity,Brewline,50,10,5,2.1
 2026-08-03,Perplexity,Kettlebrook Roasters,50,26,17,2.7
@@ -859,7 +719,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-03,Gemini,Kettlebrook Roasters,50,15,9,2.3
 2026-08-03,Gemini,Morrow & Grind,50,12,6,2.3
 2026-08-03,Gemini,Crema Journal,50,7,3,3.1
-2026-08-04,ChatGPT,Brewline,50,11,6,2.2
+2026-08-04,ChatGPT,Brewline,50,10,5,2.2
 2026-08-04,ChatGPT,Kettlebrook Roasters,50,21,14,2.8
 2026-08-04,ChatGPT,Morrow & Grind,50,18,9,1.9
 2026-08-04,ChatGPT,Crema Journal,50,7,3,2.2
@@ -887,7 +747,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-05,Google AI Overviews,Kettlebrook Roasters,50,20,12,1.9
 2026-08-05,Google AI Overviews,Morrow & Grind,50,20,9,1.7
 2026-08-05,Google AI Overviews,Crema Journal,50,8,3,2.7
-2026-08-05,Google AI Mode,Brewline,50,9,5,3.0
+2026-08-05,Google AI Mode,Brewline,50,8,5,3.0
 2026-08-05,Google AI Mode,Kettlebrook Roasters,50,20,13,2.0
 2026-08-05,Google AI Mode,Morrow & Grind,50,19,9,2.9
 2026-08-05,Google AI Mode,Crema Journal,50,7,3,2.3
@@ -903,7 +763,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-06,ChatGPT,Kettlebrook Roasters,50,18,12,2.3
 2026-08-06,ChatGPT,Morrow & Grind,50,18,9,2.9
 2026-08-06,ChatGPT,Crema Journal,50,7,3,2.8
-2026-08-06,Google AI Overviews,Brewline,50,13,7,3.0
+2026-08-06,Google AI Overviews,Brewline,50,12,7,3.0
 2026-08-06,Google AI Overviews,Kettlebrook Roasters,50,21,14,2.1
 2026-08-06,Google AI Overviews,Morrow & Grind,50,17,9,3.3
 2026-08-06,Google AI Overviews,Crema Journal,50,9,4,2.9
@@ -935,7 +795,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-07,Perplexity,Kettlebrook Roasters,50,24,13,2.6
 2026-08-07,Perplexity,Morrow & Grind,50,16,8,1.8
 2026-08-07,Perplexity,Crema Journal,50,9,4,1.6
-2026-08-07,Gemini,Brewline,50,8,4,3.4
+2026-08-07,Gemini,Brewline,50,7,4,3.4
 2026-08-07,Gemini,Kettlebrook Roasters,50,15,10,1.7
 2026-08-07,Gemini,Morrow & Grind,50,12,6,1.8
 2026-08-07,Gemini,Crema Journal,50,7,3,3.0
@@ -943,13 +803,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-08,ChatGPT,Kettlebrook Roasters,50,21,13,1.8
 2026-08-08,ChatGPT,Morrow & Grind,50,17,8,3.2
 2026-08-08,ChatGPT,Crema Journal,50,7,3,3.0
-2026-08-08,Google AI Overviews,Brewline,50,11,6,3.4
+2026-08-08,Google AI Overviews,Brewline,50,10,5,3.4
 2026-08-08,Google AI Overviews,Kettlebrook Roasters,50,25,15,1.8
 2026-08-08,Google AI Overviews,Morrow & Grind,50,18,9,3.2
 2026-08-08,Google AI Overviews,Crema Journal,50,9,4,2.8
 2026-08-08,Google AI Mode,Brewline,50,10,5,1.8
 2026-08-08,Google AI Mode,Kettlebrook Roasters,50,22,14,1.5
-2026-08-08,Google AI Mode,Morrow & Grind,50,18,8,3.2
+2026-08-08,Google AI Mode,Morrow & Grind,50,19,9,3.2
 2026-08-08,Google AI Mode,Crema Journal,50,7,3,2.9
 2026-08-08,Perplexity,Brewline,50,11,6,1.7
 2026-08-08,Perplexity,Kettlebrook Roasters,50,25,14,1.9
@@ -973,7 +833,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-09,Google AI Mode,Crema Journal,50,8,4,2.9
 2026-08-09,Perplexity,Brewline,50,12,6,2.1
 2026-08-09,Perplexity,Kettlebrook Roasters,50,21,12,1.7
-2026-08-09,Perplexity,Morrow & Grind,50,16,8,2.5
+2026-08-09,Perplexity,Morrow & Grind,50,17,8,2.5
 2026-08-09,Perplexity,Crema Journal,50,8,4,3.4
 2026-08-09,Gemini,Brewline,50,8,5,1.7
 2026-08-09,Gemini,Kettlebrook Roasters,50,20,13,2.6
@@ -983,29 +843,29 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-10,ChatGPT,Kettlebrook Roasters,50,22,12,2.4
 2026-08-10,ChatGPT,Morrow & Grind,50,14,7,2.1
 2026-08-10,ChatGPT,Crema Journal,50,8,3,2.9
-2026-08-10,Google AI Overviews,Brewline,50,11,6,3.2
+2026-08-10,Google AI Overviews,Brewline,50,10,6,3.2
 2026-08-10,Google AI Overviews,Kettlebrook Roasters,50,25,16,1.3
-2026-08-10,Google AI Overviews,Morrow & Grind,50,20,10,3.2
+2026-08-10,Google AI Overviews,Morrow & Grind,50,21,10,3.2
 2026-08-10,Google AI Overviews,Crema Journal,50,8,4,2.2
 2026-08-10,Google AI Mode,Brewline,50,11,6,2.4
 2026-08-10,Google AI Mode,Kettlebrook Roasters,50,22,14,3.0
 2026-08-10,Google AI Mode,Morrow & Grind,50,18,8,2.6
 2026-08-10,Google AI Mode,Crema Journal,50,8,4,1.7
-2026-08-10,Perplexity,Brewline,50,10,6,2.1
+2026-08-10,Perplexity,Brewline,50,9,5,2.1
 2026-08-10,Perplexity,Kettlebrook Roasters,50,26,17,2.6
-2026-08-10,Perplexity,Morrow & Grind,50,20,10,2.3
+2026-08-10,Perplexity,Morrow & Grind,50,21,10,2.3
 2026-08-10,Perplexity,Crema Journal,50,8,4,2.7
 2026-08-10,Gemini,Brewline,50,7,4,2.4
 2026-08-10,Gemini,Kettlebrook Roasters,50,15,9,1.5
 2026-08-10,Gemini,Morrow & Grind,50,15,7,3.3
 2026-08-10,Gemini,Crema Journal,50,6,3,3.3
-2026-08-11,ChatGPT,Brewline,50,11,6,2.7
+2026-08-11,ChatGPT,Brewline,50,10,5,2.7
 2026-08-11,ChatGPT,Kettlebrook Roasters,50,20,13,1.4
-2026-08-11,ChatGPT,Morrow & Grind,50,18,8,1.8
+2026-08-11,ChatGPT,Morrow & Grind,50,19,9,1.8
 2026-08-11,ChatGPT,Crema Journal,50,7,3,2.8
 2026-08-11,Google AI Overviews,Brewline,50,12,6,1.6
 2026-08-11,Google AI Overviews,Kettlebrook Roasters,50,23,13,2.5
-2026-08-11,Google AI Overviews,Morrow & Grind,50,17,8,3.1
+2026-08-11,Google AI Overviews,Morrow & Grind,50,18,9,3.1
 2026-08-11,Google AI Overviews,Crema Journal,50,10,4,2.3
 2026-08-11,Google AI Mode,Brewline,50,11,6,1.8
 2026-08-11,Google AI Mode,Kettlebrook Roasters,50,20,12,1.4
@@ -1015,7 +875,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-11,Perplexity,Kettlebrook Roasters,50,20,12,2.6
 2026-08-11,Perplexity,Morrow & Grind,50,20,11,1.8
 2026-08-11,Perplexity,Crema Journal,50,8,3,2.5
-2026-08-11,Gemini,Brewline,50,9,5,2.0
+2026-08-11,Gemini,Brewline,50,8,4,2.0
 2026-08-11,Gemini,Kettlebrook Roasters,50,17,11,2.1
 2026-08-11,Gemini,Morrow & Grind,50,14,7,1.7
 2026-08-11,Gemini,Crema Journal,50,6,3,2.0
@@ -1035,7 +895,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-12,Perplexity,Kettlebrook Roasters,50,24,15,1.9
 2026-08-12,Perplexity,Morrow & Grind,50,18,10,2.8
 2026-08-12,Perplexity,Crema Journal,50,8,4,2.9
-2026-08-12,Gemini,Brewline,50,9,5,2.0
+2026-08-12,Gemini,Brewline,50,8,4,2.0
 2026-08-12,Gemini,Kettlebrook Roasters,50,17,11,2.5
 2026-08-12,Gemini,Morrow & Grind,50,14,8,2.6
 2026-08-12,Gemini,Crema Journal,50,7,3,2.4
@@ -1049,11 +909,11 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-13,Google AI Overviews,Crema Journal,50,7,3,2.9
 2026-08-13,Google AI Mode,Brewline,50,10,5,1.9
 2026-08-13,Google AI Mode,Kettlebrook Roasters,50,21,13,1.6
-2026-08-13,Google AI Mode,Morrow & Grind,50,14,8,3.4
+2026-08-13,Google AI Mode,Morrow & Grind,50,15,8,3.4
 2026-08-13,Google AI Mode,Crema Journal,50,7,3,2.9
 2026-08-13,Perplexity,Brewline,50,10,5,2.4
 2026-08-13,Perplexity,Kettlebrook Roasters,50,25,14,1.3
-2026-08-13,Perplexity,Morrow & Grind,50,19,10,1.9
+2026-08-13,Perplexity,Morrow & Grind,50,20,10,1.9
 2026-08-13,Perplexity,Crema Journal,50,7,3,2.7
 2026-08-13,Gemini,Brewline,50,8,4,2.7
 2026-08-13,Gemini,Kettlebrook Roasters,50,18,12,1.4
@@ -1063,7 +923,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-14,ChatGPT,Kettlebrook Roasters,50,23,15,1.5
 2026-08-14,ChatGPT,Morrow & Grind,50,14,7,2.0
 2026-08-14,ChatGPT,Crema Journal,50,7,3,3.3
-2026-08-14,Google AI Overviews,Brewline,50,13,7,3.1
+2026-08-14,Google AI Overviews,Brewline,50,12,6,3.1
 2026-08-14,Google AI Overviews,Kettlebrook Roasters,50,22,15,2.1
 2026-08-14,Google AI Overviews,Morrow & Grind,50,19,9,2.3
 2026-08-14,Google AI Overviews,Crema Journal,50,8,3,3.4
@@ -1075,7 +935,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-14,Perplexity,Kettlebrook Roasters,50,22,13,2.3
 2026-08-14,Perplexity,Morrow & Grind,50,20,9,2.4
 2026-08-14,Perplexity,Crema Journal,50,10,4,3.0
-2026-08-14,Gemini,Brewline,50,8,4,1.8
+2026-08-14,Gemini,Brewline,50,7,4,1.8
 2026-08-14,Gemini,Kettlebrook Roasters,50,18,11,2.4
 2026-08-14,Gemini,Morrow & Grind,50,13,7,2.8
 2026-08-14,Gemini,Crema Journal,50,7,3,1.6
@@ -1089,7 +949,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-15,Google AI Overviews,Crema Journal,50,8,3,2.6
 2026-08-15,Google AI Mode,Brewline,50,11,6,3.4
 2026-08-15,Google AI Mode,Kettlebrook Roasters,50,18,12,1.3
-2026-08-15,Google AI Mode,Morrow & Grind,50,15,7,2.3
+2026-08-15,Google AI Mode,Morrow & Grind,50,16,7,2.3
 2026-08-15,Google AI Mode,Crema Journal,50,7,3,3.1
 2026-08-15,Perplexity,Brewline,50,12,7,2.4
 2026-08-15,Perplexity,Kettlebrook Roasters,50,23,14,2.2
@@ -1103,7 +963,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-16,ChatGPT,Kettlebrook Roasters,50,21,14,1.2
 2026-08-16,ChatGPT,Morrow & Grind,50,16,8,2.9
 2026-08-16,ChatGPT,Crema Journal,50,7,3,2.2
-2026-08-16,Google AI Overviews,Brewline,50,12,7,2.5
+2026-08-16,Google AI Overviews,Brewline,50,11,6,2.5
 2026-08-16,Google AI Overviews,Kettlebrook Roasters,50,23,14,2.5
 2026-08-16,Google AI Overviews,Morrow & Grind,50,18,9,3.3
 2026-08-16,Google AI Overviews,Crema Journal,50,8,4,3.1
@@ -1120,7 +980,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-16,Gemini,Morrow & Grind,50,12,6,3.3
 2026-08-16,Gemini,Crema Journal,50,7,3,3.4
 2026-08-17,ChatGPT,Brewline,50,10,6,3.3
-2026-08-17,ChatGPT,Kettlebrook Roasters,50,22,13,1.3
+2026-08-17,ChatGPT,Kettlebrook Roasters,50,21,13,1.3
 2026-08-17,ChatGPT,Morrow & Grind,50,16,8,3.3
 2026-08-17,ChatGPT,Crema Journal,50,9,4,2.8
 2026-08-17,Google AI Overviews,Brewline,50,11,6,2.3
@@ -1131,9 +991,9 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-17,Google AI Mode,Kettlebrook Roasters,50,22,15,2.6
 2026-08-17,Google AI Mode,Morrow & Grind,50,15,7,1.8
 2026-08-17,Google AI Mode,Crema Journal,50,7,3,1.7
-2026-08-17,Perplexity,Brewline,50,12,6,1.7
+2026-08-17,Perplexity,Brewline,50,11,6,1.7
 2026-08-17,Perplexity,Kettlebrook Roasters,50,23,15,2.9
-2026-08-17,Perplexity,Morrow & Grind,50,16,8,3.3
+2026-08-17,Perplexity,Morrow & Grind,50,17,8,3.3
 2026-08-17,Perplexity,Crema Journal,50,9,4,1.6
 2026-08-17,Gemini,Brewline,50,9,5,3.4
 2026-08-17,Gemini,Kettlebrook Roasters,50,20,13,1.4
@@ -1183,11 +1043,11 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-20,ChatGPT,Kettlebrook Roasters,50,22,14,2.7
 2026-08-20,ChatGPT,Morrow & Grind,50,14,8,2.6
 2026-08-20,ChatGPT,Crema Journal,50,8,4,3.3
-2026-08-20,Google AI Overviews,Brewline,50,11,7,2.1
+2026-08-20,Google AI Overviews,Brewline,50,10,6,2.1
 2026-08-20,Google AI Overviews,Kettlebrook Roasters,50,23,15,2.9
 2026-08-20,Google AI Overviews,Morrow & Grind,50,17,9,2.6
 2026-08-20,Google AI Overviews,Crema Journal,50,10,5,2.0
-2026-08-20,Google AI Mode,Brewline,50,10,5,2.8
+2026-08-20,Google AI Mode,Brewline,50,9,5,2.8
 2026-08-20,Google AI Mode,Kettlebrook Roasters,50,20,12,2.2
 2026-08-20,Google AI Mode,Morrow & Grind,50,16,9,3.3
 2026-08-20,Google AI Mode,Crema Journal,50,7,3,3.0
@@ -1215,7 +1075,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-21,Perplexity,Kettlebrook Roasters,50,24,15,2.1
 2026-08-21,Perplexity,Morrow & Grind,50,16,9,3.2
 2026-08-21,Perplexity,Crema Journal,50,7,3,2.9
-2026-08-21,Gemini,Brewline,50,9,5,2.6
+2026-08-21,Gemini,Brewline,50,8,4,2.6
 2026-08-21,Gemini,Kettlebrook Roasters,50,20,12,2.7
 2026-08-21,Gemini,Morrow & Grind,50,15,7,2.0
 2026-08-21,Gemini,Crema Journal,50,7,3,2.5
@@ -1243,7 +1103,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-23,ChatGPT,Kettlebrook Roasters,50,19,11,2.5
 2026-08-23,ChatGPT,Morrow & Grind,50,14,6,1.9
 2026-08-23,ChatGPT,Crema Journal,50,9,4,1.7
-2026-08-23,Google AI Overviews,Brewline,50,13,7,1.9
+2026-08-23,Google AI Overviews,Brewline,50,12,6,1.9
 2026-08-23,Google AI Overviews,Kettlebrook Roasters,50,20,13,2.8
 2026-08-23,Google AI Overviews,Morrow & Grind,50,18,10,2.2
 2026-08-23,Google AI Overviews,Crema Journal,50,9,4,2.0
@@ -1261,7 +1121,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-23,Gemini,Crema Journal,50,6,3,2.8
 2026-08-24,ChatGPT,Brewline,50,10,5,2.0
 2026-08-24,ChatGPT,Kettlebrook Roasters,50,22,13,2.9
-2026-08-24,ChatGPT,Morrow & Grind,50,16,8,2.3
+2026-08-24,ChatGPT,Morrow & Grind,50,17,8,2.3
 2026-08-24,ChatGPT,Crema Journal,50,8,3,3.4
 2026-08-24,Google AI Overviews,Brewline,50,13,7,2.8
 2026-08-24,Google AI Overviews,Kettlebrook Roasters,50,21,14,2.1
@@ -1287,7 +1147,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-25,Google AI Overviews,Kettlebrook Roasters,50,23,14,1.9
 2026-08-25,Google AI Overviews,Morrow & Grind,50,17,9,2.2
 2026-08-25,Google AI Overviews,Crema Journal,50,8,3,2.5
-2026-08-25,Google AI Mode,Brewline,50,12,7,2.3
+2026-08-25,Google AI Mode,Brewline,50,11,6,2.3
 2026-08-25,Google AI Mode,Kettlebrook Roasters,50,21,13,2.7
 2026-08-25,Google AI Mode,Morrow & Grind,50,14,7,1.8
 2026-08-25,Google AI Mode,Crema Journal,50,7,3,2.5
@@ -1295,31 +1155,31 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-25,Perplexity,Kettlebrook Roasters,50,22,13,2.7
 2026-08-25,Perplexity,Morrow & Grind,50,18,8,3.2
 2026-08-25,Perplexity,Crema Journal,50,7,3,2.7
-2026-08-25,Gemini,Brewline,50,10,5,1.9
+2026-08-25,Gemini,Brewline,50,9,5,1.9
 2026-08-25,Gemini,Kettlebrook Roasters,50,16,10,1.4
 2026-08-25,Gemini,Morrow & Grind,50,13,6,2.2
 2026-08-25,Gemini,Crema Journal,50,7,3,2.6
-2026-08-26,ChatGPT,Brewline,50,11,6,2.3
+2026-08-26,ChatGPT,Brewline,50,10,5,2.3
 2026-08-26,ChatGPT,Kettlebrook Roasters,50,18,11,2.3
 2026-08-26,ChatGPT,Morrow & Grind,50,17,9,2.3
 2026-08-26,ChatGPT,Crema Journal,50,8,4,3.0
-2026-08-26,Google AI Overviews,Brewline,50,12,7,2.8
+2026-08-26,Google AI Overviews,Brewline,50,11,6,2.8
 2026-08-26,Google AI Overviews,Kettlebrook Roasters,50,22,13,2.0
 2026-08-26,Google AI Overviews,Morrow & Grind,50,16,8,1.7
 2026-08-26,Google AI Overviews,Crema Journal,50,8,4,2.4
-2026-08-26,Google AI Mode,Brewline,50,11,6,2.7
+2026-08-26,Google AI Mode,Brewline,50,10,6,2.7
 2026-08-26,Google AI Mode,Kettlebrook Roasters,50,23,16,1.3
 2026-08-26,Google AI Mode,Morrow & Grind,50,18,9,1.8
 2026-08-26,Google AI Mode,Crema Journal,50,7,3,1.7
-2026-08-26,Perplexity,Brewline,50,11,6,3.1
+2026-08-26,Perplexity,Brewline,50,10,5,3.1
 2026-08-26,Perplexity,Kettlebrook Roasters,50,22,13,2.4
-2026-08-26,Perplexity,Morrow & Grind,50,15,7,3.2
+2026-08-26,Perplexity,Morrow & Grind,50,16,7,3.2
 2026-08-26,Perplexity,Crema Journal,50,9,4,2.9
 2026-08-26,Gemini,Brewline,50,8,4,2.4
 2026-08-26,Gemini,Kettlebrook Roasters,50,19,12,2.8
 2026-08-26,Gemini,Morrow & Grind,50,15,7,2.0
 2026-08-26,Gemini,Crema Journal,50,6,2,1.6
-2026-08-27,ChatGPT,Brewline,50,10,5,2.5
+2026-08-27,ChatGPT,Brewline,50,9,5,2.5
 2026-08-27,ChatGPT,Kettlebrook Roasters,50,19,12,1.3
 2026-08-27,ChatGPT,Morrow & Grind,50,18,10,1.9
 2026-08-27,ChatGPT,Crema Journal,50,7,3,2.9
@@ -1329,13 +1189,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-27,Google AI Overviews,Crema Journal,50,8,3,1.8
 2026-08-27,Google AI Mode,Brewline,50,11,6,3.3
 2026-08-27,Google AI Mode,Kettlebrook Roasters,50,18,12,1.6
-2026-08-27,Google AI Mode,Morrow & Grind,50,17,8,2.3
+2026-08-27,Google AI Mode,Morrow & Grind,50,18,8,2.3
 2026-08-27,Google AI Mode,Crema Journal,50,7,3,2.4
 2026-08-27,Perplexity,Brewline,50,11,6,2.0
 2026-08-27,Perplexity,Kettlebrook Roasters,50,22,14,1.5
-2026-08-27,Perplexity,Morrow & Grind,50,18,10,2.7
+2026-08-27,Perplexity,Morrow & Grind,50,19,10,2.7
 2026-08-27,Perplexity,Crema Journal,50,9,4,1.8
-2026-08-27,Gemini,Brewline,50,9,5,1.8
+2026-08-27,Gemini,Brewline,50,8,4,1.8
 2026-08-27,Gemini,Kettlebrook Roasters,50,20,13,2.5
 2026-08-27,Gemini,Morrow & Grind,50,14,6,1.6
 2026-08-27,Gemini,Crema Journal,50,7,3,2.8
@@ -1348,14 +1208,14 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-28,Google AI Overviews,Morrow & Grind,50,19,9,3.0
 2026-08-28,Google AI Overviews,Crema Journal,50,9,4,1.9
 2026-08-28,Google AI Mode,Brewline,50,10,6,3.3
-2026-08-28,Google AI Mode,Kettlebrook Roasters,50,23,14,2.5
+2026-08-28,Google AI Mode,Kettlebrook Roasters,50,22,13,2.5
 2026-08-28,Google AI Mode,Morrow & Grind,50,16,8,3.3
 2026-08-28,Google AI Mode,Crema Journal,50,9,4,1.7
 2026-08-28,Perplexity,Brewline,50,10,6,2.2
 2026-08-28,Perplexity,Kettlebrook Roasters,50,24,14,2.4
 2026-08-28,Perplexity,Morrow & Grind,50,18,8,2.8
 2026-08-28,Perplexity,Crema Journal,50,8,3,2.9
-2026-08-28,Gemini,Brewline,50,9,5,1.8
+2026-08-28,Gemini,Brewline,50,8,5,1.8
 2026-08-28,Gemini,Kettlebrook Roasters,50,17,11,2.9
 2026-08-28,Gemini,Morrow & Grind,50,16,7,2.9
 2026-08-28,Gemini,Crema Journal,50,7,3,2.3
@@ -1368,7 +1228,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-29,Google AI Overviews,Morrow & Grind,50,16,8,2.0
 2026-08-29,Google AI Overviews,Crema Journal,50,10,5,1.6
 2026-08-29,Google AI Mode,Brewline,50,11,6,2.7
-2026-08-29,Google AI Mode,Kettlebrook Roasters,50,20,13,2.2
+2026-08-29,Google AI Mode,Kettlebrook Roasters,50,19,13,2.2
 2026-08-29,Google AI Mode,Morrow & Grind,50,15,8,3.1
 2026-08-29,Google AI Mode,Crema Journal,50,7,3,3.0
 2026-08-29,Perplexity,Brewline,50,12,6,3.0
@@ -1379,20 +1239,20 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-29,Gemini,Kettlebrook Roasters,50,20,13,2.5
 2026-08-29,Gemini,Morrow & Grind,50,15,8,1.7
 2026-08-29,Gemini,Crema Journal,50,7,3,2.3
-2026-08-30,ChatGPT,Brewline,50,10,5,2.9
+2026-08-30,ChatGPT,Brewline,50,9,5,2.9
 2026-08-30,ChatGPT,Kettlebrook Roasters,50,19,12,2.3
-2026-08-30,ChatGPT,Morrow & Grind,50,14,7,2.4
+2026-08-30,ChatGPT,Morrow & Grind,50,15,7,2.4
 2026-08-30,ChatGPT,Crema Journal,50,7,3,1.7
 2026-08-30,Google AI Overviews,Brewline,50,11,6,1.6
 2026-08-30,Google AI Overviews,Kettlebrook Roasters,50,25,15,3.0
 2026-08-30,Google AI Overviews,Morrow & Grind,50,16,8,3.0
-2026-08-30,Google AI Overviews,Crema Journal,50,9,4,2.3
-2026-08-30,Google AI Mode,Brewline,50,12,7,2.3
+2026-08-30,Google AI Overviews,Crema Journal,50,8,3,2.3
+2026-08-30,Google AI Mode,Brewline,50,11,6,2.3
 2026-08-30,Google AI Mode,Kettlebrook Roasters,50,20,11,2.9
 2026-08-30,Google AI Mode,Morrow & Grind,50,16,7,2.2
 2026-08-30,Google AI Mode,Crema Journal,50,7,3,3.2
 2026-08-30,Perplexity,Brewline,50,12,7,3.1
-2026-08-30,Perplexity,Kettlebrook Roasters,50,26,17,1.9
+2026-08-30,Perplexity,Kettlebrook Roasters,50,25,16,1.9
 2026-08-30,Perplexity,Morrow & Grind,50,19,9,2.1
 2026-08-30,Perplexity,Crema Journal,50,9,4,1.8
 2026-08-30,Gemini,Brewline,50,9,5,2.8
@@ -1409,18 +1269,18 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-08-31,Google AI Overviews,Crema Journal,50,10,4,2.9
 2026-08-31,Google AI Mode,Brewline,50,10,6,3.3
 2026-08-31,Google AI Mode,Kettlebrook Roasters,50,22,13,2.7
-2026-08-31,Google AI Mode,Morrow & Grind,50,18,9,1.7
+2026-08-31,Google AI Mode,Morrow & Grind,50,19,10,1.7
 2026-08-31,Google AI Mode,Crema Journal,50,8,4,1.8
-2026-08-31,Perplexity,Brewline,50,11,6,2.1
+2026-08-31,Perplexity,Brewline,50,10,5,2.1
 2026-08-31,Perplexity,Kettlebrook Roasters,50,23,14,1.8
-2026-08-31,Perplexity,Morrow & Grind,50,17,8,3.1
+2026-08-31,Perplexity,Morrow & Grind,50,18,9,3.1
 2026-08-31,Perplexity,Crema Journal,50,8,4,2.7
 2026-08-31,Gemini,Brewline,50,8,4,2.2
 2026-08-31,Gemini,Kettlebrook Roasters,50,18,10,2.4
-2026-08-31,Gemini,Morrow & Grind,50,12,6,1.8
+2026-08-31,Gemini,Morrow & Grind,50,13,6,1.8
 2026-08-31,Gemini,Crema Journal,50,7,3,1.7
-2026-09-01,ChatGPT,Brewline,50,11,7,3.2
-2026-09-01,ChatGPT,Kettlebrook Roasters,50,21,14,1.2
+2026-09-01,ChatGPT,Brewline,50,10,6,3.2
+2026-09-01,ChatGPT,Kettlebrook Roasters,50,20,13,1.2
 2026-09-01,ChatGPT,Morrow & Grind,50,17,8,2.9
 2026-09-01,ChatGPT,Crema Journal,50,7,3,3.2
 2026-09-01,Google AI Overviews,Brewline,50,12,7,1.7
@@ -1439,7 +1299,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-01,Gemini,Kettlebrook Roasters,50,15,9,2.8
 2026-09-01,Gemini,Morrow & Grind,50,14,7,3.1
 2026-09-01,Gemini,Crema Journal,50,7,3,1.8
-2026-09-02,ChatGPT,Brewline,50,11,7,2.0
+2026-09-02,ChatGPT,Brewline,50,10,6,2.0
 2026-09-02,ChatGPT,Kettlebrook Roasters,50,19,11,2.9
 2026-09-02,ChatGPT,Morrow & Grind,50,15,8,2.2
 2026-09-02,ChatGPT,Crema Journal,50,8,4,2.6
@@ -1475,7 +1335,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-03,Perplexity,Kettlebrook Roasters,50,22,13,3.0
 2026-09-03,Perplexity,Morrow & Grind,50,20,9,2.3
 2026-09-03,Perplexity,Crema Journal,50,8,3,3.2
-2026-09-03,Gemini,Brewline,50,8,5,2.2
+2026-09-03,Gemini,Brewline,50,7,4,2.2
 2026-09-03,Gemini,Kettlebrook Roasters,50,18,11,2.0
 2026-09-03,Gemini,Morrow & Grind,50,14,7,3.2
 2026-09-03,Gemini,Crema Journal,50,7,3,2.0
@@ -1487,7 +1347,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-04,Google AI Overviews,Kettlebrook Roasters,50,27,18,1.7
 2026-09-04,Google AI Overviews,Morrow & Grind,50,21,10,1.7
 2026-09-04,Google AI Overviews,Crema Journal,50,10,5,3.3
-2026-09-04,Google AI Mode,Brewline,50,10,5,1.6
+2026-09-04,Google AI Mode,Brewline,50,9,5,1.6
 2026-09-04,Google AI Mode,Kettlebrook Roasters,50,19,12,2.5
 2026-09-04,Google AI Mode,Morrow & Grind,50,15,8,1.6
 2026-09-04,Google AI Mode,Crema Journal,50,8,4,2.1
@@ -1495,18 +1355,18 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-04,Perplexity,Kettlebrook Roasters,50,20,12,2.1
 2026-09-04,Perplexity,Morrow & Grind,50,19,9,1.7
 2026-09-04,Perplexity,Crema Journal,50,8,3,1.7
-2026-09-04,Gemini,Brewline,50,8,4,3.0
+2026-09-04,Gemini,Brewline,50,7,4,3.0
 2026-09-04,Gemini,Kettlebrook Roasters,50,17,10,2.7
 2026-09-04,Gemini,Morrow & Grind,50,12,5,2.8
 2026-09-04,Gemini,Crema Journal,50,6,3,3.0
-2026-09-05,ChatGPT,Brewline,50,11,6,2.7
+2026-09-05,ChatGPT,Brewline,50,10,5,2.7
 2026-09-05,ChatGPT,Kettlebrook Roasters,50,21,12,1.5
 2026-09-05,ChatGPT,Morrow & Grind,50,15,8,3.1
 2026-09-05,ChatGPT,Crema Journal,50,8,4,2.1
 2026-09-05,Google AI Overviews,Brewline,50,10,6,1.9
 2026-09-05,Google AI Overviews,Kettlebrook Roasters,50,22,15,2.0
 2026-09-05,Google AI Overviews,Morrow & Grind,50,21,12,2.4
-2026-09-05,Google AI Overviews,Crema Journal,50,9,4,2.8
+2026-09-05,Google AI Overviews,Crema Journal,50,8,4,2.8
 2026-09-05,Google AI Mode,Brewline,50,10,5,2.1
 2026-09-05,Google AI Mode,Kettlebrook Roasters,50,19,12,2.2
 2026-09-05,Google AI Mode,Morrow & Grind,50,14,7,2.1
@@ -1519,7 +1379,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-05,Gemini,Kettlebrook Roasters,50,20,13,2.5
 2026-09-05,Gemini,Morrow & Grind,50,16,8,2.9
 2026-09-05,Gemini,Crema Journal,50,7,3,3.0
-2026-09-06,ChatGPT,Brewline,50,11,6,3.3
+2026-09-06,ChatGPT,Brewline,50,10,5,3.3
 2026-09-06,ChatGPT,Kettlebrook Roasters,50,20,13,1.4
 2026-09-06,ChatGPT,Morrow & Grind,50,16,8,1.6
 2026-09-06,ChatGPT,Crema Journal,50,7,3,2.8
@@ -1542,7 +1402,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-07,ChatGPT,Brewline,50,9,5,1.9
 2026-09-07,ChatGPT,Kettlebrook Roasters,50,19,11,1.6
 2026-09-07,ChatGPT,Morrow & Grind,50,16,8,2.8
-2026-09-07,ChatGPT,Crema Journal,50,8,4,2.4
+2026-09-07,ChatGPT,Crema Journal,50,7,3,2.4
 2026-09-07,Google AI Overviews,Brewline,50,11,6,3.2
 2026-09-07,Google AI Overviews,Kettlebrook Roasters,50,23,15,1.2
 2026-09-07,Google AI Overviews,Morrow & Grind,50,18,10,2.0
@@ -1555,15 +1415,15 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-07,Perplexity,Kettlebrook Roasters,50,26,17,2.3
 2026-09-07,Perplexity,Morrow & Grind,50,16,8,2.9
 2026-09-07,Perplexity,Crema Journal,50,9,4,2.8
-2026-09-07,Gemini,Brewline,50,8,4,3.2
+2026-09-07,Gemini,Brewline,50,7,4,3.2
 2026-09-07,Gemini,Kettlebrook Roasters,50,17,10,1.3
-2026-09-07,Gemini,Morrow & Grind,50,14,7,1.9
+2026-09-07,Gemini,Morrow & Grind,50,15,8,1.9
 2026-09-07,Gemini,Crema Journal,50,6,2,1.9
 2026-09-08,ChatGPT,Brewline,50,10,6,1.8
 2026-09-08,ChatGPT,Kettlebrook Roasters,50,19,12,2.7
 2026-09-08,ChatGPT,Morrow & Grind,50,14,6,2.6
 2026-09-08,ChatGPT,Crema Journal,50,9,4,2.9
-2026-09-08,Google AI Overviews,Brewline,50,11,6,3.3
+2026-09-08,Google AI Overviews,Brewline,50,10,5,3.3
 2026-09-08,Google AI Overviews,Kettlebrook Roasters,50,22,13,2.6
 2026-09-08,Google AI Overviews,Morrow & Grind,50,18,9,3.2
 2026-09-08,Google AI Overviews,Crema Journal,50,9,4,2.2
@@ -1573,7 +1433,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-08,Google AI Mode,Crema Journal,50,8,4,2.2
 2026-09-08,Perplexity,Brewline,50,12,7,2.9
 2026-09-08,Perplexity,Kettlebrook Roasters,50,25,14,2.8
-2026-09-08,Perplexity,Morrow & Grind,50,19,10,2.9
+2026-09-08,Perplexity,Morrow & Grind,50,20,11,2.9
 2026-09-08,Perplexity,Crema Journal,50,8,4,2.5
 2026-09-08,Gemini,Brewline,50,9,5,3.2
 2026-09-08,Gemini,Kettlebrook Roasters,50,17,11,2.8
@@ -1599,7 +1459,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-09,Gemini,Kettlebrook Roasters,50,16,10,2.9
 2026-09-09,Gemini,Morrow & Grind,50,15,7,2.8
 2026-09-09,Gemini,Crema Journal,50,6,3,1.8
-2026-09-10,ChatGPT,Brewline,50,10,5,3.0
+2026-09-10,ChatGPT,Brewline,50,9,5,3.0
 2026-09-10,ChatGPT,Kettlebrook Roasters,50,21,12,1.6
 2026-09-10,ChatGPT,Morrow & Grind,50,16,7,3.4
 2026-09-10,ChatGPT,Crema Journal,50,8,3,3.2
@@ -1611,19 +1471,19 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-10,Google AI Mode,Kettlebrook Roasters,50,20,13,2.1
 2026-09-10,Google AI Mode,Morrow & Grind,50,18,9,1.6
 2026-09-10,Google AI Mode,Crema Journal,50,8,4,3.0
-2026-09-10,Perplexity,Brewline,50,13,7,2.8
+2026-09-10,Perplexity,Brewline,50,12,6,2.8
 2026-09-10,Perplexity,Kettlebrook Roasters,50,24,15,3.0
-2026-09-10,Perplexity,Morrow & Grind,50,17,9,2.5
+2026-09-10,Perplexity,Morrow & Grind,50,18,10,2.5
 2026-09-10,Perplexity,Crema Journal,50,9,4,3.3
-2026-09-10,Gemini,Brewline,50,8,4,2.8
+2026-09-10,Gemini,Brewline,50,7,4,2.8
 2026-09-10,Gemini,Kettlebrook Roasters,50,16,9,2.5
 2026-09-10,Gemini,Morrow & Grind,50,15,7,1.7
 2026-09-10,Gemini,Crema Journal,50,7,3,3.3
 2026-09-11,ChatGPT,Brewline,50,9,5,2.3
 2026-09-11,ChatGPT,Kettlebrook Roasters,50,23,14,2.4
-2026-09-11,ChatGPT,Morrow & Grind,50,14,7,2.2
+2026-09-11,ChatGPT,Morrow & Grind,50,15,7,2.2
 2026-09-11,ChatGPT,Crema Journal,50,7,3,3.1
-2026-09-11,Google AI Overviews,Brewline,50,12,7,1.8
+2026-09-11,Google AI Overviews,Brewline,50,11,6,1.8
 2026-09-11,Google AI Overviews,Kettlebrook Roasters,50,23,15,2.8
 2026-09-11,Google AI Overviews,Morrow & Grind,50,16,8,3.1
 2026-09-11,Google AI Overviews,Crema Journal,50,8,4,1.9
@@ -1633,7 +1493,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-11,Google AI Mode,Crema Journal,50,7,3,1.6
 2026-09-11,Perplexity,Brewline,50,10,5,2.3
 2026-09-11,Perplexity,Kettlebrook Roasters,50,22,14,2.1
-2026-09-11,Perplexity,Morrow & Grind,50,16,9,3.1
+2026-09-11,Perplexity,Morrow & Grind,50,17,9,3.1
 2026-09-11,Perplexity,Crema Journal,50,10,4,2.2
 2026-09-11,Gemini,Brewline,50,10,6,3.2
 2026-09-11,Gemini,Kettlebrook Roasters,50,15,9,1.4
@@ -1648,8 +1508,8 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-12,Google AI Overviews,Morrow & Grind,50,17,9,2.5
 2026-09-12,Google AI Overviews,Crema Journal,50,10,5,3.1
 2026-09-12,Google AI Mode,Brewline,50,11,7,3.3
-2026-09-12,Google AI Mode,Kettlebrook Roasters,50,20,12,2.1
-2026-09-12,Google AI Mode,Morrow & Grind,50,16,8,3.1
+2026-09-12,Google AI Mode,Kettlebrook Roasters,50,19,11,2.1
+2026-09-12,Google AI Mode,Morrow & Grind,50,17,9,3.1
 2026-09-12,Google AI Mode,Crema Journal,50,8,4,2.7
 2026-09-12,Perplexity,Brewline,50,10,6,2.2
 2026-09-12,Perplexity,Kettlebrook Roasters,50,25,14,1.6
@@ -1657,7 +1517,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-12,Perplexity,Crema Journal,50,10,4,2.4
 2026-09-12,Gemini,Brewline,50,8,4,3.2
 2026-09-12,Gemini,Kettlebrook Roasters,50,18,12,1.7
-2026-09-12,Gemini,Morrow & Grind,50,12,6,1.9
+2026-09-12,Gemini,Morrow & Grind,50,13,7,1.9
 2026-09-12,Gemini,Crema Journal,50,6,3,3.2
 2026-09-13,ChatGPT,Brewline,50,10,6,1.7
 2026-09-13,ChatGPT,Kettlebrook Roasters,50,23,14,1.9
@@ -1674,7 +1534,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-13,Perplexity,Brewline,50,13,7,2.7
 2026-09-13,Perplexity,Kettlebrook Roasters,50,20,13,1.9
 2026-09-13,Perplexity,Morrow & Grind,50,15,7,2.9
-2026-09-13,Perplexity,Crema Journal,50,10,4,1.8
+2026-09-13,Perplexity,Crema Journal,50,9,4,1.8
 2026-09-13,Gemini,Brewline,50,8,4,2.1
 2026-09-13,Gemini,Kettlebrook Roasters,50,15,10,1.4
 2026-09-13,Gemini,Morrow & Grind,50,13,7,1.8
@@ -1683,9 +1543,9 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-14,ChatGPT,Kettlebrook Roasters,50,18,12,2.9
 2026-09-14,ChatGPT,Morrow & Grind,50,17,9,2.8
 2026-09-14,ChatGPT,Crema Journal,50,7,3,2.6
-2026-09-14,Google AI Overviews,Brewline,50,13,7,2.8
+2026-09-14,Google AI Overviews,Brewline,50,12,6,2.8
 2026-09-14,Google AI Overviews,Kettlebrook Roasters,50,27,17,1.5
-2026-09-14,Google AI Overviews,Morrow & Grind,50,17,8,3.3
+2026-09-14,Google AI Overviews,Morrow & Grind,50,18,9,3.3
 2026-09-14,Google AI Overviews,Crema Journal,50,8,3,3.1
 2026-09-14,Google AI Mode,Brewline,50,9,5,2.0
 2026-09-14,Google AI Mode,Kettlebrook Roasters,50,20,12,1.3
@@ -1709,7 +1569,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-15,Google AI Overviews,Crema Journal,50,8,4,1.9
 2026-09-15,Google AI Mode,Brewline,50,10,6,2.5
 2026-09-15,Google AI Mode,Kettlebrook Roasters,50,21,14,2.7
-2026-09-15,Google AI Mode,Morrow & Grind,50,17,8,2.1
+2026-09-15,Google AI Mode,Morrow & Grind,50,18,9,2.1
 2026-09-15,Google AI Mode,Crema Journal,50,8,4,2.3
 2026-09-15,Perplexity,Brewline,50,12,7,2.4
 2026-09-15,Perplexity,Kettlebrook Roasters,50,23,15,1.3
@@ -1719,9 +1579,9 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-15,Gemini,Kettlebrook Roasters,50,19,11,1.4
 2026-09-15,Gemini,Morrow & Grind,50,12,6,3.1
 2026-09-15,Gemini,Crema Journal,50,7,3,1.7
-2026-09-16,ChatGPT,Brewline,50,11,6,2.4
+2026-09-16,ChatGPT,Brewline,50,10,5,2.4
 2026-09-16,ChatGPT,Kettlebrook Roasters,50,18,12,2.1
-2026-09-16,ChatGPT,Morrow & Grind,50,17,8,2.6
+2026-09-16,ChatGPT,Morrow & Grind,50,18,8,2.6
 2026-09-16,ChatGPT,Crema Journal,50,8,3,2.3
 2026-09-16,Google AI Overviews,Brewline,50,11,6,2.5
 2026-09-16,Google AI Overviews,Kettlebrook Roasters,50,22,13,2.7
@@ -1741,7 +1601,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-16,Gemini,Crema Journal,50,7,3,2.0
 2026-09-17,ChatGPT,Brewline,50,9,5,2.2
 2026-09-17,ChatGPT,Kettlebrook Roasters,50,19,13,1.4
-2026-09-17,ChatGPT,Morrow & Grind,50,17,9,3.0
+2026-09-17,ChatGPT,Morrow & Grind,50,18,10,3.0
 2026-09-17,ChatGPT,Crema Journal,50,8,4,2.6
 2026-09-17,Google AI Overviews,Brewline,50,14,7,1.8
 2026-09-17,Google AI Overviews,Kettlebrook Roasters,50,21,14,2.8
@@ -1749,11 +1609,11 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-17,Google AI Overviews,Crema Journal,50,9,4,1.7
 2026-09-17,Google AI Mode,Brewline,50,10,5,3.0
 2026-09-17,Google AI Mode,Kettlebrook Roasters,50,22,14,1.6
-2026-09-17,Google AI Mode,Morrow & Grind,50,17,8,3.3
+2026-09-17,Google AI Mode,Morrow & Grind,50,18,8,3.3
 2026-09-17,Google AI Mode,Crema Journal,50,9,4,2.3
-2026-09-17,Perplexity,Brewline,50,12,7,1.9
+2026-09-17,Perplexity,Brewline,50,11,6,1.9
 2026-09-17,Perplexity,Kettlebrook Roasters,50,24,15,1.9
-2026-09-17,Perplexity,Morrow & Grind,50,15,7,1.8
+2026-09-17,Perplexity,Morrow & Grind,50,16,7,1.8
 2026-09-17,Perplexity,Crema Journal,50,9,4,2.1
 2026-09-17,Gemini,Brewline,50,8,4,1.8
 2026-09-17,Gemini,Kettlebrook Roasters,50,19,13,1.9
@@ -1763,7 +1623,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-18,ChatGPT,Kettlebrook Roasters,50,20,13,1.7
 2026-09-18,ChatGPT,Morrow & Grind,50,17,8,1.9
 2026-09-18,ChatGPT,Crema Journal,50,7,3,2.8
-2026-09-18,Google AI Overviews,Brewline,50,12,6,2.5
+2026-09-18,Google AI Overviews,Brewline,50,11,6,2.5
 2026-09-18,Google AI Overviews,Kettlebrook Roasters,50,21,13,1.9
 2026-09-18,Google AI Overviews,Morrow & Grind,50,16,8,3.1
 2026-09-18,Google AI Overviews,Crema Journal,50,9,4,2.9
@@ -1787,7 +1647,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-19,Google AI Overviews,Kettlebrook Roasters,50,24,14,1.4
 2026-09-19,Google AI Overviews,Morrow & Grind,50,20,9,2.3
 2026-09-19,Google AI Overviews,Crema Journal,50,9,4,3.3
-2026-09-19,Google AI Mode,Brewline,50,12,7,2.9
+2026-09-19,Google AI Mode,Brewline,50,11,7,2.9
 2026-09-19,Google AI Mode,Kettlebrook Roasters,50,20,13,2.1
 2026-09-19,Google AI Mode,Morrow & Grind,50,14,7,3.2
 2026-09-19,Google AI Mode,Crema Journal,50,7,3,2.2
@@ -1795,13 +1655,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-19,Perplexity,Kettlebrook Roasters,50,21,13,1.8
 2026-09-19,Perplexity,Morrow & Grind,50,17,8,2.0
 2026-09-19,Perplexity,Crema Journal,50,8,3,2.5
-2026-09-19,Gemini,Brewline,50,10,6,3.1
+2026-09-19,Gemini,Brewline,50,9,5,3.1
 2026-09-19,Gemini,Kettlebrook Roasters,50,18,11,1.5
 2026-09-19,Gemini,Morrow & Grind,50,13,7,1.7
 2026-09-19,Gemini,Crema Journal,50,6,3,3.0
 2026-09-20,ChatGPT,Brewline,50,10,6,2.7
 2026-09-20,ChatGPT,Kettlebrook Roasters,50,22,15,2.5
-2026-09-20,ChatGPT,Morrow & Grind,50,15,8,3.3
+2026-09-20,ChatGPT,Morrow & Grind,50,16,8,3.3
 2026-09-20,ChatGPT,Crema Journal,50,8,4,2.6
 2026-09-20,Google AI Overviews,Brewline,50,12,7,2.4
 2026-09-20,Google AI Overviews,Kettlebrook Roasters,50,25,15,1.3
@@ -1815,7 +1675,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-20,Perplexity,Kettlebrook Roasters,50,21,12,2.5
 2026-09-20,Perplexity,Morrow & Grind,50,19,10,2.0
 2026-09-20,Perplexity,Crema Journal,50,7,3,2.5
-2026-09-20,Gemini,Brewline,50,9,5,2.7
+2026-09-20,Gemini,Brewline,50,8,5,2.7
 2026-09-20,Gemini,Kettlebrook Roasters,50,19,11,2.9
 2026-09-20,Gemini,Morrow & Grind,50,15,7,1.8
 2026-09-20,Gemini,Crema Journal,50,8,4,2.1
@@ -1826,10 +1686,10 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-21,Google AI Overviews,Brewline,50,12,7,2.3
 2026-09-21,Google AI Overviews,Kettlebrook Roasters,50,25,16,2.3
 2026-09-21,Google AI Overviews,Morrow & Grind,50,17,8,2.5
-2026-09-21,Google AI Overviews,Crema Journal,50,9,4,1.9
-2026-09-21,Google AI Mode,Brewline,50,10,6,2.1
+2026-09-21,Google AI Overviews,Crema Journal,50,8,4,1.9
+2026-09-21,Google AI Mode,Brewline,50,9,5,2.1
 2026-09-21,Google AI Mode,Kettlebrook Roasters,50,19,13,2.7
-2026-09-21,Google AI Mode,Morrow & Grind,50,13,6,2.8
+2026-09-21,Google AI Mode,Morrow & Grind,50,14,7,2.8
 2026-09-21,Google AI Mode,Crema Journal,50,7,3,2.9
 2026-09-21,Perplexity,Brewline,50,13,8,2.8
 2026-09-21,Perplexity,Kettlebrook Roasters,50,23,15,2.8
@@ -1853,7 +1713,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-22,Google AI Mode,Crema Journal,50,9,4,2.9
 2026-09-22,Perplexity,Brewline,50,12,7,2.3
 2026-09-22,Perplexity,Kettlebrook Roasters,50,22,14,1.4
-2026-09-22,Perplexity,Morrow & Grind,50,16,8,3.1
+2026-09-22,Perplexity,Morrow & Grind,50,17,9,3.1
 2026-09-22,Perplexity,Crema Journal,50,8,4,2.6
 2026-09-22,Gemini,Brewline,50,10,6,3.1
 2026-09-22,Gemini,Kettlebrook Roasters,50,16,10,2.4
@@ -1865,11 +1725,11 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-23,ChatGPT,Crema Journal,50,8,4,2.5
 2026-09-23,Google AI Overviews,Brewline,50,12,6,2.6
 2026-09-23,Google AI Overviews,Kettlebrook Roasters,50,26,16,2.2
-2026-09-23,Google AI Overviews,Morrow & Grind,50,17,8,2.5
+2026-09-23,Google AI Overviews,Morrow & Grind,50,18,8,2.5
 2026-09-23,Google AI Overviews,Crema Journal,50,9,4,3.1
 2026-09-23,Google AI Mode,Brewline,50,10,6,2.0
 2026-09-23,Google AI Mode,Kettlebrook Roasters,50,23,13,2.9
-2026-09-23,Google AI Mode,Morrow & Grind,50,17,9,1.9
+2026-09-23,Google AI Mode,Morrow & Grind,50,18,9,1.9
 2026-09-23,Google AI Mode,Crema Journal,50,8,3,2.3
 2026-09-23,Perplexity,Brewline,50,12,7,1.8
 2026-09-23,Perplexity,Kettlebrook Roasters,50,24,14,1.8
@@ -1891,7 +1751,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-24,Google AI Mode,Kettlebrook Roasters,50,21,13,2.4
 2026-09-24,Google AI Mode,Morrow & Grind,50,15,8,2.0
 2026-09-24,Google AI Mode,Crema Journal,50,9,4,2.0
-2026-09-24,Perplexity,Brewline,50,11,6,1.9
+2026-09-24,Perplexity,Brewline,50,10,6,1.9
 2026-09-24,Perplexity,Kettlebrook Roasters,50,22,13,1.7
 2026-09-24,Perplexity,Morrow & Grind,50,20,11,3.1
 2026-09-24,Perplexity,Crema Journal,50,9,4,1.6
@@ -1899,11 +1759,11 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-24,Gemini,Kettlebrook Roasters,50,16,9,2.6
 2026-09-24,Gemini,Morrow & Grind,50,15,7,2.3
 2026-09-24,Gemini,Crema Journal,50,7,3,1.6
-2026-09-25,ChatGPT,Brewline,50,11,6,2.9
+2026-09-25,ChatGPT,Brewline,50,10,5,2.9
 2026-09-25,ChatGPT,Kettlebrook Roasters,50,22,13,1.9
 2026-09-25,ChatGPT,Morrow & Grind,50,15,8,3.3
 2026-09-25,ChatGPT,Crema Journal,50,8,4,1.7
-2026-09-25,Google AI Overviews,Brewline,50,12,7,1.9
+2026-09-25,Google AI Overviews,Brewline,50,11,7,1.9
 2026-09-25,Google AI Overviews,Kettlebrook Roasters,50,24,16,3.0
 2026-09-25,Google AI Overviews,Morrow & Grind,50,17,9,1.8
 2026-09-25,Google AI Overviews,Crema Journal,50,9,4,2.1
@@ -1919,7 +1779,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-25,Gemini,Kettlebrook Roasters,50,19,12,1.8
 2026-09-25,Gemini,Morrow & Grind,50,12,6,2.5
 2026-09-25,Gemini,Crema Journal,50,6,3,3.0
-2026-09-26,ChatGPT,Brewline,50,12,7,3.3
+2026-09-26,ChatGPT,Brewline,50,11,6,3.3
 2026-09-26,ChatGPT,Kettlebrook Roasters,50,20,12,2.6
 2026-09-26,ChatGPT,Morrow & Grind,50,16,8,3.3
 2026-09-26,ChatGPT,Crema Journal,50,9,4,3.4
@@ -1975,13 +1835,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-28,Perplexity,Kettlebrook Roasters,50,22,15,1.8
 2026-09-28,Perplexity,Morrow & Grind,50,17,8,1.7
 2026-09-28,Perplexity,Crema Journal,50,7,3,2.4
-2026-09-28,Gemini,Brewline,50,11,6,1.9
+2026-09-28,Gemini,Brewline,50,10,6,1.9
 2026-09-28,Gemini,Kettlebrook Roasters,50,15,10,2.2
 2026-09-28,Gemini,Morrow & Grind,50,14,7,2.3
 2026-09-28,Gemini,Crema Journal,50,7,3,2.8
 2026-09-29,ChatGPT,Brewline,50,12,6,2.9
 2026-09-29,ChatGPT,Kettlebrook Roasters,50,18,11,2.3
-2026-09-29,ChatGPT,Morrow & Grind,50,13,7,3.0
+2026-09-29,ChatGPT,Morrow & Grind,50,14,7,3.0
 2026-09-29,ChatGPT,Crema Journal,50,8,3,2.2
 2026-09-29,Google AI Overviews,Brewline,50,12,6,2.5
 2026-09-29,Google AI Overviews,Kettlebrook Roasters,50,21,12,2.7
@@ -1989,7 +1849,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-29,Google AI Overviews,Crema Journal,50,9,4,2.6
 2026-09-29,Google AI Mode,Brewline,50,11,6,2.4
 2026-09-29,Google AI Mode,Kettlebrook Roasters,50,21,12,2.0
-2026-09-29,Google AI Mode,Morrow & Grind,50,17,9,2.4
+2026-09-29,Google AI Mode,Morrow & Grind,50,18,9,2.4
 2026-09-29,Google AI Mode,Crema Journal,50,8,3,1.7
 2026-09-29,Perplexity,Brewline,50,11,6,2.0
 2026-09-29,Perplexity,Kettlebrook Roasters,50,20,12,1.7
@@ -2003,8 +1863,8 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-30,ChatGPT,Kettlebrook Roasters,50,24,16,1.5
 2026-09-30,ChatGPT,Morrow & Grind,50,15,8,1.7
 2026-09-30,ChatGPT,Crema Journal,50,9,4,3.2
-2026-09-30,Google AI Overviews,Brewline,50,12,6,2.8
-2026-09-30,Google AI Overviews,Kettlebrook Roasters,50,21,13,2.3
+2026-09-30,Google AI Overviews,Brewline,50,11,6,2.8
+2026-09-30,Google AI Overviews,Kettlebrook Roasters,50,20,13,2.3
 2026-09-30,Google AI Overviews,Morrow & Grind,50,16,8,2.0
 2026-09-30,Google AI Overviews,Crema Journal,50,8,3,2.0
 2026-09-30,Google AI Mode,Brewline,50,11,7,3.1
@@ -2016,7 +1876,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-09-30,Perplexity,Morrow & Grind,50,17,8,2.9
 2026-09-30,Perplexity,Crema Journal,50,8,4,2.8
 2026-09-30,Gemini,Brewline,50,10,5,2.1
-2026-09-30,Gemini,Kettlebrook Roasters,50,18,12,1.8
+2026-09-30,Gemini,Kettlebrook Roasters,50,17,11,1.8
 2026-09-30,Gemini,Morrow & Grind,50,14,7,1.8
 2026-09-30,Gemini,Crema Journal,50,7,3,2.6
 2026-10-01,ChatGPT,Brewline,50,9,4,2.6
@@ -2027,13 +1887,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-01,Google AI Overviews,Kettlebrook Roasters,50,22,14,2.0
 2026-10-01,Google AI Overviews,Morrow & Grind,50,17,8,3.2
 2026-10-01,Google AI Overviews,Crema Journal,50,10,4,2.5
-2026-10-01,Google AI Mode,Brewline,50,13,8,3.1
-2026-10-01,Google AI Mode,Kettlebrook Roasters,50,23,15,2.9
+2026-10-01,Google AI Mode,Brewline,50,12,7,3.1
+2026-10-01,Google AI Mode,Kettlebrook Roasters,50,22,14,2.9
 2026-10-01,Google AI Mode,Morrow & Grind,50,15,8,3.3
 2026-10-01,Google AI Mode,Crema Journal,50,8,3,2.0
 2026-10-01,Perplexity,Brewline,50,14,8,3.3
 2026-10-01,Perplexity,Kettlebrook Roasters,50,23,14,1.5
-2026-10-01,Perplexity,Morrow & Grind,50,16,8,3.0
+2026-10-01,Perplexity,Morrow & Grind,50,17,9,3.0
 2026-10-01,Perplexity,Crema Journal,50,9,4,2.2
 2026-10-01,Gemini,Brewline,50,8,5,3.2
 2026-10-01,Gemini,Kettlebrook Roasters,50,18,11,1.7
@@ -2045,7 +1905,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-02,ChatGPT,Crema Journal,50,7,3,2.6
 2026-10-02,Google AI Overviews,Brewline,50,13,7,3.0
 2026-10-02,Google AI Overviews,Kettlebrook Roasters,50,26,17,3.0
-2026-10-02,Google AI Overviews,Morrow & Grind,50,18,8,1.6
+2026-10-02,Google AI Overviews,Morrow & Grind,50,19,9,1.6
 2026-10-02,Google AI Overviews,Crema Journal,50,8,3,2.5
 2026-10-02,Google AI Mode,Brewline,50,10,6,3.0
 2026-10-02,Google AI Mode,Kettlebrook Roasters,50,21,14,2.4
@@ -2059,7 +1919,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-02,Gemini,Kettlebrook Roasters,50,18,12,2.0
 2026-10-02,Gemini,Morrow & Grind,50,13,6,2.6
 2026-10-02,Gemini,Crema Journal,50,6,3,1.9
-2026-10-03,ChatGPT,Brewline,50,10,6,2.9
+2026-10-03,ChatGPT,Brewline,50,9,5,2.9
 2026-10-03,ChatGPT,Kettlebrook Roasters,50,20,13,1.5
 2026-10-03,ChatGPT,Morrow & Grind,50,15,7,2.2
 2026-10-03,ChatGPT,Crema Journal,50,9,4,2.8
@@ -2070,18 +1930,18 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-03,Google AI Mode,Brewline,50,12,6,1.7
 2026-10-03,Google AI Mode,Kettlebrook Roasters,50,19,13,2.3
 2026-10-03,Google AI Mode,Morrow & Grind,50,14,7,3.1
-2026-10-03,Google AI Mode,Crema Journal,50,8,4,2.6
-2026-10-03,Perplexity,Brewline,50,12,6,2.9
+2026-10-03,Google AI Mode,Crema Journal,50,7,3,2.6
+2026-10-03,Perplexity,Brewline,50,11,6,2.9
 2026-10-03,Perplexity,Kettlebrook Roasters,50,25,17,1.3
 2026-10-03,Perplexity,Morrow & Grind,50,15,7,2.6
-2026-10-03,Perplexity,Crema Journal,50,10,4,2.6
+2026-10-03,Perplexity,Crema Journal,50,9,4,2.6
 2026-10-03,Gemini,Brewline,50,9,5,3.0
 2026-10-03,Gemini,Kettlebrook Roasters,50,16,11,2.3
-2026-10-03,Gemini,Morrow & Grind,50,12,6,2.4
+2026-10-03,Gemini,Morrow & Grind,50,13,6,2.4
 2026-10-03,Gemini,Crema Journal,50,6,3,2.2
 2026-10-04,ChatGPT,Brewline,50,10,6,2.3
 2026-10-04,ChatGPT,Kettlebrook Roasters,50,18,11,1.8
-2026-10-04,ChatGPT,Morrow & Grind,50,14,7,1.6
+2026-10-04,ChatGPT,Morrow & Grind,50,15,7,1.6
 2026-10-04,ChatGPT,Crema Journal,50,8,3,2.0
 2026-10-04,Google AI Overviews,Brewline,50,12,7,1.9
 2026-10-04,Google AI Overviews,Kettlebrook Roasters,50,21,12,1.4
@@ -2095,13 +1955,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-04,Perplexity,Kettlebrook Roasters,50,24,16,2.7
 2026-10-04,Perplexity,Morrow & Grind,50,19,9,3.3
 2026-10-04,Perplexity,Crema Journal,50,9,4,2.1
-2026-10-04,Gemini,Brewline,50,11,6,2.4
+2026-10-04,Gemini,Brewline,50,10,6,2.4
 2026-10-04,Gemini,Kettlebrook Roasters,50,20,12,1.5
 2026-10-04,Gemini,Morrow & Grind,50,13,6,3.0
 2026-10-04,Gemini,Crema Journal,50,6,3,1.8
 2026-10-05,ChatGPT,Brewline,50,10,5,2.5
 2026-10-05,ChatGPT,Kettlebrook Roasters,50,22,13,2.5
-2026-10-05,ChatGPT,Morrow & Grind,50,14,7,2.4
+2026-10-05,ChatGPT,Morrow & Grind,50,15,7,2.4
 2026-10-05,ChatGPT,Crema Journal,50,8,4,3.4
 2026-10-05,Google AI Overviews,Brewline,50,11,6,3.2
 2026-10-05,Google AI Overviews,Kettlebrook Roasters,50,22,13,1.4
@@ -2113,7 +1973,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-05,Google AI Mode,Crema Journal,50,9,4,2.8
 2026-10-05,Perplexity,Brewline,50,12,7,2.3
 2026-10-05,Perplexity,Kettlebrook Roasters,50,20,14,1.6
-2026-10-05,Perplexity,Morrow & Grind,50,15,8,2.1
+2026-10-05,Perplexity,Morrow & Grind,50,16,8,2.1
 2026-10-05,Perplexity,Crema Journal,50,9,4,2.9
 2026-10-05,Gemini,Brewline,50,8,4,2.4
 2026-10-05,Gemini,Kettlebrook Roasters,50,17,10,1.9
@@ -2121,7 +1981,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-05,Gemini,Crema Journal,50,6,3,2.6
 2026-10-06,ChatGPT,Brewline,50,10,5,3.3
 2026-10-06,ChatGPT,Kettlebrook Roasters,50,21,14,1.9
-2026-10-06,ChatGPT,Morrow & Grind,50,16,8,3.0
+2026-10-06,ChatGPT,Morrow & Grind,50,17,9,3.0
 2026-10-06,ChatGPT,Crema Journal,50,7,3,1.6
 2026-10-06,Google AI Overviews,Brewline,50,12,6,2.3
 2026-10-06,Google AI Overviews,Kettlebrook Roasters,50,26,17,2.7
@@ -2145,13 +2005,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-07,ChatGPT,Crema Journal,50,7,3,2.1
 2026-10-07,Google AI Overviews,Brewline,50,12,7,2.6
 2026-10-07,Google AI Overviews,Kettlebrook Roasters,50,27,15,1.5
-2026-10-07,Google AI Overviews,Morrow & Grind,50,18,10,1.8
+2026-10-07,Google AI Overviews,Morrow & Grind,50,19,10,1.8
 2026-10-07,Google AI Overviews,Crema Journal,50,10,4,3.0
 2026-10-07,Google AI Mode,Brewline,50,10,6,1.9
 2026-10-07,Google AI Mode,Kettlebrook Roasters,50,24,16,2.3
 2026-10-07,Google AI Mode,Morrow & Grind,50,17,9,3.1
 2026-10-07,Google AI Mode,Crema Journal,50,8,4,2.6
-2026-10-07,Perplexity,Brewline,50,13,7,2.8
+2026-10-07,Perplexity,Brewline,50,12,6,2.8
 2026-10-07,Perplexity,Kettlebrook Roasters,50,21,12,1.4
 2026-10-07,Perplexity,Morrow & Grind,50,18,9,3.2
 2026-10-07,Perplexity,Crema Journal,50,9,4,2.5
@@ -2171,17 +2031,17 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-08,Google AI Mode,Kettlebrook Roasters,50,22,13,2.5
 2026-10-08,Google AI Mode,Morrow & Grind,50,18,10,3.0
 2026-10-08,Google AI Mode,Crema Journal,50,9,4,2.4
-2026-10-08,Perplexity,Brewline,50,11,6,2.1
+2026-10-08,Perplexity,Brewline,50,10,6,2.1
 2026-10-08,Perplexity,Kettlebrook Roasters,50,22,13,1.4
 2026-10-08,Perplexity,Morrow & Grind,50,18,9,2.3
 2026-10-08,Perplexity,Crema Journal,50,8,4,2.2
-2026-10-08,Gemini,Brewline,50,10,5,1.8
+2026-10-08,Gemini,Brewline,50,9,5,1.8
 2026-10-08,Gemini,Kettlebrook Roasters,50,17,10,1.8
 2026-10-08,Gemini,Morrow & Grind,50,12,5,2.1
 2026-10-08,Gemini,Crema Journal,50,6,3,2.2
 2026-10-09,ChatGPT,Brewline,50,12,7,3.3
 2026-10-09,ChatGPT,Kettlebrook Roasters,50,20,13,1.3
-2026-10-09,ChatGPT,Morrow & Grind,50,15,8,3.1
+2026-10-09,ChatGPT,Morrow & Grind,50,16,8,3.1
 2026-10-09,ChatGPT,Crema Journal,50,8,4,3.0
 2026-10-09,Google AI Overviews,Brewline,50,12,7,3.0
 2026-10-09,Google AI Overviews,Kettlebrook Roasters,50,26,16,1.6
@@ -2191,7 +2051,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-09,Google AI Mode,Kettlebrook Roasters,50,18,12,2.6
 2026-10-09,Google AI Mode,Morrow & Grind,50,18,9,2.3
 2026-10-09,Google AI Mode,Crema Journal,50,7,3,2.4
-2026-10-09,Perplexity,Brewline,50,12,7,3.4
+2026-10-09,Perplexity,Brewline,50,11,6,3.4
 2026-10-09,Perplexity,Kettlebrook Roasters,50,25,17,2.8
 2026-10-09,Perplexity,Morrow & Grind,50,15,8,1.8
 2026-10-09,Perplexity,Crema Journal,50,8,3,1.7
@@ -2205,11 +2065,11 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-10,ChatGPT,Crema Journal,50,7,3,2.7
 2026-10-10,Google AI Overviews,Brewline,50,12,7,2.8
 2026-10-10,Google AI Overviews,Kettlebrook Roasters,50,23,14,2.0
-2026-10-10,Google AI Overviews,Morrow & Grind,50,19,9,3.0
+2026-10-10,Google AI Overviews,Morrow & Grind,50,20,9,3.0
 2026-10-10,Google AI Overviews,Crema Journal,50,9,4,1.7
 2026-10-10,Google AI Mode,Brewline,50,11,6,2.6
 2026-10-10,Google AI Mode,Kettlebrook Roasters,50,20,14,1.6
-2026-10-10,Google AI Mode,Morrow & Grind,50,14,6,3.1
+2026-10-10,Google AI Mode,Morrow & Grind,50,15,7,3.1
 2026-10-10,Google AI Mode,Crema Journal,50,9,4,2.0
 2026-10-10,Perplexity,Brewline,50,13,7,1.8
 2026-10-10,Perplexity,Kettlebrook Roasters,50,25,14,2.8
@@ -2221,7 +2081,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-10,Gemini,Crema Journal,50,6,3,1.8
 2026-10-11,ChatGPT,Brewline,50,10,6,2.1
 2026-10-11,ChatGPT,Kettlebrook Roasters,50,23,14,1.4
-2026-10-11,ChatGPT,Morrow & Grind,50,16,7,2.5
+2026-10-11,ChatGPT,Morrow & Grind,50,17,8,2.5
 2026-10-11,ChatGPT,Crema Journal,50,9,4,3.0
 2026-10-11,Google AI Overviews,Brewline,50,12,7,2.3
 2026-10-11,Google AI Overviews,Kettlebrook Roasters,50,21,14,2.1
@@ -2233,11 +2093,11 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-11,Google AI Mode,Crema Journal,50,7,3,1.6
 2026-10-11,Perplexity,Brewline,50,14,7,2.8
 2026-10-11,Perplexity,Kettlebrook Roasters,50,23,15,2.4
-2026-10-11,Perplexity,Morrow & Grind,50,16,8,2.1
+2026-10-11,Perplexity,Morrow & Grind,50,17,8,2.1
 2026-10-11,Perplexity,Crema Journal,50,9,4,2.8
 2026-10-11,Gemini,Brewline,50,9,5,2.3
 2026-10-11,Gemini,Kettlebrook Roasters,50,18,12,1.4
-2026-10-11,Gemini,Morrow & Grind,50,14,7,2.0
+2026-10-11,Gemini,Morrow & Grind,50,15,8,2.0
 2026-10-11,Gemini,Crema Journal,50,6,3,1.7
 2026-10-12,ChatGPT,Brewline,50,11,6,2.6
 2026-10-12,ChatGPT,Kettlebrook Roasters,50,22,14,1.9
@@ -2253,9 +2113,9 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-12,Google AI Mode,Crema Journal,50,8,4,2.6
 2026-10-12,Perplexity,Brewline,50,12,6,3.0
 2026-10-12,Perplexity,Kettlebrook Roasters,50,23,15,2.5
-2026-10-12,Perplexity,Morrow & Grind,50,19,9,2.3
+2026-10-12,Perplexity,Morrow & Grind,50,20,10,2.3
 2026-10-12,Perplexity,Crema Journal,50,8,4,2.8
-2026-10-12,Gemini,Brewline,50,11,6,2.1
+2026-10-12,Gemini,Brewline,50,10,5,2.1
 2026-10-12,Gemini,Kettlebrook Roasters,50,19,12,1.5
 2026-10-12,Gemini,Morrow & Grind,50,14,7,2.4
 2026-10-12,Gemini,Crema Journal,50,7,3,3.3
@@ -2267,9 +2127,9 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-13,Google AI Overviews,Kettlebrook Roasters,50,25,17,2.0
 2026-10-13,Google AI Overviews,Morrow & Grind,50,19,10,2.6
 2026-10-13,Google AI Overviews,Crema Journal,50,8,4,2.3
-2026-10-13,Google AI Mode,Brewline,50,11,6,2.8
+2026-10-13,Google AI Mode,Brewline,50,10,6,2.8
 2026-10-13,Google AI Mode,Kettlebrook Roasters,50,20,13,1.4
-2026-10-13,Google AI Mode,Morrow & Grind,50,17,9,2.1
+2026-10-13,Google AI Mode,Morrow & Grind,50,18,9,2.1
 2026-10-13,Google AI Mode,Crema Journal,50,9,4,1.9
 2026-10-13,Perplexity,Brewline,50,14,8,2.9
 2026-10-13,Perplexity,Kettlebrook Roasters,50,23,13,2.3
@@ -2283,7 +2143,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-14,ChatGPT,Kettlebrook Roasters,50,23,14,2.7
 2026-10-14,ChatGPT,Morrow & Grind,50,16,8,2.1
 2026-10-14,ChatGPT,Crema Journal,50,7,3,2.7
-2026-10-14,Google AI Overviews,Brewline,50,13,8,1.9
+2026-10-14,Google AI Overviews,Brewline,50,12,7,1.9
 2026-10-14,Google AI Overviews,Kettlebrook Roasters,50,25,17,2.1
 2026-10-14,Google AI Overviews,Morrow & Grind,50,17,9,3.0
 2026-10-14,Google AI Overviews,Crema Journal,50,8,3,2.6
@@ -2309,13 +2169,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-15,Google AI Overviews,Crema Journal,50,9,4,2.7
 2026-10-15,Google AI Mode,Brewline,50,12,7,2.4
 2026-10-15,Google AI Mode,Kettlebrook Roasters,50,20,13,2.5
-2026-10-15,Google AI Mode,Morrow & Grind,50,13,7,3.3
+2026-10-15,Google AI Mode,Morrow & Grind,50,14,7,3.3
 2026-10-15,Google AI Mode,Crema Journal,50,7,3,3.1
 2026-10-15,Perplexity,Brewline,50,12,6,1.7
 2026-10-15,Perplexity,Kettlebrook Roasters,50,26,17,2.5
 2026-10-15,Perplexity,Morrow & Grind,50,16,9,3.2
 2026-10-15,Perplexity,Crema Journal,50,8,4,2.1
-2026-10-15,Gemini,Brewline,50,9,5,2.0
+2026-10-15,Gemini,Brewline,50,8,4,2.0
 2026-10-15,Gemini,Kettlebrook Roasters,50,16,11,2.5
 2026-10-15,Gemini,Morrow & Grind,50,14,7,3.0
 2026-10-15,Gemini,Crema Journal,50,6,3,2.0
@@ -2339,17 +2199,17 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-16,Gemini,Kettlebrook Roasters,50,18,11,1.2
 2026-10-16,Gemini,Morrow & Grind,50,14,8,1.9
 2026-10-16,Gemini,Crema Journal,50,7,3,3.0
-2026-10-17,ChatGPT,Brewline,50,13,7,3.2
+2026-10-17,ChatGPT,Brewline,50,12,7,3.2
 2026-10-17,ChatGPT,Kettlebrook Roasters,50,18,12,2.2
 2026-10-17,ChatGPT,Morrow & Grind,50,17,9,2.8
 2026-10-17,ChatGPT,Crema Journal,50,7,3,2.4
-2026-10-17,Google AI Overviews,Brewline,50,14,7,1.9
+2026-10-17,Google AI Overviews,Brewline,50,13,7,1.9
 2026-10-17,Google AI Overviews,Kettlebrook Roasters,50,23,16,2.1
 2026-10-17,Google AI Overviews,Morrow & Grind,50,19,9,2.5
 2026-10-17,Google AI Overviews,Crema Journal,50,10,5,1.8
 2026-10-17,Google AI Mode,Brewline,50,10,6,2.1
 2026-10-17,Google AI Mode,Kettlebrook Roasters,50,22,13,1.9
-2026-10-17,Google AI Mode,Morrow & Grind,50,13,6,3.3
+2026-10-17,Google AI Mode,Morrow & Grind,50,14,7,3.3
 2026-10-17,Google AI Mode,Crema Journal,50,8,4,2.6
 2026-10-17,Perplexity,Brewline,50,11,6,2.5
 2026-10-17,Perplexity,Kettlebrook Roasters,50,22,15,2.2
@@ -2431,13 +2291,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-21,Google AI Mode,Kettlebrook Roasters,50,21,14,2.7
 2026-10-21,Google AI Mode,Morrow & Grind,50,14,7,1.7
 2026-10-21,Google AI Mode,Crema Journal,50,7,3,2.6
-2026-10-21,Perplexity,Brewline,50,14,7,2.2
+2026-10-21,Perplexity,Brewline,50,13,7,2.2
 2026-10-21,Perplexity,Kettlebrook Roasters,50,25,15,2.3
 2026-10-21,Perplexity,Morrow & Grind,50,18,9,2.2
 2026-10-21,Perplexity,Crema Journal,50,8,4,3.3
 2026-10-21,Gemini,Brewline,50,10,5,2.4
 2026-10-21,Gemini,Kettlebrook Roasters,50,19,11,2.1
-2026-10-21,Gemini,Morrow & Grind,50,14,6,2.1
+2026-10-21,Gemini,Morrow & Grind,50,15,7,2.1
 2026-10-21,Gemini,Crema Journal,50,7,3,3.2
 2026-10-22,ChatGPT,Brewline,50,11,6,2.9
 2026-10-22,ChatGPT,Kettlebrook Roasters,50,21,12,2.3
@@ -2463,11 +2323,11 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-23,ChatGPT,Kettlebrook Roasters,50,19,12,2.6
 2026-10-23,ChatGPT,Morrow & Grind,50,14,7,2.9
 2026-10-23,ChatGPT,Crema Journal,50,7,3,3.3
-2026-10-23,Google AI Overviews,Brewline,50,13,6,2.4
+2026-10-23,Google AI Overviews,Brewline,50,12,6,2.4
 2026-10-23,Google AI Overviews,Kettlebrook Roasters,50,23,14,1.3
-2026-10-23,Google AI Overviews,Morrow & Grind,50,18,9,3.0
+2026-10-23,Google AI Overviews,Morrow & Grind,50,19,9,3.0
 2026-10-23,Google AI Overviews,Crema Journal,50,10,5,2.7
-2026-10-23,Google AI Mode,Brewline,50,12,7,2.9
+2026-10-23,Google AI Mode,Brewline,50,11,6,2.9
 2026-10-23,Google AI Mode,Kettlebrook Roasters,50,20,12,2.5
 2026-10-23,Google AI Mode,Morrow & Grind,50,17,8,3.1
 2026-10-23,Google AI Mode,Crema Journal,50,7,3,1.7
@@ -2479,11 +2339,11 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-23,Gemini,Kettlebrook Roasters,50,20,12,1.9
 2026-10-23,Gemini,Morrow & Grind,50,14,7,2.4
 2026-10-23,Gemini,Crema Journal,50,7,3,2.1
-2026-10-24,ChatGPT,Brewline,50,11,6,2.8
+2026-10-24,ChatGPT,Brewline,50,10,5,2.8
 2026-10-24,ChatGPT,Kettlebrook Roasters,50,23,14,1.9
 2026-10-24,ChatGPT,Morrow & Grind,50,16,8,3.4
 2026-10-24,ChatGPT,Crema Journal,50,7,3,3.1
-2026-10-24,Google AI Overviews,Brewline,50,13,7,2.1
+2026-10-24,Google AI Overviews,Brewline,50,12,7,2.1
 2026-10-24,Google AI Overviews,Kettlebrook Roasters,50,22,15,2.8
 2026-10-24,Google AI Overviews,Morrow & Grind,50,19,9,2.9
 2026-10-24,Google AI Overviews,Crema Journal,50,9,4,2.9
@@ -2495,17 +2355,17 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-24,Perplexity,Kettlebrook Roasters,50,22,14,2.8
 2026-10-24,Perplexity,Morrow & Grind,50,19,10,3.3
 2026-10-24,Perplexity,Crema Journal,50,9,4,1.7
-2026-10-24,Gemini,Brewline,50,11,6,1.8
+2026-10-24,Gemini,Brewline,50,10,5,1.8
 2026-10-24,Gemini,Kettlebrook Roasters,50,18,12,2.8
 2026-10-24,Gemini,Morrow & Grind,50,12,6,2.8
-2026-10-24,Gemini,Crema Journal,50,7,3,2.7
-2026-10-25,ChatGPT,Brewline,50,11,6,3.0
+2026-10-24,Gemini,Crema Journal,50,6,3,2.7
+2026-10-25,ChatGPT,Brewline,50,10,6,3.0
 2026-10-25,ChatGPT,Kettlebrook Roasters,50,22,14,2.3
 2026-10-25,ChatGPT,Morrow & Grind,50,15,7,2.0
 2026-10-25,ChatGPT,Crema Journal,50,7,3,2.1
 2026-10-25,Google AI Overviews,Brewline,50,13,8,2.7
 2026-10-25,Google AI Overviews,Kettlebrook Roasters,50,24,14,2.5
-2026-10-25,Google AI Overviews,Morrow & Grind,50,18,9,2.2
+2026-10-25,Google AI Overviews,Morrow & Grind,50,19,9,2.2
 2026-10-25,Google AI Overviews,Crema Journal,50,10,5,3.3
 2026-10-25,Google AI Mode,Brewline,50,12,7,2.6
 2026-10-25,Google AI Mode,Kettlebrook Roasters,50,20,12,1.6
@@ -2523,7 +2383,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-26,ChatGPT,Kettlebrook Roasters,50,23,14,2.5
 2026-10-26,ChatGPT,Morrow & Grind,50,15,8,3.1
 2026-10-26,ChatGPT,Crema Journal,50,8,4,1.7
-2026-10-26,Google AI Overviews,Brewline,50,15,8,1.8
+2026-10-26,Google AI Overviews,Brewline,50,14,7,1.8
 2026-10-26,Google AI Overviews,Kettlebrook Roasters,50,20,12,1.5
 2026-10-26,Google AI Overviews,Morrow & Grind,50,19,9,2.6
 2026-10-26,Google AI Overviews,Crema Journal,50,10,5,2.1
@@ -2531,7 +2391,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-26,Google AI Mode,Kettlebrook Roasters,50,21,12,1.9
 2026-10-26,Google AI Mode,Morrow & Grind,50,13,7,2.1
 2026-10-26,Google AI Mode,Crema Journal,50,7,3,3.2
-2026-10-26,Perplexity,Brewline,50,14,7,3.1
+2026-10-26,Perplexity,Brewline,50,13,6,3.1
 2026-10-26,Perplexity,Kettlebrook Roasters,50,26,16,1.3
 2026-10-26,Perplexity,Morrow & Grind,50,18,9,1.9
 2026-10-26,Perplexity,Crema Journal,50,10,4,2.8
@@ -2545,13 +2405,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-27,ChatGPT,Crema Journal,50,7,3,3.1
 2026-10-27,Google AI Overviews,Brewline,50,15,9,1.7
 2026-10-27,Google AI Overviews,Kettlebrook Roasters,50,24,14,2.6
-2026-10-27,Google AI Overviews,Morrow & Grind,50,17,8,1.9
+2026-10-27,Google AI Overviews,Morrow & Grind,50,18,9,1.9
 2026-10-27,Google AI Overviews,Crema Journal,50,8,4,2.8
 2026-10-27,Google AI Mode,Brewline,50,12,7,1.9
 2026-10-27,Google AI Mode,Kettlebrook Roasters,50,18,12,3.0
 2026-10-27,Google AI Mode,Morrow & Grind,50,15,7,3.3
 2026-10-27,Google AI Mode,Crema Journal,50,8,4,2.8
-2026-10-27,Perplexity,Brewline,50,14,8,2.1
+2026-10-27,Perplexity,Brewline,50,13,8,2.1
 2026-10-27,Perplexity,Kettlebrook Roasters,50,23,15,1.3
 2026-10-27,Perplexity,Morrow & Grind,50,16,7,2.2
 2026-10-27,Perplexity,Crema Journal,50,8,3,3.1
@@ -2562,12 +2422,12 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-28,ChatGPT,Brewline,50,13,8,2.2
 2026-10-28,ChatGPT,Kettlebrook Roasters,50,20,13,3.0
 2026-10-28,ChatGPT,Morrow & Grind,50,16,8,2.4
-2026-10-28,ChatGPT,Crema Journal,50,9,4,3.1
+2026-10-28,ChatGPT,Crema Journal,50,8,3,3.1
 2026-10-28,Google AI Overviews,Brewline,50,13,7,1.7
 2026-10-28,Google AI Overviews,Kettlebrook Roasters,50,20,13,1.5
-2026-10-28,Google AI Overviews,Morrow & Grind,50,16,8,2.5
+2026-10-28,Google AI Overviews,Morrow & Grind,50,17,8,2.5
 2026-10-28,Google AI Overviews,Crema Journal,50,8,3,1.8
-2026-10-28,Google AI Mode,Brewline,50,12,7,2.9
+2026-10-28,Google AI Mode,Brewline,50,11,6,2.9
 2026-10-28,Google AI Mode,Kettlebrook Roasters,50,24,15,1.7
 2026-10-28,Google AI Mode,Morrow & Grind,50,13,6,1.9
 2026-10-28,Google AI Mode,Crema Journal,50,9,4,2.5
@@ -2595,7 +2455,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-29,Perplexity,Kettlebrook Roasters,50,21,14,2.0
 2026-10-29,Perplexity,Morrow & Grind,50,15,7,3.3
 2026-10-29,Perplexity,Crema Journal,50,10,5,2.8
-2026-10-29,Gemini,Brewline,50,11,7,2.9
+2026-10-29,Gemini,Brewline,50,10,6,2.9
 2026-10-29,Gemini,Kettlebrook Roasters,50,16,10,2.5
 2026-10-29,Gemini,Morrow & Grind,50,13,7,2.2
 2026-10-29,Gemini,Crema Journal,50,6,3,2.5
@@ -2607,7 +2467,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-30,Google AI Overviews,Kettlebrook Roasters,50,23,14,2.4
 2026-10-30,Google AI Overviews,Morrow & Grind,50,17,8,2.0
 2026-10-30,Google AI Overviews,Crema Journal,50,8,3,2.7
-2026-10-30,Google AI Mode,Brewline,50,11,6,1.8
+2026-10-30,Google AI Mode,Brewline,50,10,6,1.8
 2026-10-30,Google AI Mode,Kettlebrook Roasters,50,23,13,1.7
 2026-10-30,Google AI Mode,Morrow & Grind,50,13,7,1.8
 2026-10-30,Google AI Mode,Crema Journal,50,8,3,3.2
@@ -2625,21 +2485,21 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-10-31,ChatGPT,Crema Journal,50,8,3,2.5
 2026-10-31,Google AI Overviews,Brewline,50,15,8,1.6
 2026-10-31,Google AI Overviews,Kettlebrook Roasters,50,23,14,2.1
-2026-10-31,Google AI Overviews,Morrow & Grind,50,15,8,1.7
+2026-10-31,Google AI Overviews,Morrow & Grind,50,16,9,1.7
 2026-10-31,Google AI Overviews,Crema Journal,50,10,4,2.2
 2026-10-31,Google AI Mode,Brewline,50,11,6,2.2
 2026-10-31,Google AI Mode,Kettlebrook Roasters,50,23,14,2.2
-2026-10-31,Google AI Mode,Morrow & Grind,50,14,7,3.3
+2026-10-31,Google AI Mode,Morrow & Grind,50,15,8,3.3
 2026-10-31,Google AI Mode,Crema Journal,50,7,3,3.4
 2026-10-31,Perplexity,Brewline,50,14,8,3.3
 2026-10-31,Perplexity,Kettlebrook Roasters,50,21,13,2.6
-2026-10-31,Perplexity,Morrow & Grind,50,18,9,3.3
+2026-10-31,Perplexity,Morrow & Grind,50,19,10,3.3
 2026-10-31,Perplexity,Crema Journal,50,8,4,1.8
 2026-10-31,Gemini,Brewline,50,9,5,2.6
 2026-10-31,Gemini,Kettlebrook Roasters,50,17,11,1.6
 2026-10-31,Gemini,Morrow & Grind,50,13,6,1.6
 2026-10-31,Gemini,Crema Journal,50,8,4,2.2
-2026-11-01,ChatGPT,Brewline,50,12,6,2.0
+2026-11-01,ChatGPT,Brewline,50,11,6,2.0
 2026-11-01,ChatGPT,Kettlebrook Roasters,50,19,12,2.0
 2026-11-01,ChatGPT,Morrow & Grind,50,13,6,2.5
 2026-11-01,ChatGPT,Crema Journal,50,8,4,2.0
@@ -2659,11 +2519,11 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-01,Gemini,Kettlebrook Roasters,50,19,12,2.6
 2026-11-01,Gemini,Morrow & Grind,50,12,6,2.1
 2026-11-01,Gemini,Crema Journal,50,8,4,2.7
-2026-11-02,ChatGPT,Brewline,50,11,6,2.8
+2026-11-02,ChatGPT,Brewline,50,10,5,2.8
 2026-11-02,ChatGPT,Kettlebrook Roasters,50,22,13,2.5
 2026-11-02,ChatGPT,Morrow & Grind,50,17,8,3.3
 2026-11-02,ChatGPT,Crema Journal,50,8,4,3.2
-2026-11-02,Google AI Overviews,Brewline,50,16,8,2.0
+2026-11-02,Google AI Overviews,Brewline,50,15,8,2.0
 2026-11-02,Google AI Overviews,Kettlebrook Roasters,50,21,12,1.5
 2026-11-02,Google AI Overviews,Morrow & Grind,50,16,9,3.2
 2026-11-02,Google AI Overviews,Crema Journal,50,10,4,2.5
@@ -2677,13 +2537,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-02,Perplexity,Crema Journal,50,9,4,2.3
 2026-11-02,Gemini,Brewline,50,10,6,2.6
 2026-11-02,Gemini,Kettlebrook Roasters,50,17,11,2.4
-2026-11-02,Gemini,Morrow & Grind,50,11,6,2.2
+2026-11-02,Gemini,Morrow & Grind,50,12,6,2.2
 2026-11-02,Gemini,Crema Journal,50,6,3,1.8
-2026-11-03,ChatGPT,Brewline,50,11,6,2.2
+2026-11-03,ChatGPT,Brewline,50,10,5,2.2
 2026-11-03,ChatGPT,Kettlebrook Roasters,50,24,14,1.4
 2026-11-03,ChatGPT,Morrow & Grind,50,16,8,3.3
 2026-11-03,ChatGPT,Crema Journal,50,7,3,3.1
-2026-11-03,Google AI Overviews,Brewline,50,13,7,3.2
+2026-11-03,Google AI Overviews,Brewline,50,12,6,3.2
 2026-11-03,Google AI Overviews,Kettlebrook Roasters,50,22,14,2.4
 2026-11-03,Google AI Overviews,Morrow & Grind,50,18,9,3.0
 2026-11-03,Google AI Overviews,Crema Journal,50,8,4,2.1
@@ -2711,7 +2571,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-04,Google AI Mode,Kettlebrook Roasters,50,20,11,1.2
 2026-11-04,Google AI Mode,Morrow & Grind,50,16,8,2.3
 2026-11-04,Google AI Mode,Crema Journal,50,7,3,2.3
-2026-11-04,Perplexity,Brewline,50,14,7,3.1
+2026-11-04,Perplexity,Brewline,50,13,7,3.1
 2026-11-04,Perplexity,Kettlebrook Roasters,50,23,13,2.2
 2026-11-04,Perplexity,Morrow & Grind,50,16,8,2.3
 2026-11-04,Perplexity,Crema Journal,50,9,4,3.4
@@ -2733,7 +2593,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-05,Google AI Mode,Crema Journal,50,8,4,2.8
 2026-11-05,Perplexity,Brewline,50,14,8,1.9
 2026-11-05,Perplexity,Kettlebrook Roasters,50,23,13,1.3
-2026-11-05,Perplexity,Morrow & Grind,50,14,7,2.5
+2026-11-05,Perplexity,Morrow & Grind,50,15,7,2.5
 2026-11-05,Perplexity,Crema Journal,50,10,4,3.0
 2026-11-05,Gemini,Brewline,50,9,5,2.7
 2026-11-05,Gemini,Kettlebrook Roasters,50,17,11,2.4
@@ -2747,7 +2607,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-06,Google AI Overviews,Kettlebrook Roasters,50,23,13,1.4
 2026-11-06,Google AI Overviews,Morrow & Grind,50,16,7,3.4
 2026-11-06,Google AI Overviews,Crema Journal,50,10,4,2.7
-2026-11-06,Google AI Mode,Brewline,50,13,8,3.1
+2026-11-06,Google AI Mode,Brewline,50,12,7,3.1
 2026-11-06,Google AI Mode,Kettlebrook Roasters,50,19,12,1.7
 2026-11-06,Google AI Mode,Morrow & Grind,50,16,7,1.7
 2026-11-06,Google AI Mode,Crema Journal,50,8,4,2.7
@@ -2761,16 +2621,16 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-06,Gemini,Crema Journal,50,7,3,2.0
 2026-11-07,ChatGPT,Brewline,50,11,6,2.5
 2026-11-07,ChatGPT,Kettlebrook Roasters,50,19,12,2.2
-2026-11-07,ChatGPT,Morrow & Grind,50,15,8,2.8
+2026-11-07,ChatGPT,Morrow & Grind,50,16,8,2.8
 2026-11-07,ChatGPT,Crema Journal,50,8,4,2.1
 2026-11-07,Google AI Overviews,Brewline,50,13,7,2.2
 2026-11-07,Google AI Overviews,Kettlebrook Roasters,50,22,13,2.0
 2026-11-07,Google AI Overviews,Morrow & Grind,50,16,8,2.6
 2026-11-07,Google AI Overviews,Crema Journal,50,10,4,2.5
-2026-11-07,Google AI Mode,Brewline,50,12,6,3.1
+2026-11-07,Google AI Mode,Brewline,50,11,6,3.1
 2026-11-07,Google AI Mode,Kettlebrook Roasters,50,22,13,2.7
 2026-11-07,Google AI Mode,Morrow & Grind,50,14,7,2.7
-2026-11-07,Google AI Mode,Crema Journal,50,9,4,2.8
+2026-11-07,Google AI Mode,Crema Journal,50,8,3,2.8
 2026-11-07,Perplexity,Brewline,50,14,8,2.4
 2026-11-07,Perplexity,Kettlebrook Roasters,50,20,14,2.7
 2026-11-07,Perplexity,Morrow & Grind,50,16,8,1.6
@@ -2787,19 +2647,19 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-08,Google AI Overviews,Kettlebrook Roasters,50,26,17,1.3
 2026-11-08,Google AI Overviews,Morrow & Grind,50,15,7,2.2
 2026-11-08,Google AI Overviews,Crema Journal,50,8,4,2.0
-2026-11-08,Google AI Mode,Brewline,50,12,7,2.1
+2026-11-08,Google AI Mode,Brewline,50,11,7,2.1
 2026-11-08,Google AI Mode,Kettlebrook Roasters,50,21,14,1.3
 2026-11-08,Google AI Mode,Morrow & Grind,50,15,8,2.7
 2026-11-08,Google AI Mode,Crema Journal,50,7,3,2.6
-2026-11-08,Perplexity,Brewline,50,15,9,2.4
+2026-11-08,Perplexity,Brewline,50,14,8,2.4
 2026-11-08,Perplexity,Kettlebrook Roasters,50,21,13,2.6
 2026-11-08,Perplexity,Morrow & Grind,50,17,8,2.5
 2026-11-08,Perplexity,Crema Journal,50,8,4,1.9
 2026-11-08,Gemini,Brewline,50,11,6,2.5
 2026-11-08,Gemini,Kettlebrook Roasters,50,17,11,2.9
-2026-11-08,Gemini,Morrow & Grind,50,14,7,3.3
+2026-11-08,Gemini,Morrow & Grind,50,15,7,3.3
 2026-11-08,Gemini,Crema Journal,50,7,3,2.1
-2026-11-09,ChatGPT,Brewline,50,11,6,2.4
+2026-11-09,ChatGPT,Brewline,50,10,6,2.4
 2026-11-09,ChatGPT,Kettlebrook Roasters,50,23,15,2.3
 2026-11-09,ChatGPT,Morrow & Grind,50,14,7,2.4
 2026-11-09,ChatGPT,Crema Journal,50,8,4,2.2
@@ -2817,7 +2677,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-09,Perplexity,Crema Journal,50,8,3,1.9
 2026-11-09,Gemini,Brewline,50,10,5,1.7
 2026-11-09,Gemini,Kettlebrook Roasters,50,20,13,1.5
-2026-11-09,Gemini,Morrow & Grind,50,12,6,3.0
+2026-11-09,Gemini,Morrow & Grind,50,13,7,3.0
 2026-11-09,Gemini,Crema Journal,50,7,3,1.9
 2026-11-10,ChatGPT,Brewline,50,13,7,2.3
 2026-11-10,ChatGPT,Kettlebrook Roasters,50,23,13,2.0
@@ -2825,15 +2685,15 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-10,ChatGPT,Crema Journal,50,9,4,2.2
 2026-11-10,Google AI Overviews,Brewline,50,13,8,2.2
 2026-11-10,Google AI Overviews,Kettlebrook Roasters,50,26,17,1.8
-2026-11-10,Google AI Overviews,Morrow & Grind,50,17,8,1.9
+2026-11-10,Google AI Overviews,Morrow & Grind,50,18,8,1.9
 2026-11-10,Google AI Overviews,Crema Journal,50,8,4,3.4
 2026-11-10,Google AI Mode,Brewline,50,13,7,2.3
 2026-11-10,Google AI Mode,Kettlebrook Roasters,50,21,13,2.8
-2026-11-10,Google AI Mode,Morrow & Grind,50,15,8,1.9
+2026-11-10,Google AI Mode,Morrow & Grind,50,16,8,1.9
 2026-11-10,Google AI Mode,Crema Journal,50,8,4,2.6
 2026-11-10,Perplexity,Brewline,50,14,8,3.2
 2026-11-10,Perplexity,Kettlebrook Roasters,50,26,16,1.7
-2026-11-10,Perplexity,Morrow & Grind,50,18,8,2.7
+2026-11-10,Perplexity,Morrow & Grind,50,19,9,2.7
 2026-11-10,Perplexity,Crema Journal,50,10,4,2.2
 2026-11-10,Gemini,Brewline,50,10,6,1.7
 2026-11-10,Gemini,Kettlebrook Roasters,50,16,10,2.0
@@ -2855,15 +2715,15 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-11,Perplexity,Kettlebrook Roasters,50,21,13,1.3
 2026-11-11,Perplexity,Morrow & Grind,50,17,8,2.9
 2026-11-11,Perplexity,Crema Journal,50,9,4,1.9
-2026-11-11,Gemini,Brewline,50,11,6,2.0
+2026-11-11,Gemini,Brewline,50,10,6,2.0
 2026-11-11,Gemini,Kettlebrook Roasters,50,19,13,2.8
 2026-11-11,Gemini,Morrow & Grind,50,13,7,3.3
 2026-11-11,Gemini,Crema Journal,50,7,3,2.5
-2026-11-12,ChatGPT,Brewline,50,12,6,1.8
+2026-11-12,ChatGPT,Brewline,50,11,5,1.8
 2026-11-12,ChatGPT,Kettlebrook Roasters,50,19,11,1.6
-2026-11-12,ChatGPT,Morrow & Grind,50,13,6,2.4
+2026-11-12,ChatGPT,Morrow & Grind,50,14,7,2.4
 2026-11-12,ChatGPT,Crema Journal,50,8,3,3.1
-2026-11-12,Google AI Overviews,Brewline,50,16,8,2.8
+2026-11-12,Google AI Overviews,Brewline,50,15,8,2.8
 2026-11-12,Google AI Overviews,Kettlebrook Roasters,50,26,17,2.3
 2026-11-12,Google AI Overviews,Morrow & Grind,50,18,9,3.1
 2026-11-12,Google AI Overviews,Crema Journal,50,9,4,2.3
@@ -2883,7 +2743,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-13,ChatGPT,Kettlebrook Roasters,50,18,10,2.2
 2026-11-13,ChatGPT,Morrow & Grind,50,15,8,2.9
 2026-11-13,ChatGPT,Crema Journal,50,7,3,2.7
-2026-11-13,Google AI Overviews,Brewline,50,15,8,3.1
+2026-11-13,Google AI Overviews,Brewline,50,14,8,3.1
 2026-11-13,Google AI Overviews,Kettlebrook Roasters,50,23,13,2.3
 2026-11-13,Google AI Overviews,Morrow & Grind,50,19,9,2.4
 2026-11-13,Google AI Overviews,Crema Journal,50,8,4,1.8
@@ -2893,7 +2753,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-13,Google AI Mode,Crema Journal,50,8,3,2.5
 2026-11-13,Perplexity,Brewline,50,12,7,1.7
 2026-11-13,Perplexity,Kettlebrook Roasters,50,21,12,3.0
-2026-11-13,Perplexity,Morrow & Grind,50,14,7,1.6
+2026-11-13,Perplexity,Morrow & Grind,50,15,7,1.6
 2026-11-13,Perplexity,Crema Journal,50,10,4,3.0
 2026-11-13,Gemini,Brewline,50,12,6,2.7
 2026-11-13,Gemini,Kettlebrook Roasters,50,16,11,2.5
@@ -2903,7 +2763,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-14,ChatGPT,Kettlebrook Roasters,50,19,12,2.1
 2026-11-14,ChatGPT,Morrow & Grind,50,13,7,3.4
 2026-11-14,ChatGPT,Crema Journal,50,7,3,2.3
-2026-11-14,Google AI Overviews,Brewline,50,14,7,3.3
+2026-11-14,Google AI Overviews,Brewline,50,13,7,3.3
 2026-11-14,Google AI Overviews,Kettlebrook Roasters,50,26,17,2.3
 2026-11-14,Google AI Overviews,Morrow & Grind,50,19,9,2.6
 2026-11-14,Google AI Overviews,Crema Journal,50,9,4,3.3
@@ -2911,15 +2771,15 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-14,Google AI Mode,Kettlebrook Roasters,50,21,14,1.5
 2026-11-14,Google AI Mode,Morrow & Grind,50,13,6,2.5
 2026-11-14,Google AI Mode,Crema Journal,50,7,3,2.1
-2026-11-14,Perplexity,Brewline,50,14,7,1.7
+2026-11-14,Perplexity,Brewline,50,13,6,1.7
 2026-11-14,Perplexity,Kettlebrook Roasters,50,24,15,1.8
 2026-11-14,Perplexity,Morrow & Grind,50,15,7,3.3
 2026-11-14,Perplexity,Crema Journal,50,9,4,2.4
 2026-11-14,Gemini,Brewline,50,11,6,2.7
 2026-11-14,Gemini,Kettlebrook Roasters,50,17,11,1.3
-2026-11-14,Gemini,Morrow & Grind,50,11,5,3.4
+2026-11-14,Gemini,Morrow & Grind,50,12,6,3.4
 2026-11-14,Gemini,Crema Journal,50,6,3,2.5
-2026-11-15,ChatGPT,Brewline,50,14,7,2.9
+2026-11-15,ChatGPT,Brewline,50,13,7,2.9
 2026-11-15,ChatGPT,Kettlebrook Roasters,50,21,14,1.5
 2026-11-15,ChatGPT,Morrow & Grind,50,17,8,3.0
 2026-11-15,ChatGPT,Crema Journal,50,9,4,3.2
@@ -2951,7 +2811,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-16,Google AI Mode,Kettlebrook Roasters,50,21,12,2.5
 2026-11-16,Google AI Mode,Morrow & Grind,50,15,8,2.0
 2026-11-16,Google AI Mode,Crema Journal,50,8,4,2.4
-2026-11-16,Perplexity,Brewline,50,13,7,3.2
+2026-11-16,Perplexity,Brewline,50,12,6,3.2
 2026-11-16,Perplexity,Kettlebrook Roasters,50,21,13,2.9
 2026-11-16,Perplexity,Morrow & Grind,50,17,9,2.4
 2026-11-16,Perplexity,Crema Journal,50,8,3,2.0
@@ -2973,7 +2833,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-17,Google AI Mode,Crema Journal,50,8,4,2.2
 2026-11-17,Perplexity,Brewline,50,12,7,1.7
 2026-11-17,Perplexity,Kettlebrook Roasters,50,26,16,1.8
-2026-11-17,Perplexity,Morrow & Grind,50,18,8,1.8
+2026-11-17,Perplexity,Morrow & Grind,50,19,9,1.8
 2026-11-17,Perplexity,Crema Journal,50,10,4,2.8
 2026-11-17,Gemini,Brewline,50,11,6,2.8
 2026-11-17,Gemini,Kettlebrook Roasters,50,19,12,2.3
@@ -2985,14 +2845,14 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-18,ChatGPT,Crema Journal,50,8,3,2.7
 2026-11-18,Google AI Overviews,Brewline,50,13,7,1.8
 2026-11-18,Google AI Overviews,Kettlebrook Roasters,50,26,16,2.6
-2026-11-18,Google AI Overviews,Morrow & Grind,50,14,7,2.8
+2026-11-18,Google AI Overviews,Morrow & Grind,50,15,8,2.8
 2026-11-18,Google AI Overviews,Crema Journal,50,10,5,3.0
 2026-11-18,Google AI Mode,Brewline,50,13,8,1.9
 2026-11-18,Google AI Mode,Kettlebrook Roasters,50,18,11,1.2
 2026-11-18,Google AI Mode,Morrow & Grind,50,13,7,3.4
 2026-11-18,Google AI Mode,Crema Journal,50,9,4,2.3
-2026-11-18,Perplexity,Brewline,50,12,6,3.3
-2026-11-18,Perplexity,Kettlebrook Roasters,50,26,16,2.7
+2026-11-18,Perplexity,Brewline,50,11,6,3.3
+2026-11-18,Perplexity,Kettlebrook Roasters,50,25,15,2.7
 2026-11-18,Perplexity,Morrow & Grind,50,18,8,2.8
 2026-11-18,Perplexity,Crema Journal,50,8,4,3.2
 2026-11-18,Gemini,Brewline,50,9,5,1.7
@@ -3003,7 +2863,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-19,ChatGPT,Kettlebrook Roasters,50,23,15,1.2
 2026-11-19,ChatGPT,Morrow & Grind,50,13,6,3.2
 2026-11-19,ChatGPT,Crema Journal,50,7,3,2.6
-2026-11-19,Google AI Overviews,Brewline,50,15,9,3.4
+2026-11-19,Google AI Overviews,Brewline,50,14,8,3.4
 2026-11-19,Google AI Overviews,Kettlebrook Roasters,50,21,14,2.0
 2026-11-19,Google AI Overviews,Morrow & Grind,50,14,7,1.9
 2026-11-19,Google AI Overviews,Crema Journal,50,10,4,2.1
@@ -3015,7 +2875,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-19,Perplexity,Kettlebrook Roasters,50,26,17,2.1
 2026-11-19,Perplexity,Morrow & Grind,50,18,9,2.1
 2026-11-19,Perplexity,Crema Journal,50,8,3,3.3
-2026-11-19,Gemini,Brewline,50,10,6,2.9
+2026-11-19,Gemini,Brewline,50,9,5,2.9
 2026-11-19,Gemini,Kettlebrook Roasters,50,17,10,2.0
 2026-11-19,Gemini,Morrow & Grind,50,12,7,3.1
 2026-11-19,Gemini,Crema Journal,50,7,3,2.2
@@ -3047,7 +2907,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-21,Google AI Overviews,Kettlebrook Roasters,50,21,13,2.1
 2026-11-21,Google AI Overviews,Morrow & Grind,50,18,9,3.1
 2026-11-21,Google AI Overviews,Crema Journal,50,9,4,1.8
-2026-11-21,Google AI Mode,Brewline,50,14,8,3.4
+2026-11-21,Google AI Mode,Brewline,50,13,8,3.4
 2026-11-21,Google AI Mode,Kettlebrook Roasters,50,20,13,2.3
 2026-11-21,Google AI Mode,Morrow & Grind,50,16,9,2.0
 2026-11-21,Google AI Mode,Crema Journal,50,7,3,2.4
@@ -3059,15 +2919,15 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-21,Gemini,Kettlebrook Roasters,50,17,11,2.5
 2026-11-21,Gemini,Morrow & Grind,50,14,8,3.0
 2026-11-21,Gemini,Crema Journal,50,7,3,3.1
-2026-11-22,ChatGPT,Brewline,50,13,8,2.5
+2026-11-22,ChatGPT,Brewline,50,12,7,2.5
 2026-11-22,ChatGPT,Kettlebrook Roasters,50,22,15,2.2
 2026-11-22,ChatGPT,Morrow & Grind,50,13,7,2.4
 2026-11-22,ChatGPT,Crema Journal,50,9,4,2.6
-2026-11-22,Google AI Overviews,Brewline,50,13,7,1.9
+2026-11-22,Google AI Overviews,Brewline,50,12,6,1.9
 2026-11-22,Google AI Overviews,Kettlebrook Roasters,50,22,14,2.1
 2026-11-22,Google AI Overviews,Morrow & Grind,50,18,10,3.2
 2026-11-22,Google AI Overviews,Crema Journal,50,9,4,2.0
-2026-11-22,Google AI Mode,Brewline,50,14,7,2.3
+2026-11-22,Google AI Mode,Brewline,50,13,6,2.3
 2026-11-22,Google AI Mode,Kettlebrook Roasters,50,24,15,1.6
 2026-11-22,Google AI Mode,Morrow & Grind,50,13,6,3.3
 2026-11-22,Google AI Mode,Crema Journal,50,9,4,2.7
@@ -3083,13 +2943,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-23,ChatGPT,Kettlebrook Roasters,50,22,15,2.8
 2026-11-23,ChatGPT,Morrow & Grind,50,16,8,2.3
 2026-11-23,ChatGPT,Crema Journal,50,9,4,1.8
-2026-11-23,Google AI Overviews,Brewline,50,14,8,2.7
+2026-11-23,Google AI Overviews,Brewline,50,13,7,2.7
 2026-11-23,Google AI Overviews,Kettlebrook Roasters,50,27,16,1.4
 2026-11-23,Google AI Overviews,Morrow & Grind,50,19,9,3.0
 2026-11-23,Google AI Overviews,Crema Journal,50,10,5,2.5
 2026-11-23,Google AI Mode,Brewline,50,13,8,2.9
 2026-11-23,Google AI Mode,Kettlebrook Roasters,50,21,12,2.2
-2026-11-23,Google AI Mode,Morrow & Grind,50,13,6,1.9
+2026-11-23,Google AI Mode,Morrow & Grind,50,14,7,1.9
 2026-11-23,Google AI Mode,Crema Journal,50,9,4,1.8
 2026-11-23,Perplexity,Brewline,50,13,7,2.6
 2026-11-23,Perplexity,Kettlebrook Roasters,50,22,13,2.0
@@ -3101,7 +2961,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-23,Gemini,Crema Journal,50,6,3,2.0
 2026-11-24,ChatGPT,Brewline,50,12,7,2.6
 2026-11-24,ChatGPT,Kettlebrook Roasters,50,20,12,2.8
-2026-11-24,ChatGPT,Morrow & Grind,50,15,8,2.7
+2026-11-24,ChatGPT,Morrow & Grind,50,16,8,2.7
 2026-11-24,ChatGPT,Crema Journal,50,9,4,2.8
 2026-11-24,Google AI Overviews,Brewline,50,14,7,2.6
 2026-11-24,Google AI Overviews,Kettlebrook Roasters,50,25,17,2.7
@@ -3113,7 +2973,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-24,Google AI Mode,Crema Journal,50,8,3,2.0
 2026-11-24,Perplexity,Brewline,50,12,7,2.7
 2026-11-24,Perplexity,Kettlebrook Roasters,50,26,16,1.7
-2026-11-24,Perplexity,Morrow & Grind,50,17,8,3.3
+2026-11-24,Perplexity,Morrow & Grind,50,18,9,3.3
 2026-11-24,Perplexity,Crema Journal,50,8,3,3.4
 2026-11-24,Gemini,Brewline,50,9,5,3.2
 2026-11-24,Gemini,Kettlebrook Roasters,50,17,11,2.9
@@ -3123,7 +2983,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-25,ChatGPT,Kettlebrook Roasters,50,19,11,2.5
 2026-11-25,ChatGPT,Morrow & Grind,50,13,6,2.3
 2026-11-25,ChatGPT,Crema Journal,50,7,3,1.8
-2026-11-25,Google AI Overviews,Brewline,50,15,8,3.3
+2026-11-25,Google AI Overviews,Brewline,50,14,8,3.3
 2026-11-25,Google AI Overviews,Kettlebrook Roasters,50,24,14,1.8
 2026-11-25,Google AI Overviews,Morrow & Grind,50,18,10,2.0
 2026-11-25,Google AI Overviews,Crema Journal,50,10,5,3.1
@@ -3156,8 +3016,8 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-26,Perplexity,Morrow & Grind,50,14,7,3.1
 2026-11-26,Perplexity,Crema Journal,50,10,4,3.3
 2026-11-26,Gemini,Brewline,50,10,6,2.0
-2026-11-26,Gemini,Kettlebrook Roasters,50,17,10,2.5
-2026-11-26,Gemini,Morrow & Grind,50,11,5,2.2
+2026-11-26,Gemini,Kettlebrook Roasters,50,16,10,2.5
+2026-11-26,Gemini,Morrow & Grind,50,12,6,2.2
 2026-11-26,Gemini,Crema Journal,50,6,2,2.7
 2026-11-27,ChatGPT,Brewline,50,12,7,2.0
 2026-11-27,ChatGPT,Kettlebrook Roasters,50,21,13,2.1
@@ -3171,13 +3031,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-27,Google AI Mode,Kettlebrook Roasters,50,19,12,2.0
 2026-11-27,Google AI Mode,Morrow & Grind,50,15,7,2.6
 2026-11-27,Google AI Mode,Crema Journal,50,7,3,2.6
-2026-11-27,Perplexity,Brewline,50,16,10,2.1
+2026-11-27,Perplexity,Brewline,50,15,9,2.1
 2026-11-27,Perplexity,Kettlebrook Roasters,50,25,16,1.5
 2026-11-27,Perplexity,Morrow & Grind,50,15,8,1.8
 2026-11-27,Perplexity,Crema Journal,50,10,4,2.1
 2026-11-27,Gemini,Brewline,50,10,6,2.1
-2026-11-27,Gemini,Kettlebrook Roasters,50,19,11,1.2
-2026-11-27,Gemini,Morrow & Grind,50,13,6,3.2
+2026-11-27,Gemini,Kettlebrook Roasters,50,18,10,1.2
+2026-11-27,Gemini,Morrow & Grind,50,14,7,3.2
 2026-11-27,Gemini,Crema Journal,50,7,3,2.1
 2026-11-28,ChatGPT,Brewline,50,12,7,1.8
 2026-11-28,ChatGPT,Kettlebrook Roasters,50,24,16,2.9
@@ -3189,7 +3049,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-28,Google AI Overviews,Crema Journal,50,10,5,3.3
 2026-11-28,Google AI Mode,Brewline,50,13,7,2.6
 2026-11-28,Google AI Mode,Kettlebrook Roasters,50,20,11,2.5
-2026-11-28,Google AI Mode,Morrow & Grind,50,12,6,2.8
+2026-11-28,Google AI Mode,Morrow & Grind,50,13,7,2.8
 2026-11-28,Google AI Mode,Crema Journal,50,8,4,1.8
 2026-11-28,Perplexity,Brewline,50,12,7,3.3
 2026-11-28,Perplexity,Kettlebrook Roasters,50,24,14,1.5
@@ -3199,7 +3059,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-28,Gemini,Kettlebrook Roasters,50,18,10,1.4
 2026-11-28,Gemini,Morrow & Grind,50,12,7,3.0
 2026-11-28,Gemini,Crema Journal,50,6,3,2.5
-2026-11-29,ChatGPT,Brewline,50,12,7,2.8
+2026-11-29,ChatGPT,Brewline,50,11,6,2.8
 2026-11-29,ChatGPT,Kettlebrook Roasters,50,22,15,2.7
 2026-11-29,ChatGPT,Morrow & Grind,50,16,8,1.7
 2026-11-29,ChatGPT,Crema Journal,50,8,3,2.6
@@ -3211,7 +3071,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-29,Google AI Mode,Kettlebrook Roasters,50,23,13,2.1
 2026-11-29,Google AI Mode,Morrow & Grind,50,13,6,1.6
 2026-11-29,Google AI Mode,Crema Journal,50,7,3,2.4
-2026-11-29,Perplexity,Brewline,50,15,8,1.9
+2026-11-29,Perplexity,Brewline,50,14,7,1.9
 2026-11-29,Perplexity,Kettlebrook Roasters,50,21,12,1.8
 2026-11-29,Perplexity,Morrow & Grind,50,14,7,1.7
 2026-11-29,Perplexity,Crema Journal,50,10,5,3.2
@@ -3223,7 +3083,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-30,ChatGPT,Kettlebrook Roasters,50,21,12,2.2
 2026-11-30,ChatGPT,Morrow & Grind,50,16,8,3.3
 2026-11-30,ChatGPT,Crema Journal,50,8,4,1.8
-2026-11-30,Google AI Overviews,Brewline,50,14,7,2.3
+2026-11-30,Google AI Overviews,Brewline,50,13,7,2.3
 2026-11-30,Google AI Overviews,Kettlebrook Roasters,50,24,15,1.2
 2026-11-30,Google AI Overviews,Morrow & Grind,50,17,8,2.6
 2026-11-30,Google AI Overviews,Crema Journal,50,9,4,3.1
@@ -3231,7 +3091,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-30,Google AI Mode,Kettlebrook Roasters,50,19,11,1.4
 2026-11-30,Google AI Mode,Morrow & Grind,50,13,7,3.0
 2026-11-30,Google AI Mode,Crema Journal,50,8,4,2.5
-2026-11-30,Perplexity,Brewline,50,16,10,3.2
+2026-11-30,Perplexity,Brewline,50,15,9,3.2
 2026-11-30,Perplexity,Kettlebrook Roasters,50,21,12,2.7
 2026-11-30,Perplexity,Morrow & Grind,50,17,8,2.2
 2026-11-30,Perplexity,Crema Journal,50,8,4,2.9
@@ -3241,7 +3101,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-11-30,Gemini,Crema Journal,50,6,2,3.4
 2026-12-01,ChatGPT,Brewline,50,13,7,2.8
 2026-12-01,ChatGPT,Kettlebrook Roasters,50,19,11,2.4
-2026-12-01,ChatGPT,Morrow & Grind,50,15,8,2.0
+2026-12-01,ChatGPT,Morrow & Grind,50,16,9,2.0
 2026-12-01,ChatGPT,Crema Journal,50,7,3,3.3
 2026-12-01,Google AI Overviews,Brewline,50,14,8,2.3
 2026-12-01,Google AI Overviews,Kettlebrook Roasters,50,26,16,1.9
@@ -3253,7 +3113,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-01,Google AI Mode,Crema Journal,50,8,3,2.7
 2026-12-01,Perplexity,Brewline,50,12,6,2.5
 2026-12-01,Perplexity,Kettlebrook Roasters,50,26,17,2.5
-2026-12-01,Perplexity,Morrow & Grind,50,14,7,2.0
+2026-12-01,Perplexity,Morrow & Grind,50,15,8,2.0
 2026-12-01,Perplexity,Crema Journal,50,9,4,2.9
 2026-12-01,Gemini,Brewline,50,9,5,1.6
 2026-12-01,Gemini,Kettlebrook Roasters,50,18,10,2.2
@@ -3295,7 +3155,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-03,Perplexity,Kettlebrook Roasters,50,24,15,2.5
 2026-12-03,Perplexity,Morrow & Grind,50,14,7,2.6
 2026-12-03,Perplexity,Crema Journal,50,10,5,2.9
-2026-12-03,Gemini,Brewline,50,11,6,1.9
+2026-12-03,Gemini,Brewline,50,10,6,1.9
 2026-12-03,Gemini,Kettlebrook Roasters,50,20,13,2.4
 2026-12-03,Gemini,Morrow & Grind,50,13,7,1.7
 2026-12-03,Gemini,Crema Journal,50,7,3,2.5
@@ -3303,7 +3163,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-04,ChatGPT,Kettlebrook Roasters,50,20,12,2.6
 2026-12-04,ChatGPT,Morrow & Grind,50,15,7,2.3
 2026-12-04,ChatGPT,Crema Journal,50,8,4,1.7
-2026-12-04,Google AI Overviews,Brewline,50,13,7,3.4
+2026-12-04,Google AI Overviews,Brewline,50,12,7,3.4
 2026-12-04,Google AI Overviews,Kettlebrook Roasters,50,28,16,2.1
 2026-12-04,Google AI Overviews,Morrow & Grind,50,14,6,2.6
 2026-12-04,Google AI Overviews,Crema Journal,50,10,4,3.1
@@ -3324,8 +3184,8 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-05,ChatGPT,Morrow & Grind,50,16,8,3.4
 2026-12-05,ChatGPT,Crema Journal,50,8,3,2.6
 2026-12-05,Google AI Overviews,Brewline,50,14,8,2.0
-2026-12-05,Google AI Overviews,Kettlebrook Roasters,50,28,16,1.8
-2026-12-05,Google AI Overviews,Morrow & Grind,50,15,7,2.6
+2026-12-05,Google AI Overviews,Kettlebrook Roasters,50,27,15,1.8
+2026-12-05,Google AI Overviews,Morrow & Grind,50,16,8,2.6
 2026-12-05,Google AI Overviews,Crema Journal,50,10,4,2.5
 2026-12-05,Google AI Mode,Brewline,50,13,8,2.8
 2026-12-05,Google AI Mode,Kettlebrook Roasters,50,23,15,2.6
@@ -3335,7 +3195,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-05,Perplexity,Kettlebrook Roasters,50,20,13,1.7
 2026-12-05,Perplexity,Morrow & Grind,50,14,6,2.2
 2026-12-05,Perplexity,Crema Journal,50,9,4,2.4
-2026-12-05,Gemini,Brewline,50,11,6,2.3
+2026-12-05,Gemini,Brewline,50,10,5,2.3
 2026-12-05,Gemini,Kettlebrook Roasters,50,20,12,2.3
 2026-12-05,Gemini,Morrow & Grind,50,11,5,2.6
 2026-12-05,Gemini,Crema Journal,50,6,3,2.9
@@ -3349,17 +3209,17 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-06,Google AI Overviews,Crema Journal,50,10,5,1.9
 2026-12-06,Google AI Mode,Brewline,50,13,7,2.3
 2026-12-06,Google AI Mode,Kettlebrook Roasters,50,22,12,2.9
-2026-12-06,Google AI Mode,Morrow & Grind,50,12,6,2.3
+2026-12-06,Google AI Mode,Morrow & Grind,50,13,6,2.3
 2026-12-06,Google AI Mode,Crema Journal,50,9,4,2.1
 2026-12-06,Perplexity,Brewline,50,12,7,3.0
 2026-12-06,Perplexity,Kettlebrook Roasters,50,25,16,2.7
-2026-12-06,Perplexity,Morrow & Grind,50,15,7,2.7
+2026-12-06,Perplexity,Morrow & Grind,50,16,7,2.7
 2026-12-06,Perplexity,Crema Journal,50,9,4,2.0
 2026-12-06,Gemini,Brewline,50,12,6,3.0
 2026-12-06,Gemini,Kettlebrook Roasters,50,17,10,1.4
 2026-12-06,Gemini,Morrow & Grind,50,10,5,2.0
 2026-12-06,Gemini,Crema Journal,50,6,2,2.1
-2026-12-07,ChatGPT,Brewline,50,13,7,3.4
+2026-12-07,ChatGPT,Brewline,50,12,6,3.4
 2026-12-07,ChatGPT,Kettlebrook Roasters,50,24,15,2.8
 2026-12-07,ChatGPT,Morrow & Grind,50,14,7,2.6
 2026-12-07,ChatGPT,Crema Journal,50,8,4,2.3
@@ -3383,9 +3243,9 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-08,ChatGPT,Kettlebrook Roasters,50,20,13,1.8
 2026-12-08,ChatGPT,Morrow & Grind,50,16,7,3.1
 2026-12-08,ChatGPT,Crema Journal,50,9,4,2.8
-2026-12-08,Google AI Overviews,Brewline,50,14,7,2.4
+2026-12-08,Google AI Overviews,Brewline,50,13,6,2.4
 2026-12-08,Google AI Overviews,Kettlebrook Roasters,50,27,17,2.8
-2026-12-08,Google AI Overviews,Morrow & Grind,50,17,8,2.0
+2026-12-08,Google AI Overviews,Morrow & Grind,50,18,8,2.0
 2026-12-08,Google AI Overviews,Crema Journal,50,8,3,2.9
 2026-12-08,Google AI Mode,Brewline,50,14,7,2.6
 2026-12-08,Google AI Mode,Kettlebrook Roasters,50,24,14,2.6
@@ -3417,7 +3277,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-09,Perplexity,Crema Journal,50,8,3,2.6
 2026-12-09,Gemini,Brewline,50,11,6,2.5
 2026-12-09,Gemini,Kettlebrook Roasters,50,19,11,2.9
-2026-12-09,Gemini,Morrow & Grind,50,13,7,2.9
+2026-12-09,Gemini,Morrow & Grind,50,14,7,2.9
 2026-12-09,Gemini,Crema Journal,50,6,3,2.2
 2026-12-10,ChatGPT,Brewline,50,13,6,1.9
 2026-12-10,ChatGPT,Kettlebrook Roasters,50,20,13,1.6
@@ -3431,7 +3291,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-10,Google AI Mode,Kettlebrook Roasters,50,23,14,1.9
 2026-12-10,Google AI Mode,Morrow & Grind,50,14,6,2.0
 2026-12-10,Google AI Mode,Crema Journal,50,8,3,2.4
-2026-12-10,Perplexity,Brewline,50,15,7,2.7
+2026-12-10,Perplexity,Brewline,50,14,7,2.7
 2026-12-10,Perplexity,Kettlebrook Roasters,50,24,14,2.8
 2026-12-10,Perplexity,Morrow & Grind,50,14,8,2.9
 2026-12-10,Perplexity,Crema Journal,50,10,5,3.4
@@ -3441,7 +3301,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-10,Gemini,Crema Journal,50,7,3,1.9
 2026-12-11,ChatGPT,Brewline,50,13,7,2.8
 2026-12-11,ChatGPT,Kettlebrook Roasters,50,20,11,2.0
-2026-12-11,ChatGPT,Morrow & Grind,50,13,6,1.9
+2026-12-11,ChatGPT,Morrow & Grind,50,14,7,1.9
 2026-12-11,ChatGPT,Crema Journal,50,7,3,2.5
 2026-12-11,Google AI Overviews,Brewline,50,14,8,2.5
 2026-12-11,Google AI Overviews,Kettlebrook Roasters,50,26,16,1.7
@@ -3451,7 +3311,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-11,Google AI Mode,Kettlebrook Roasters,50,20,12,2.0
 2026-12-11,Google AI Mode,Morrow & Grind,50,15,7,2.4
 2026-12-11,Google AI Mode,Crema Journal,50,9,4,2.7
-2026-12-11,Perplexity,Brewline,50,13,8,3.0
+2026-12-11,Perplexity,Brewline,50,12,7,3.0
 2026-12-11,Perplexity,Kettlebrook Roasters,50,23,15,1.5
 2026-12-11,Perplexity,Morrow & Grind,50,18,9,2.9
 2026-12-11,Perplexity,Crema Journal,50,9,4,1.8
@@ -3463,7 +3323,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-12,ChatGPT,Kettlebrook Roasters,50,19,12,1.2
 2026-12-12,ChatGPT,Morrow & Grind,50,16,8,2.8
 2026-12-12,ChatGPT,Crema Journal,50,7,3,2.3
-2026-12-12,Google AI Overviews,Brewline,50,17,9,2.7
+2026-12-12,Google AI Overviews,Brewline,50,16,9,2.7
 2026-12-12,Google AI Overviews,Kettlebrook Roasters,50,24,15,2.4
 2026-12-12,Google AI Overviews,Morrow & Grind,50,15,8,1.9
 2026-12-12,Google AI Overviews,Crema Journal,50,8,4,2.9
@@ -3471,13 +3331,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-12,Google AI Mode,Kettlebrook Roasters,50,21,13,2.1
 2026-12-12,Google AI Mode,Morrow & Grind,50,15,8,2.7
 2026-12-12,Google AI Mode,Crema Journal,50,9,4,3.3
-2026-12-12,Perplexity,Brewline,50,13,7,3.1
-2026-12-12,Perplexity,Kettlebrook Roasters,50,27,15,2.9
+2026-12-12,Perplexity,Brewline,50,12,6,3.1
+2026-12-12,Perplexity,Kettlebrook Roasters,50,26,15,2.9
 2026-12-12,Perplexity,Morrow & Grind,50,18,9,3.1
 2026-12-12,Perplexity,Crema Journal,50,9,4,3.2
 2026-12-12,Gemini,Brewline,50,11,6,2.2
 2026-12-12,Gemini,Kettlebrook Roasters,50,18,12,1.3
-2026-12-12,Gemini,Morrow & Grind,50,11,5,3.0
+2026-12-12,Gemini,Morrow & Grind,50,12,6,3.0
 2026-12-12,Gemini,Crema Journal,50,7,3,2.9
 2026-12-13,ChatGPT,Brewline,50,11,5,2.3
 2026-12-13,ChatGPT,Kettlebrook Roasters,50,18,10,2.4
@@ -3487,7 +3347,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-13,Google AI Overviews,Kettlebrook Roasters,50,28,16,1.9
 2026-12-13,Google AI Overviews,Morrow & Grind,50,19,9,1.9
 2026-12-13,Google AI Overviews,Crema Journal,50,9,4,3.0
-2026-12-13,Google AI Mode,Brewline,50,14,7,2.0
+2026-12-13,Google AI Mode,Brewline,50,13,7,2.0
 2026-12-13,Google AI Mode,Kettlebrook Roasters,50,22,14,2.8
 2026-12-13,Google AI Mode,Morrow & Grind,50,12,6,3.1
 2026-12-13,Google AI Mode,Crema Journal,50,9,4,3.2
@@ -3497,13 +3357,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-13,Perplexity,Crema Journal,50,9,4,2.9
 2026-12-13,Gemini,Brewline,50,10,5,3.2
 2026-12-13,Gemini,Kettlebrook Roasters,50,20,12,2.1
-2026-12-13,Gemini,Morrow & Grind,50,11,5,2.9
+2026-12-13,Gemini,Morrow & Grind,50,12,6,2.9
 2026-12-13,Gemini,Crema Journal,50,6,3,1.8
 2026-12-14,ChatGPT,Brewline,50,11,6,2.4
 2026-12-14,ChatGPT,Kettlebrook Roasters,50,23,14,1.8
 2026-12-14,ChatGPT,Morrow & Grind,50,16,8,2.8
 2026-12-14,ChatGPT,Crema Journal,50,9,4,2.4
-2026-12-14,Google AI Overviews,Brewline,50,17,9,2.4
+2026-12-14,Google AI Overviews,Brewline,50,16,8,2.4
 2026-12-14,Google AI Overviews,Kettlebrook Roasters,50,23,14,2.5
 2026-12-14,Google AI Overviews,Morrow & Grind,50,16,9,3.3
 2026-12-14,Google AI Overviews,Crema Journal,50,8,3,2.9
@@ -3525,7 +3385,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-15,ChatGPT,Crema Journal,50,9,4,3.1
 2026-12-15,Google AI Overviews,Brewline,50,16,8,2.6
 2026-12-15,Google AI Overviews,Kettlebrook Roasters,50,27,17,1.4
-2026-12-15,Google AI Overviews,Morrow & Grind,50,17,9,1.7
+2026-12-15,Google AI Overviews,Morrow & Grind,50,18,9,1.7
 2026-12-15,Google AI Overviews,Crema Journal,50,10,5,2.6
 2026-12-15,Google AI Mode,Brewline,50,13,7,2.5
 2026-12-15,Google AI Mode,Kettlebrook Roasters,50,23,15,1.3
@@ -3533,7 +3393,7 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-15,Google AI Mode,Crema Journal,50,8,4,2.1
 2026-12-15,Perplexity,Brewline,50,12,7,2.0
 2026-12-15,Perplexity,Kettlebrook Roasters,50,22,15,1.4
-2026-12-15,Perplexity,Morrow & Grind,50,13,7,3.3
+2026-12-15,Perplexity,Morrow & Grind,50,14,7,3.3
 2026-12-15,Perplexity,Crema Journal,50,9,4,1.7
 2026-12-15,Gemini,Brewline,50,12,7,2.5
 2026-12-15,Gemini,Kettlebrook Roasters,50,17,10,1.5
@@ -3567,13 +3427,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-17,Google AI Overviews,Kettlebrook Roasters,50,26,15,1.5
 2026-12-17,Google AI Overviews,Morrow & Grind,50,18,9,2.3
 2026-12-17,Google AI Overviews,Crema Journal,50,10,4,2.4
-2026-12-17,Google AI Mode,Brewline,50,12,7,2.2
+2026-12-17,Google AI Mode,Brewline,50,11,6,2.2
 2026-12-17,Google AI Mode,Kettlebrook Roasters,50,21,12,1.3
 2026-12-17,Google AI Mode,Morrow & Grind,50,15,8,2.2
 2026-12-17,Google AI Mode,Crema Journal,50,7,3,3.1
 2026-12-17,Perplexity,Brewline,50,13,7,2.0
 2026-12-17,Perplexity,Kettlebrook Roasters,50,23,14,2.6
-2026-12-17,Perplexity,Morrow & Grind,50,15,8,2.1
+2026-12-17,Perplexity,Morrow & Grind,50,16,9,2.1
 2026-12-17,Perplexity,Crema Journal,50,10,5,2.4
 2026-12-17,Gemini,Brewline,50,11,6,3.3
 2026-12-17,Gemini,Kettlebrook Roasters,50,15,9,2.7
@@ -3587,13 +3447,13 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-18,Google AI Overviews,Kettlebrook Roasters,50,21,12,1.2
 2026-12-18,Google AI Overviews,Morrow & Grind,50,14,7,2.9
 2026-12-18,Google AI Overviews,Crema Journal,50,8,3,3.2
-2026-12-18,Google AI Mode,Brewline,50,12,7,2.1
+2026-12-18,Google AI Mode,Brewline,50,11,7,2.1
 2026-12-18,Google AI Mode,Kettlebrook Roasters,50,21,13,2.7
 2026-12-18,Google AI Mode,Morrow & Grind,50,13,7,3.2
 2026-12-18,Google AI Mode,Crema Journal,50,7,3,1.8
 2026-12-18,Perplexity,Brewline,50,12,7,2.6
 2026-12-18,Perplexity,Kettlebrook Roasters,50,21,13,2.4
-2026-12-18,Perplexity,Morrow & Grind,50,14,8,2.7
+2026-12-18,Perplexity,Morrow & Grind,50,15,8,2.7
 2026-12-18,Perplexity,Crema Journal,50,10,5,1.8
 2026-12-18,Gemini,Brewline,50,9,5,2.9
 2026-12-18,Gemini,Kettlebrook Roasters,50,15,10,2.9
@@ -3613,29 +3473,169 @@ date,platform,brand,prompts,mentions,citations,avg_position
 2026-12-19,Google AI Mode,Crema Journal,50,7,3,1.9
 2026-12-19,Perplexity,Brewline,50,16,9,3.4
 2026-12-19,Perplexity,Kettlebrook Roasters,50,23,15,2.6
-2026-12-19,Perplexity,Morrow & Grind,50,14,8,2.1
+2026-12-19,Perplexity,Morrow & Grind,50,15,8,2.1
 2026-12-19,Perplexity,Crema Journal,50,10,5,2.5
 2026-12-19,Gemini,Brewline,50,12,6,3.2
 2026-12-19,Gemini,Kettlebrook Roasters,50,20,12,2.7
 2026-12-19,Gemini,Morrow & Grind,50,12,6,3.0
-2026-12-19,Gemini,Crema Journal,50,8,4,3.2
-2026-12-20,ChatGPT,Brewline,50,15,7,1.8
-2026-12-20,ChatGPT,Kettlebrook Roasters,50,14,9,2.8
-2026-12-20,ChatGPT,Morrow & Grind,50,14,7,1.7
-2026-12-20,ChatGPT,Crema Journal,50,9,4,2.6
-2026-12-20,Google AI Overviews,Brewline,50,14,7,2.2
-2026-12-20,Google AI Overviews,Kettlebrook Roasters,50,27,17,2.7
-2026-12-20,Google AI Overviews,Morrow & Grind,50,8,4,2.7
-2026-12-20,Google AI Overviews,Crema Journal,50,12,5,2.2
-2026-12-20,Google AI Mode,Brewline,50,14,8,2.5
-2026-12-20,Google AI Mode,Kettlebrook Roasters,50,18,11,1.4
-2026-12-20,Google AI Mode,Morrow & Grind,50,11,6,2.2
-2026-12-20,Google AI Mode,Crema Journal,50,8,4,3.0
-2026-12-20,Perplexity,Brewline,50,20,14,2.1
-2026-12-20,Perplexity,Kettlebrook Roasters,50,20,12,1.3
-2026-12-20,Perplexity,Morrow & Grind,50,13,6,3.2
+2026-12-19,Gemini,Crema Journal,50,7,3,3.2
+2026-12-20,ChatGPT,Brewline,50,13,8,1.8
+2026-12-20,ChatGPT,Kettlebrook Roasters,50,24,14,2.8
+2026-12-20,ChatGPT,Morrow & Grind,50,12,6,1.7
+2026-12-20,ChatGPT,Crema Journal,50,7,3,2.6
+2026-12-20,Google AI Overviews,Brewline,50,17,9,2.2
+2026-12-20,Google AI Overviews,Kettlebrook Roasters,50,21,13,2.7
+2026-12-20,Google AI Overviews,Morrow & Grind,50,15,7,2.7
+2026-12-20,Google AI Overviews,Crema Journal,50,10,5,2.2
+2026-12-20,Google AI Mode,Brewline,50,13,7,2.5
+2026-12-20,Google AI Mode,Kettlebrook Roasters,50,18,12,1.4
+2026-12-20,Google AI Mode,Morrow & Grind,50,16,9,2.2
+2026-12-20,Google AI Mode,Crema Journal,50,7,3,3.0
+2026-12-20,Perplexity,Brewline,50,12,7,2.1
+2026-12-20,Perplexity,Kettlebrook Roasters,50,22,15,1.3
+2026-12-20,Perplexity,Morrow & Grind,50,16,9,3.2
 2026-12-20,Perplexity,Crema Journal,50,9,4,2.6
-2026-12-20,Gemini,Brewline,50,14,5,2.4
-2026-12-20,Gemini,Kettlebrook Roasters,50,17,11,1.3
-2026-12-20,Gemini,Morrow & Grind,50,14,7,1.9
-2026-12-20,Gemini,Crema Journal,50,5,2,2.3
+2026-12-20,Gemini,Brewline,50,10,5,2.4
+2026-12-20,Gemini,Kettlebrook Roasters,50,16,11,1.3
+2026-12-20,Gemini,Morrow & Grind,50,13,7,1.9
+2026-12-20,Gemini,Crema Journal,50,7,3,2.3
+2026-12-21,ChatGPT,Brewline,50,14,7,1.9
+2026-12-21,ChatGPT,Kettlebrook Roasters,50,24,16,1.8
+2026-12-21,ChatGPT,Morrow & Grind,50,12,6,2.8
+2026-12-21,ChatGPT,Crema Journal,50,8,4,2.7
+2026-12-21,Google AI Overviews,Brewline,50,15,7,2.6
+2026-12-21,Google AI Overviews,Kettlebrook Roasters,50,24,13,2.9
+2026-12-21,Google AI Overviews,Morrow & Grind,50,18,9,1.8
+2026-12-21,Google AI Overviews,Crema Journal,50,8,3,1.9
+2026-12-21,Google AI Mode,Brewline,50,12,7,3.4
+2026-12-21,Google AI Mode,Kettlebrook Roasters,50,18,12,2.5
+2026-12-21,Google AI Mode,Morrow & Grind,50,15,7,2.6
+2026-12-21,Google AI Mode,Crema Journal,50,8,3,2.7
+2026-12-21,Perplexity,Brewline,50,13,7,3.0
+2026-12-21,Perplexity,Kettlebrook Roasters,50,23,14,2.1
+2026-12-21,Perplexity,Morrow & Grind,50,16,8,2.3
+2026-12-21,Perplexity,Crema Journal,50,9,4,1.8
+2026-12-21,Gemini,Brewline,50,11,6,1.7
+2026-12-21,Gemini,Kettlebrook Roasters,50,17,10,2.0
+2026-12-21,Gemini,Morrow & Grind,50,13,6,3.0
+2026-12-21,Gemini,Crema Journal,50,8,4,2.4
+2026-12-22,ChatGPT,Brewline,50,12,6,3.4
+2026-12-22,ChatGPT,Kettlebrook Roasters,50,24,14,2.0
+2026-12-22,ChatGPT,Morrow & Grind,50,15,8,1.7
+2026-12-22,ChatGPT,Crema Journal,50,9,4,2.1
+2026-12-22,Google AI Overviews,Brewline,50,15,8,1.9
+2026-12-22,Google AI Overviews,Kettlebrook Roasters,50,23,15,2.7
+2026-12-22,Google AI Overviews,Morrow & Grind,50,16,7,3.0
+2026-12-22,Google AI Overviews,Crema Journal,50,9,4,2.8
+2026-12-22,Google AI Mode,Brewline,50,14,8,3.3
+2026-12-22,Google AI Mode,Kettlebrook Roasters,50,21,14,2.7
+2026-12-22,Google AI Mode,Morrow & Grind,50,14,6,3.2
+2026-12-22,Google AI Mode,Crema Journal,50,8,4,3.1
+2026-12-22,Perplexity,Brewline,50,15,8,2.4
+2026-12-22,Perplexity,Kettlebrook Roasters,50,24,15,2.1
+2026-12-22,Perplexity,Morrow & Grind,50,14,8,2.5
+2026-12-22,Perplexity,Crema Journal,50,9,4,1.9
+2026-12-22,Gemini,Brewline,50,11,6,3.2
+2026-12-22,Gemini,Kettlebrook Roasters,50,17,10,1.5
+2026-12-22,Gemini,Morrow & Grind,50,10,5,2.2
+2026-12-22,Gemini,Crema Journal,50,8,4,1.9
+2026-12-23,ChatGPT,Brewline,50,14,7,1.6
+2026-12-23,ChatGPT,Kettlebrook Roasters,50,23,13,1.7
+2026-12-23,ChatGPT,Morrow & Grind,50,13,6,2.1
+2026-12-23,ChatGPT,Crema Journal,50,7,3,2.6
+2026-12-23,Google AI Overviews,Brewline,50,16,9,2.3
+2026-12-23,Google AI Overviews,Kettlebrook Roasters,50,24,14,1.4
+2026-12-23,Google AI Overviews,Morrow & Grind,50,17,8,2.9
+2026-12-23,Google AI Overviews,Crema Journal,50,9,4,2.7
+2026-12-23,Google AI Mode,Brewline,50,12,6,2.1
+2026-12-23,Google AI Mode,Kettlebrook Roasters,50,24,15,2.8
+2026-12-23,Google AI Mode,Morrow & Grind,50,14,7,2.1
+2026-12-23,Google AI Mode,Crema Journal,50,8,4,3.3
+2026-12-23,Perplexity,Brewline,50,15,9,2.1
+2026-12-23,Perplexity,Kettlebrook Roasters,50,20,12,2.6
+2026-12-23,Perplexity,Morrow & Grind,50,15,7,2.2
+2026-12-23,Perplexity,Crema Journal,50,10,5,2.2
+2026-12-23,Gemini,Brewline,50,12,7,3.3
+2026-12-23,Gemini,Kettlebrook Roasters,50,20,13,2.2
+2026-12-23,Gemini,Morrow & Grind,50,11,6,2.0
+2026-12-23,Gemini,Crema Journal,50,7,3,3.0
+2026-12-24,ChatGPT,Brewline,50,11,6,3.3
+2026-12-24,ChatGPT,Kettlebrook Roasters,50,24,15,2.7
+2026-12-24,ChatGPT,Morrow & Grind,50,14,8,2.8
+2026-12-24,ChatGPT,Crema Journal,50,8,4,2.1
+2026-12-24,Google AI Overviews,Brewline,50,17,9,2.3
+2026-12-24,Google AI Overviews,Kettlebrook Roasters,50,25,17,1.4
+2026-12-24,Google AI Overviews,Morrow & Grind,50,18,9,3.2
+2026-12-24,Google AI Overviews,Crema Journal,50,10,5,3.4
+2026-12-24,Google AI Mode,Brewline,50,13,6,1.9
+2026-12-24,Google AI Mode,Kettlebrook Roasters,50,21,12,1.4
+2026-12-24,Google AI Mode,Morrow & Grind,50,12,6,2.5
+2026-12-24,Google AI Mode,Crema Journal,50,8,4,2.6
+2026-12-24,Perplexity,Brewline,50,12,7,2.2
+2026-12-24,Perplexity,Kettlebrook Roasters,50,21,12,1.3
+2026-12-24,Perplexity,Morrow & Grind,50,16,8,2.7
+2026-12-24,Perplexity,Crema Journal,50,8,3,1.8
+2026-12-24,Gemini,Brewline,50,9,5,2.9
+2026-12-24,Gemini,Kettlebrook Roasters,50,20,11,2.9
+2026-12-24,Gemini,Morrow & Grind,50,10,5,2.7
+2026-12-24,Gemini,Crema Journal,50,6,3,2.3
+2026-12-25,ChatGPT,Brewline,50,14,8,3.0
+2026-12-25,ChatGPT,Kettlebrook Roasters,50,21,13,1.4
+2026-12-25,ChatGPT,Morrow & Grind,50,12,6,2.5
+2026-12-25,ChatGPT,Crema Journal,50,7,3,2.2
+2026-12-25,Google AI Overviews,Brewline,50,14,8,3.0
+2026-12-25,Google AI Overviews,Kettlebrook Roasters,50,26,17,2.8
+2026-12-25,Google AI Overviews,Morrow & Grind,50,17,8,2.4
+2026-12-25,Google AI Overviews,Crema Journal,50,10,5,2.7
+2026-12-25,Google AI Mode,Brewline,50,11,6,2.2
+2026-12-25,Google AI Mode,Kettlebrook Roasters,50,19,12,2.1
+2026-12-25,Google AI Mode,Morrow & Grind,50,13,6,2.4
+2026-12-25,Google AI Mode,Crema Journal,50,9,4,1.9
+2026-12-25,Perplexity,Brewline,50,16,9,1.8
+2026-12-25,Perplexity,Kettlebrook Roasters,50,22,13,1.8
+2026-12-25,Perplexity,Morrow & Grind,50,16,8,2.8
+2026-12-25,Perplexity,Crema Journal,50,9,4,2.2
+2026-12-25,Gemini,Brewline,50,10,5,2.7
+2026-12-25,Gemini,Kettlebrook Roasters,50,18,12,2.5
+2026-12-25,Gemini,Morrow & Grind,50,11,6,2.2
+2026-12-25,Gemini,Crema Journal,50,8,4,1.9
+2026-12-26,ChatGPT,Brewline,50,15,8,2.3
+2026-12-26,ChatGPT,Kettlebrook Roasters,50,23,14,1.8
+2026-12-26,ChatGPT,Morrow & Grind,50,12,6,1.6
+2026-12-26,ChatGPT,Crema Journal,50,9,4,3.2
+2026-12-26,Google AI Overviews,Brewline,50,13,7,2.5
+2026-12-26,Google AI Overviews,Kettlebrook Roasters,50,22,15,2.3
+2026-12-26,Google AI Overviews,Morrow & Grind,50,14,7,2.1
+2026-12-26,Google AI Overviews,Crema Journal,50,8,4,3.1
+2026-12-26,Google AI Mode,Brewline,50,15,8,3.0
+2026-12-26,Google AI Mode,Kettlebrook Roasters,50,23,15,1.3
+2026-12-26,Google AI Mode,Morrow & Grind,50,13,7,3.3
+2026-12-26,Google AI Mode,Crema Journal,50,7,3,2.7
+2026-12-26,Perplexity,Brewline,50,15,7,2.0
+2026-12-26,Perplexity,Kettlebrook Roasters,50,21,12,1.9
+2026-12-26,Perplexity,Morrow & Grind,50,16,8,3.3
+2026-12-26,Perplexity,Crema Journal,50,10,4,3.0
+2026-12-26,Gemini,Brewline,50,11,6,1.9
+2026-12-26,Gemini,Kettlebrook Roasters,50,20,13,1.4
+2026-12-26,Gemini,Morrow & Grind,50,13,7,2.6
+2026-12-26,Gemini,Crema Journal,50,7,3,2.4
+2026-12-27,ChatGPT,Brewline,50,13,4,2.4
+2026-12-27,ChatGPT,Kettlebrook Roasters,50,27,17,1.7
+2026-12-27,ChatGPT,Morrow & Grind,50,16,8,2.2
+2026-12-27,ChatGPT,Crema Journal,50,5,2,3.2
+2026-12-27,Google AI Overviews,Brewline,50,11,5,1.6
+2026-12-27,Google AI Overviews,Kettlebrook Roasters,50,27,17,2.4
+2026-12-27,Google AI Overviews,Morrow & Grind,50,18,9,3.3
+2026-12-27,Google AI Overviews,Crema Journal,50,11,5,3.0
+2026-12-27,Google AI Mode,Brewline,50,14,8,1.9
+2026-12-27,Google AI Mode,Kettlebrook Roasters,50,26,16,1.3
+2026-12-27,Google AI Mode,Morrow & Grind,50,14,7,3.3
+2026-12-27,Google AI Mode,Crema Journal,50,8,4,1.9
+2026-12-27,Perplexity,Brewline,50,15,11,2.5
+2026-12-27,Perplexity,Kettlebrook Roasters,50,20,12,1.3
+2026-12-27,Perplexity,Morrow & Grind,50,15,8,2.6
+2026-12-27,Perplexity,Crema Journal,50,11,5,2.2
+2026-12-27,Gemini,Brewline,50,8,6,3.0
+2026-12-27,Gemini,Kettlebrook Roasters,50,17,11,2.7
+2026-12-27,Gemini,Morrow & Grind,50,12,6,2.6
+2026-12-27,Gemini,Crema Journal,50,4,2,2.8

@@ -1,0 +1,585 @@
+{
+  "module": "content_decay",
+  "run_at": "2026-12-28T07:52:42Z",
+  "status": "critical",
+  "headline": "4 pages lost more than 20% of clicks (2 decaying, 2 declining), 3 growing",
+  "kpis": [
+    {
+      "label": "Pages checked",
+      "value": 27
+    },
+    {
+      "label": "Decaying",
+      "value": 2
+    },
+    {
+      "label": "Declining",
+      "value": 2
+    },
+    {
+      "label": "Stable",
+      "value": 20
+    },
+    {
+      "label": "Growing",
+      "value": 3
+    },
+    {
+      "label": "Clicks lost (losing pages)",
+      "value": 631
+    }
+  ],
+  "rows": [
+    {
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/moka-pot-guide/",
+      "class": "Decaying",
+      "clicks_prev": 604,
+      "clicks_cur": 271,
+      "click_change": -333,
+      "change_pct": -55.1,
+      "impressions_prev": 7413,
+      "impressions_cur": 5279,
+      "position_prev": 4.4,
+      "position_cur": 6.9,
+      "position_change": 2.5,
+      "top_losing_queries": [
+        {
+          "query": "moka pot",
+          "clicks_prev": 384,
+          "clicks_cur": 164,
+          "lost_clicks": 220,
+          "position_prev": 4.2,
+          "position_cur": 6.8,
+          "position_change": 2.6
+        },
+        {
+          "query": "how to use a moka pot",
+          "clicks_prev": 181,
+          "clicks_cur": 76,
+          "lost_clicks": 105,
+          "position_prev": 3.6,
+          "position_cur": 6.3,
+          "position_change": 2.7
+        },
+        {
+          "query": "stovetop espresso",
+          "clicks_prev": 39,
+          "clicks_cur": 31,
+          "lost_clicks": 8,
+          "position_prev": 7.4,
+          "position_cur": 8.7,
+          "position_change": 1.3
+        }
+      ]
+    },
+    {
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/arabica-vs-robusta/",
+      "class": "Decaying",
+      "clicks_prev": 359,
+      "clicks_cur": 173,
+      "click_change": -186,
+      "change_pct": -51.8,
+      "impressions_prev": 5473,
+      "impressions_cur": 3916,
+      "position_prev": 5.9,
+      "position_cur": 8.4,
+      "position_change": 2.5,
+      "top_losing_queries": [
+        {
+          "query": "arabica vs robusta",
+          "clicks_prev": 291,
+          "clicks_cur": 132,
+          "lost_clicks": 159,
+          "position_prev": 4.6,
+          "position_cur": 7.1,
+          "position_change": 2.5
+        },
+        {
+          "query": "robusta coffee",
+          "clicks_prev": 47,
+          "clicks_cur": 24,
+          "lost_clicks": 23,
+          "position_prev": 6.8,
+          "position_cur": 9.4,
+          "position_change": 2.6
+        },
+        {
+          "query": "arabica beans",
+          "clicks_prev": 21,
+          "clicks_cur": 17,
+          "lost_clicks": 4,
+          "position_prev": 12.0,
+          "position_cur": 13.1,
+          "position_change": 1.1
+        }
+      ]
+    },
+    {
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/aeropress-recipes/",
+      "class": "Declining",
+      "clicks_prev": 134,
+      "clicks_cur": 96,
+      "click_change": -38,
+      "change_pct": -28.4,
+      "impressions_prev": 2090,
+      "impressions_cur": 1795,
+      "position_prev": 5.5,
+      "position_cur": 6.6,
+      "position_change": 1.1,
+      "top_losing_queries": [
+        {
+          "query": "aeropress recipes",
+          "clicks_prev": 94,
+          "clicks_cur": 66,
+          "lost_clicks": 28,
+          "position_prev": 5.1,
+          "position_cur": 6.2,
+          "position_change": 1.1
+        },
+        {
+          "query": "inverted aeropress",
+          "clicks_prev": 40,
+          "clicks_cur": 30,
+          "lost_clicks": 10,
+          "position_prev": 6.3,
+          "position_cur": 7.4,
+          "position_change": 1.1
+        }
+      ]
+    },
+    {
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-coffee-scales/",
+      "class": "Declining",
+      "clicks_prev": 266,
+      "clicks_cur": 192,
+      "click_change": -74,
+      "change_pct": -27.8,
+      "impressions_prev": 3459,
+      "impressions_cur": 3138,
+      "position_prev": 4.6,
+      "position_cur": 5.8,
+      "position_change": 1.2,
+      "top_losing_queries": [
+        {
+          "query": "coffee scale",
+          "clicks_prev": 211,
+          "clicks_cur": 150,
+          "lost_clicks": 61,
+          "position_prev": 4.2,
+          "position_cur": 5.5,
+          "position_change": 1.3
+        },
+        {
+          "query": "best coffee scale",
+          "clicks_prev": 55,
+          "clicks_cur": 42,
+          "lost_clicks": 13,
+          "position_prev": 5.6,
+          "position_cur": 6.5,
+          "position_change": 0.9
+        }
+      ]
+    },
+    {
+      "page": "/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/espresso-machines-for-beginners/",
+      "class": "Growing",
+      "clicks_prev": 67,
+      "clicks_cur": 91,
+      "click_change": 24,
+      "change_pct": 35.8,
+      "impressions_prev": 2166,
+      "impressions_cur": 2678,
+      "position_prev": 11.9,
+      "position_cur": 10.7,
+      "position_change": -1.2,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/ethiopian-coffee-guide/",
+      "class": "Growing",
+      "clicks_prev": 84,
+      "clicks_cur": 118,
+      "click_change": 34,
+      "change_pct": 40.5,
+      "impressions_prev": 2376,
+      "impressions_cur": 2921,
+      "position_prev": 10.2,
+      "position_cur": 8.9,
+      "position_change": -1.3,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cold-brew-makers/",
+      "class": "Growing",
+      "clicks_prev": 127,
+      "clicks_cur": 182,
+      "click_change": 55,
+      "change_pct": 43.3,
+      "impressions_prev": 3372,
+      "impressions_cur": 4082,
+      "position_prev": 9.6,
+      "position_cur": 8.1,
+      "position_change": -1.5,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/coffee-beans/how-to-store-coffee-beans/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/how-to-store-coffee-beans/",
+      "class": "Stable",
+      "clicks_prev": 223,
+      "clicks_cur": 208,
+      "click_change": -15,
+      "change_pct": -6.7,
+      "impressions_prev": 2271,
+      "impressions_cur": 2233,
+      "position_prev": 3.6,
+      "position_cur": 3.7,
+      "position_change": 0.1,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/coffee-equipment/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/",
+      "class": "Stable",
+      "clicks_prev": 53,
+      "clicks_cur": 51,
+      "click_change": -2,
+      "change_pct": -3.8,
+      "impressions_prev": 2019,
+      "impressions_cur": 1992,
+      "position_prev": 14.0,
+      "position_cur": 14.2,
+      "position_change": 0.2,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cleaning-your-coffee-kit/",
+      "class": "Stable",
+      "clicks_prev": 63,
+      "clicks_cur": 61,
+      "click_change": -2,
+      "change_pct": -3.2,
+      "impressions_prev": 3112,
+      "impressions_cur": 3029,
+      "position_prev": 18.6,
+      "position_cur": 18.5,
+      "position_change": -0.1,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/brewing-methods/chemex-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/chemex-guide/",
+      "class": "Stable",
+      "clicks_prev": 40,
+      "clicks_cur": 39,
+      "click_change": -1,
+      "change_pct": -2.5,
+      "impressions_prev": 1680,
+      "impressions_cur": 1631,
+      "position_prev": 16.0,
+      "position_cur": 16.0,
+      "position_change": 0.0,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/coffee-beans/single-origin-vs-blend/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/single-origin-vs-blend/",
+      "class": "Stable",
+      "clicks_prev": 44,
+      "clicks_cur": 43,
+      "click_change": -1,
+      "change_pct": -2.3,
+      "impressions_prev": 1423,
+      "impressions_cur": 1399,
+      "position_prev": 11.8,
+      "position_cur": 11.8,
+      "position_change": 0.0,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/coffee-equipment/best-burr-grinders/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/best-burr-grinders/",
+      "class": "Stable",
+      "clicks_prev": 279,
+      "clicks_cur": 273,
+      "click_change": -6,
+      "change_pct": -2.2,
+      "impressions_prev": 5783,
+      "impressions_cur": 5618,
+      "position_prev": 9.3,
+      "position_cur": 9.1,
+      "position_change": -0.2,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/brewing-methods/siphon-brewing/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/siphon-brewing/",
+      "class": "Stable",
+      "clicks_prev": 59,
+      "clicks_cur": 58,
+      "click_change": -1,
+      "change_pct": -1.7,
+      "impressions_prev": 1006,
+      "impressions_cur": 1001,
+      "position_prev": 6.4,
+      "position_cur": 6.4,
+      "position_change": 0.0,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/brewing-methods/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/",
+      "class": "Stable",
+      "clicks_prev": 244,
+      "clicks_cur": 240,
+      "click_change": -4,
+      "change_pct": -1.6,
+      "impressions_prev": 7434,
+      "impressions_cur": 7280,
+      "position_prev": 15.4,
+      "position_cur": 15.4,
+      "position_change": 0.0,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/coffee-beans/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/",
+      "class": "Stable",
+      "clicks_prev": 163,
+      "clicks_cur": 161,
+      "click_change": -2,
+      "change_pct": -1.2,
+      "impressions_prev": 8314,
+      "impressions_cur": 8171,
+      "position_prev": 19.2,
+      "position_cur": 19.0,
+      "position_change": -0.2,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/brewing-methods/french-press-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/french-press-guide/",
+      "class": "Stable",
+      "clicks_prev": 530,
+      "clicks_cur": 524,
+      "click_change": -6,
+      "change_pct": -1.1,
+      "impressions_prev": 5667,
+      "impressions_cur": 5678,
+      "position_prev": 3.8,
+      "position_cur": 3.8,
+      "position_change": 0.0,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/",
+      "url": "https://tommyrstx.github.io/autoseo/site/",
+      "class": "Stable",
+      "clicks_prev": 514,
+      "clicks_cur": 515,
+      "click_change": 1,
+      "change_pct": 0.2,
+      "impressions_prev": 2627,
+      "impressions_cur": 2581,
+      "position_prev": 1.9,
+      "position_cur": 1.7,
+      "position_change": -0.2,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/brewing-methods/turkish-coffee/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/turkish-coffee/",
+      "class": "Stable",
+      "clicks_prev": 131,
+      "clicks_cur": 132,
+      "click_change": 1,
+      "change_pct": 0.8,
+      "impressions_prev": 3877,
+      "impressions_cur": 3886,
+      "position_prev": 10.9,
+      "position_cur": 10.8,
+      "position_change": -0.1,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/brewing-methods/cold-brew-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/",
+      "class": "Stable",
+      "clicks_prev": 307,
+      "clicks_cur": 310,
+      "click_change": 3,
+      "change_pct": 1.0,
+      "impressions_prev": 6033,
+      "impressions_cur": 5942,
+      "position_prev": 7.1,
+      "position_cur": 6.9,
+      "position_change": -0.2,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/coffee-equipment/french-press-buying-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/french-press-buying-guide/",
+      "class": "Stable",
+      "clicks_prev": 97,
+      "clicks_cur": 98,
+      "click_change": 1,
+      "change_pct": 1.0,
+      "impressions_prev": 2642,
+      "impressions_cur": 2655,
+      "position_prev": 9.8,
+      "position_cur": 9.8,
+      "position_change": 0.0,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/coffee-beans/colombian-coffee-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/colombian-coffee-guide/",
+      "class": "Stable",
+      "clicks_prev": 84,
+      "clicks_cur": 85,
+      "click_change": 1,
+      "change_pct": 1.2,
+      "impressions_prev": 2802,
+      "impressions_cur": 2806,
+      "position_prev": 12.3,
+      "position_cur": 12.2,
+      "position_change": -0.1,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/coffee-beans/light-vs-dark-roast/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/light-vs-dark-roast/",
+      "class": "Stable",
+      "clicks_prev": 109,
+      "clicks_cur": 111,
+      "click_change": 2,
+      "change_pct": 1.8,
+      "impressions_prev": 3073,
+      "impressions_cur": 3136,
+      "position_prev": 12.0,
+      "position_cur": 12.0,
+      "position_change": 0.0,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/coffee-processing-methods/",
+      "class": "Stable",
+      "clicks_prev": 47,
+      "clicks_cur": 48,
+      "click_change": 1,
+      "change_pct": 2.1,
+      "impressions_prev": 957,
+      "impressions_cur": 975,
+      "position_prev": 10.2,
+      "position_cur": 10.2,
+      "position_change": 0.0,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/coffee-equipment/gooseneck-kettles/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/gooseneck-kettles/",
+      "class": "Stable",
+      "clicks_prev": 132,
+      "clicks_cur": 135,
+      "click_change": 3,
+      "change_pct": 2.3,
+      "impressions_prev": 2659,
+      "impressions_cur": 2708,
+      "position_prev": 7.2,
+      "position_cur": 7.2,
+      "position_change": 0.0,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/brewing-methods/pour-over-guide/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/pour-over-guide/",
+      "class": "Stable",
+      "clicks_prev": 578,
+      "clicks_cur": 592,
+      "click_change": 14,
+      "change_pct": 2.4,
+      "impressions_prev": 8010,
+      "impressions_cur": 8095,
+      "position_prev": 5.3,
+      "position_cur": 5.2,
+      "position_change": -0.1,
+      "top_losing_queries": []
+    },
+    {
+      "page": "/blog/coffee-equipment/milk-frothers/",
+      "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/milk-frothers/",
+      "class": "Stable",
+      "clicks_prev": 120,
+      "clicks_cur": 124,
+      "click_change": 4,
+      "change_pct": 3.3,
+      "impressions_prev": 6145,
+      "impressions_cur": 6263,
+      "position_prev": 22.1,
+      "position_cur": 21.8,
+      "position_change": -0.3,
+      "top_losing_queries": []
+    }
+  ],
+  "issues": [
+    {
+      "id": "decaying|/blog/brewing-methods/moka-pot-guide/",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "issue": "Decaying: clicks -55.1%"
+    },
+    {
+      "id": "decaying|/blog/coffee-beans/arabica-vs-robusta/",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "issue": "Decaying: clicks -51.8%"
+    },
+    {
+      "id": "declining|/blog/brewing-methods/aeropress-recipes/",
+      "page": "/blog/brewing-methods/aeropress-recipes/",
+      "issue": "Declining: clicks -28.4%"
+    },
+    {
+      "id": "declining|/blog/coffee-equipment/best-coffee-scales/",
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "issue": "Declining: clicks -27.8%"
+    }
+  ],
+  "new_since_last_run": [],
+  "compared_with": "2026-12-21T07:00:22Z",
+  "skipped_low_traffic": [
+    {
+      "page": "/about/",
+      "clicks_prev": 11,
+      "clicks_cur": 12
+    },
+    {
+      "page": "/blog/brewing-methods/espresso-at-home/",
+      "clicks_prev": 28,
+      "clicks_cur": 28
+    },
+    {
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "clicks_prev": 4,
+      "clicks_cur": 4
+    },
+    {
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "clicks_prev": 10,
+      "clicks_cur": 10
+    },
+    {
+      "page": "/contact/",
+      "clicks_prev": 8,
+      "clicks_cur": 7
+    }
+  ],
+  "alert_markdown": "### Content decay alert\n\n| Page | Class | Clicks | Change | Biggest loss |\n|---|---|---|---|---|\n| `/blog/brewing-methods/moka-pot-guide/` | Decaying | 604 to 271 | -55.1% | \"moka pot\" -220 clicks (position 4.2 to 6.8) |\n| `/blog/coffee-beans/arabica-vs-robusta/` | Decaying | 359 to 173 | -51.8% | \"arabica vs robusta\" -159 clicks (position 4.6 to 7.1) |\n| `/blog/brewing-methods/aeropress-recipes/` | Declining | 134 to 96 | -28.4% | \"aeropress recipes\" -28 clicks (position 5.1 to 6.2) |\n| `/blog/coffee-equipment/best-coffee-scales/` | Declining | 266 to 192 | -27.8% | \"coffee scale\" -61 clicks (position 4.2 to 5.5) |"
+}

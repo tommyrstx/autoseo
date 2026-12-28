@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-21T07:00:22Z",
+  "run_at": "2026-12-28T07:52:42Z",
   "duration_seconds": 18,
-  "run_url": "https://github.com/tommyrstx/autoseo/actions/runs/50747381764",
+  "run_url": "https://github.com/tommyrstx/autoseo/actions/runs/52251387831",
   "actions_url": "https://github.com/tommyrstx/autoseo/actions",
   "repo_url": "https://github.com/tommyrstx/autoseo",
   "dashboard_url": "https://tommyrstx.github.io/autoseo/",
@@ -10,9 +10,9 @@
     {
       "module": "rank_tracker",
       "title": "Rank tracker",
-      "status": "warning",
-      "headline": "Week 2026-W52: 2 keywords entered page 1, 4 dropped off, 7 moved 5+ places in the US",
-      "new_count": 13,
+      "status": "ok",
+      "headline": "Week 2026-W53: 3 keywords entered page 1, 3 dropped off, 3 moved 5+ places in the US",
+      "new_count": 9,
       "first_run": false
     },
     {
@@ -67,8 +67,8 @@
       "module": "quick_wins",
       "title": "Quick wins",
       "status": "warning",
-      "headline": "54 quick wins: 19 high impact, 23 take under an hour",
-      "new_count": 12,
+      "headline": "58 quick wins: 19 high impact, 23 take under an hour",
+      "new_count": 14,
       "first_run": false
     }
   ]

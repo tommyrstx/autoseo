@@ -1,12 +1,12 @@
 {
   "module": "quick_wins",
-  "run_at": "2026-12-21T07:00:22Z",
+  "run_at": "2026-12-28T07:52:42Z",
   "status": "warning",
-  "headline": "54 quick wins: 19 high impact, 23 take under an hour",
+  "headline": "58 quick wins: 19 high impact, 23 take under an hour",
   "kpis": [
     {
       "label": "Quick wins",
-      "value": 54
+      "value": 58
     },
     {
       "label": "High impact",
@@ -18,7 +18,7 @@
     },
     {
       "label": "Keyword upside (clicks / 28 days)",
-      "value": 1573
+      "value": 1523
     },
     {
       "label": "Keyword",
@@ -30,7 +30,7 @@
     },
     {
       "label": "GEO",
-      "value": 3
+      "value": 7
     },
     {
       "label": "Fix",
@@ -87,16 +87,16 @@
       "rank": 3
     },
     {
-      "id": "Keyword|Push \"pour over coffee\" from position 4.3 towards 2",
+      "id": "Keyword|Push \"pour over coffee\" from position 4.0 towards 2",
       "type": "Keyword",
-      "title": "Push \"pour over coffee\" from position 4.3 towards 2",
+      "title": "Push \"pour over coffee\" from position 4.0 towards 2",
       "page": "/blog/brewing-methods/pour-over-guide/",
-      "why": "5,380 impressions but only 433 clicks in 28 days. Climbing 3 places is worth about 458 extra clicks a month.",
+      "why": "5,372 impressions but only 456 clicks in 28 days. Climbing 3 places is worth about 434 extra clicks a month.",
       "action": "Optimise /blog/brewing-methods/pour-over-guide/ for \"pour over coffee\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"pour over coffee\" as the anchor.",
       "impact": "High",
       "effort": "M",
       "effort_label": "About half a day",
-      "est_clicks": 458,
+      "est_clicks": 434,
       "source": "Search Console",
       "score": 4.5,
       "copy_text": "Optimise /blog/brewing-methods/pour-over-guide/ for \"pour over coffee\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"pour over coffee\" as the anchor.",
@@ -107,159 +107,159 @@
       "type": "Fix",
       "title": "Refresh /blog/brewing-methods/moka-pot-guide/ (decaying)",
       "page": "/blog/brewing-methods/moka-pot-guide/",
-      "why": "Clicks 604 to 260 (-57.0%), mostly \"moka pot\" (position 4.2 to 7.1).",
+      "why": "Clicks 604 to 271 (-55.1%), mostly \"moka pot\" (position 4.2 to 6.8).",
       "action": "Update /blog/brewing-methods/moka-pot-guide/: refresh facts and dates, expand the section that answers \"moka pot\", and compare it with the pages now ranking above it.",
       "impact": "High",
       "effort": "M",
       "effort_label": "About half a day",
-      "est_clicks": 344,
+      "est_clicks": 333,
       "source": "Content decay",
       "score": 4.5,
       "copy_text": "Update /blog/brewing-methods/moka-pot-guide/: refresh facts and dates, expand the section that answers \"moka pot\", and compare it with the pages now ranking above it.",
       "rank": 5
     },
     {
-      "id": "Keyword|Push \"coffee scale\" from position 5.1 towards 2",
-      "type": "Keyword",
-      "title": "Push \"coffee scale\" from position 5.1 towards 2",
-      "page": "/blog/coffee-equipment/best-coffee-scales/",
-      "why": "2,412 impressions but only 163 clicks in 28 days. Climbing 3 places is worth about 218 extra clicks a month.",
-      "action": "Optimise /blog/coffee-equipment/best-coffee-scales/ for \"coffee scale\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"coffee scale\" as the anchor.",
-      "impact": "High",
-      "effort": "M",
-      "effort_label": "About half a day",
-      "est_clicks": 218,
-      "source": "Search Console",
-      "score": 4.5,
-      "copy_text": "Optimise /blog/coffee-equipment/best-coffee-scales/ for \"coffee scale\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"coffee scale\" as the anchor.",
-      "rank": 6
-    },
-    {
       "id": "Fix|Refresh /blog/coffee-beans/arabica-vs-robusta/ (decaying)",
       "type": "Fix",
       "title": "Refresh /blog/coffee-beans/arabica-vs-robusta/ (decaying)",
       "page": "/blog/coffee-beans/arabica-vs-robusta/",
-      "why": "Clicks 356 to 164 (-53.9%), mostly \"arabica vs robusta\" (position 4.6 to 7.6).",
+      "why": "Clicks 359 to 173 (-51.8%), mostly \"arabica vs robusta\" (position 4.6 to 7.1).",
       "action": "Update /blog/coffee-beans/arabica-vs-robusta/: refresh facts and dates, expand the section that answers \"arabica vs robusta\", and compare it with the pages now ranking above it.",
       "impact": "High",
       "effort": "M",
       "effort_label": "About half a day",
-      "est_clicks": 192,
+      "est_clicks": 186,
       "source": "Content decay",
       "score": 4.5,
       "copy_text": "Update /blog/coffee-beans/arabica-vs-robusta/: refresh facts and dates, expand the section that answers \"arabica vs robusta\", and compare it with the pages now ranking above it.",
-      "rank": 7
+      "rank": 6
     },
     {
-      "id": "Keyword|Push \"coffee brewing methods\" from position 5.8 towards 3",
+      "id": "Keyword|Push \"coffee scale\" from position 5.5 towards 2",
       "type": "Keyword",
-      "title": "Push \"coffee brewing methods\" from position 5.8 towards 3",
-      "page": "/blog/brewing-methods/",
-      "why": "2,687 impressions but only 161 clicks in 28 days. Climbing 3 places is worth about 162 extra clicks a month.",
-      "action": "Optimise /blog/brewing-methods/ for \"coffee brewing methods\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"coffee brewing methods\" as the anchor.",
+      "title": "Push \"coffee scale\" from position 5.5 towards 2",
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "why": "2,348 impressions but only 150 clicks in 28 days. Climbing 3 places is worth about 165 extra clicks a month.",
+      "action": "Optimise /blog/coffee-equipment/best-coffee-scales/ for \"coffee scale\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"coffee scale\" as the anchor.",
       "impact": "High",
       "effort": "M",
       "effort_label": "About half a day",
-      "est_clicks": 162,
+      "est_clicks": 165,
       "source": "Search Console",
       "score": 4.5,
-      "copy_text": "Optimise /blog/brewing-methods/ for \"coffee brewing methods\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"coffee brewing methods\" as the anchor.",
-      "rank": 8
+      "copy_text": "Optimise /blog/coffee-equipment/best-coffee-scales/ for \"coffee scale\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"coffee scale\" as the anchor.",
+      "rank": 7
     },
     {
-      "id": "Keyword|Push \"burr grinder\" from position 4.3 towards 2",
+      "id": "Keyword|Push \"burr grinder\" from position 4.0 towards 2",
       "type": "Keyword",
-      "title": "Push \"burr grinder\" from position 4.3 towards 2",
+      "title": "Push \"burr grinder\" from position 4.0 towards 2",
       "page": "/blog/coffee-equipment/best-burr-grinders/",
-      "why": "1,709 impressions but only 137 clicks in 28 days. Climbing 3 places is worth about 146 extra clicks a month.",
+      "why": "1,812 impressions but only 155 clicks in 28 days. Climbing 3 places is worth about 145 extra clicks a month.",
       "action": "Optimise /blog/coffee-equipment/best-burr-grinders/ for \"burr grinder\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"burr grinder\" as the anchor.",
       "impact": "High",
       "effort": "M",
       "effort_label": "About half a day",
-      "est_clicks": 146,
+      "est_clicks": 145,
       "source": "Search Console",
       "score": 4.5,
       "copy_text": "Optimise /blog/coffee-equipment/best-burr-grinders/ for \"burr grinder\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"burr grinder\" as the anchor.",
-      "rank": 9
+      "rank": 8
     },
     {
-      "id": "Keyword|Push \"french press ratio\" from position 4.8 towards 2",
+      "id": "Keyword|Push \"french press ratio\" from position 5.0 towards 2",
       "type": "Keyword",
-      "title": "Push \"french press ratio\" from position 4.8 towards 2",
+      "title": "Push \"french press ratio\" from position 5.0 towards 2",
       "page": "/blog/brewing-methods/french-press-guide/",
-      "why": "1,491 impressions but only 108 clicks in 28 days. Climbing 3 places is worth about 139 extra clicks a month.",
+      "why": "1,450 impressions but only 100 clicks in 28 days. Climbing 3 places is worth about 140 extra clicks a month.",
       "action": "Optimise /blog/brewing-methods/french-press-guide/ for \"french press ratio\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"french press ratio\" as the anchor.",
       "impact": "High",
       "effort": "M",
       "effort_label": "About half a day",
-      "est_clicks": 139,
+      "est_clicks": 140,
       "source": "Search Console",
       "score": 4.5,
       "copy_text": "Optimise /blog/brewing-methods/french-press-guide/ for \"french press ratio\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"french press ratio\" as the anchor.",
-      "rank": 10
+      "rank": 9
     },
     {
-      "id": "Keyword|Push \"moka pot\" from position 7.1 towards 4",
+      "id": "Keyword|Push \"coffee brewing methods\" from position 6.0 towards 3",
       "type": "Keyword",
-      "title": "Push \"moka pot\" from position 7.1 towards 4",
-      "page": "/blog/brewing-methods/moka-pot-guide/",
-      "why": "3,318 impressions but only 164 clicks in 28 days. Climbing 3 places is worth about 114 extra clicks a month.",
-      "action": "Optimise /blog/brewing-methods/moka-pot-guide/ for \"moka pot\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"moka pot\" as the anchor.",
+      "title": "Push \"coffee brewing methods\" from position 6.0 towards 3",
+      "page": "/blog/brewing-methods/",
+      "why": "2,476 impressions but only 144 clicks in 28 days. Climbing 3 places is worth about 135 extra clicks a month.",
+      "action": "Optimise /blog/brewing-methods/ for \"coffee brewing methods\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"coffee brewing methods\" as the anchor.",
       "impact": "High",
       "effort": "M",
       "effort_label": "About half a day",
-      "est_clicks": 114,
+      "est_clicks": 135,
       "source": "Search Console",
       "score": 4.5,
-      "copy_text": "Optimise /blog/brewing-methods/moka-pot-guide/ for \"moka pot\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"moka pot\" as the anchor.",
-      "rank": 11
+      "copy_text": "Optimise /blog/brewing-methods/ for \"coffee brewing methods\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"coffee brewing methods\" as the anchor.",
+      "rank": 10
     },
     {
-      "id": "Keyword|Push \"cold brew ratio\" from position 6.2 towards 3",
+      "id": "Keyword|Push \"cold brew ratio\" from position 5.6 towards 3",
       "type": "Keyword",
-      "title": "Push \"cold brew ratio\" from position 6.2 towards 3",
+      "title": "Push \"cold brew ratio\" from position 5.6 towards 3",
       "page": "/blog/brewing-methods/cold-brew-guide/",
-      "why": "1,981 impressions but only 112 clicks in 28 days. Climbing 3 places is worth about 98 extra clicks a month.",
+      "why": "1,912 impressions but only 119 clicks in 28 days. Climbing 3 places is worth about 128 extra clicks a month.",
       "action": "Optimise /blog/brewing-methods/cold-brew-guide/ for \"cold brew ratio\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"cold brew ratio\" as the anchor.",
       "impact": "High",
       "effort": "M",
       "effort_label": "About half a day",
-      "est_clicks": 98,
+      "est_clicks": 128,
       "source": "Search Console",
       "score": 4.5,
       "copy_text": "Optimise /blog/brewing-methods/cold-brew-guide/ for \"cold brew ratio\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"cold brew ratio\" as the anchor.",
+      "rank": 11
+    },
+    {
+      "id": "Keyword|Push \"moka pot\" from position 6.8 towards 4",
+      "type": "Keyword",
+      "title": "Push \"moka pot\" from position 6.8 towards 4",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "why": "3,153 impressions but only 164 clicks in 28 days. Climbing 3 places is worth about 120 extra clicks a month.",
+      "action": "Optimise /blog/brewing-methods/moka-pot-guide/ for \"moka pot\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"moka pot\" as the anchor.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 120,
+      "source": "Search Console",
+      "score": 4.5,
+      "copy_text": "Optimise /blog/brewing-methods/moka-pot-guide/ for \"moka pot\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"moka pot\" as the anchor.",
       "rank": 12
+    },
+    {
+      "id": "Keyword|Push \"arabica vs robusta\" from position 7.1 towards 4",
+      "type": "Keyword",
+      "title": "Push \"arabica vs robusta\" from position 7.1 towards 4",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "why": "2,666 impressions but only 132 clicks in 28 days. Climbing 3 places is worth about 91 extra clicks a month.",
+      "action": "Optimise /blog/coffee-beans/arabica-vs-robusta/ for \"arabica vs robusta\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"arabica vs robusta\" as the anchor.",
+      "impact": "High",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": 91,
+      "source": "Search Console",
+      "score": 4.5,
+      "copy_text": "Optimise /blog/coffee-beans/arabica-vs-robusta/ for \"arabica vs robusta\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"arabica vs robusta\" as the anchor.",
+      "rank": 13
     },
     {
       "id": "Keyword|Push \"cold brew maker\" from position 7.4 towards 4",
       "type": "Keyword",
       "title": "Push \"cold brew maker\" from position 7.4 towards 4",
       "page": "/blog/coffee-equipment/cold-brew-makers/",
-      "why": "2,843 impressions but only 137 clicks in 28 days. Climbing 3 places is worth about 86 extra clicks a month.",
+      "why": "2,784 impressions but only 134 clicks in 28 days. Climbing 3 places is worth about 84 extra clicks a month.",
       "action": "Optimise /blog/coffee-equipment/cold-brew-makers/ for \"cold brew maker\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"cold brew maker\" as the anchor.",
       "impact": "High",
       "effort": "M",
       "effort_label": "About half a day",
-      "est_clicks": 86,
+      "est_clicks": 84,
       "source": "Search Console",
       "score": 4.5,
       "copy_text": "Optimise /blog/coffee-equipment/cold-brew-makers/ for \"cold brew maker\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"cold brew maker\" as the anchor.",
-      "rank": 13
-    },
-    {
-      "id": "Keyword|Push \"arabica vs robusta\" from position 7.6 towards 5",
-      "type": "Keyword",
-      "title": "Push \"arabica vs robusta\" from position 7.6 towards 5",
-      "page": "/blog/coffee-beans/arabica-vs-robusta/",
-      "why": "2,649 impressions but only 123 clicks in 28 days. Climbing 3 places is worth about 76 extra clicks a month.",
-      "action": "Optimise /blog/coffee-beans/arabica-vs-robusta/ for \"arabica vs robusta\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"arabica vs robusta\" as the anchor.",
-      "impact": "High",
-      "effort": "M",
-      "effort_label": "About half a day",
-      "est_clicks": 76,
-      "source": "Search Console",
-      "score": 4.5,
-      "copy_text": "Optimise /blog/coffee-beans/arabica-vs-robusta/ for \"arabica vs robusta\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"arabica vs robusta\" as the anchor.",
       "rank": 14
     },
     {
@@ -267,12 +267,12 @@
       "type": "Keyword",
       "title": "Push \"gooseneck kettle\" from position 6.8 towards 4",
       "page": "/blog/coffee-equipment/gooseneck-kettles/",
-      "why": "2,003 impressions but only 104 clicks in 28 days. Climbing 3 places is worth about 76 extra clicks a month.",
+      "why": "2,121 impressions but only 110 clicks in 28 days. Climbing 3 places is worth about 81 extra clicks a month.",
       "action": "Optimise /blog/coffee-equipment/gooseneck-kettles/ for \"gooseneck kettle\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"gooseneck kettle\" as the anchor.",
       "impact": "High",
       "effort": "M",
       "effort_label": "About half a day",
-      "est_clicks": 76,
+      "est_clicks": 81,
       "source": "Search Console",
       "score": 4.5,
       "copy_text": "Optimise /blog/coffee-equipment/gooseneck-kettles/ for \"gooseneck kettle\": put the phrase in the title and H1, answer it in the first paragraph, and add 1 or 2 internal links to the page with \"gooseneck kettle\" as the anchor.",
@@ -635,12 +635,12 @@
       "type": "Fix",
       "title": "Refresh /blog/coffee-equipment/best-coffee-scales/ (declining)",
       "page": "/blog/coffee-equipment/best-coffee-scales/",
-      "why": "Clicks 275 to 205 (-25.5%), mostly \"coffee scale\" (position 4.2 to 5.1).",
+      "why": "Clicks 266 to 192 (-27.8%), mostly \"coffee scale\" (position 4.2 to 5.5).",
       "action": "Update /blog/coffee-equipment/best-coffee-scales/: refresh facts and dates, expand the section that answers \"coffee scale\", and compare it with the pages now ranking above it.",
       "impact": "Medium",
       "effort": "M",
       "effort_label": "About half a day",
-      "est_clicks": 70,
+      "est_clicks": 74,
       "source": "Content decay",
       "score": 2.0,
       "copy_text": "Update /blog/coffee-equipment/best-coffee-scales/: refresh facts and dates, expand the section that answers \"coffee scale\", and compare it with the pages now ranking above it.",
@@ -651,39 +651,103 @@
       "type": "Fix",
       "title": "Refresh /blog/brewing-methods/aeropress-recipes/ (declining)",
       "page": "/blog/brewing-methods/aeropress-recipes/",
-      "why": "Clicks 131 to 98 (-25.2%), mostly \"aeropress recipes\" (position 5.1 to 6.1).",
+      "why": "Clicks 134 to 96 (-28.4%), mostly \"aeropress recipes\" (position 5.1 to 6.2).",
       "action": "Update /blog/brewing-methods/aeropress-recipes/: refresh facts and dates, expand the section that answers \"aeropress recipes\", and compare it with the pages now ranking above it.",
       "impact": "Medium",
       "effort": "M",
       "effort_label": "About half a day",
-      "est_clicks": 33,
+      "est_clicks": 38,
       "source": "Content decay",
       "score": 2.0,
       "copy_text": "Update /blog/brewing-methods/aeropress-recipes/: refresh facts and dates, expand the section that answers \"aeropress recipes\", and compare it with the pages now ranking above it.",
       "rank": 39
     },
     {
-      "id": "GEO|Get cited for \"best milk frother for lattes\"",
+      "id": "GEO|Get cited for \"best cold brew maker\"",
       "type": "GEO",
-      "title": "Get cited for \"best milk frother for lattes\"",
-      "page": "/blog/coffee-equipment/milk-frothers/",
-      "why": "AI answers on 5 of 5 platforms mention Crema Journal, Kettlebrook Roasters, Morrow & Grind, and none mention Brewline.",
-      "action": "Make /blog/coffee-equipment/milk-frothers/ the clearest answer to \"best milk frother for lattes\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "title": "Get cited for \"best cold brew maker\"",
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "why": "AI answers on 4 of 5 platforms mention Kettlebrook Roasters, Morrow & Grind, and none mention Brewline.",
+      "action": "Make /blog/coffee-equipment/cold-brew-makers/ the clearest answer to \"best cold brew maker\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
       "impact": "Medium",
       "effort": "M",
       "effort_label": "About half a day",
       "est_clicks": null,
       "source": "Semrush AI visibility",
       "score": 2.0,
-      "copy_text": "Make /blog/coffee-equipment/milk-frothers/ the clearest answer to \"best milk frother for lattes\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "copy_text": "Make /blog/coffee-equipment/cold-brew-makers/ the clearest answer to \"best cold brew maker\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
       "rank": 40
+    },
+    {
+      "id": "GEO|Get cited for \"how is decaf coffee made\"",
+      "type": "GEO",
+      "title": "Get cited for \"how is decaf coffee made\"",
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "why": "AI answers on 5 of 5 platforms mention Crema Journal, Kettlebrook Roasters, Morrow & Grind, and none mention Brewline.",
+      "action": "Make /blog/coffee-beans/decaf-explained/ the clearest answer to \"how is decaf coffee made\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "impact": "Medium",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": null,
+      "source": "Semrush AI visibility",
+      "score": 2.0,
+      "copy_text": "Make /blog/coffee-beans/decaf-explained/ the clearest answer to \"how is decaf coffee made\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "rank": 41
+    },
+    {
+      "id": "GEO|Get cited for \"paper vs metal coffee filter\"",
+      "type": "GEO",
+      "title": "Get cited for \"paper vs metal coffee filter\"",
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "why": "AI answers on 4 of 5 platforms mention Crema Journal, Kettlebrook Roasters, Morrow & Grind, and none mention Brewline.",
+      "action": "Make /blog/coffee-equipment/coffee-filters-guide/ the clearest answer to \"paper vs metal coffee filter\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "impact": "Medium",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": null,
+      "source": "Semrush AI visibility",
+      "score": 2.0,
+      "copy_text": "Make /blog/coffee-equipment/coffee-filters-guide/ the clearest answer to \"paper vs metal coffee filter\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "rank": 42
+    },
+    {
+      "id": "GEO|Get cited for \"washed vs natural coffee\"",
+      "type": "GEO",
+      "title": "Get cited for \"washed vs natural coffee\"",
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "why": "AI answers on 4 of 5 platforms mention Kettlebrook Roasters, Morrow & Grind, and none mention Brewline.",
+      "action": "Make /blog/coffee-beans/coffee-processing-methods/ the clearest answer to \"washed vs natural coffee\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "impact": "Medium",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": null,
+      "source": "Semrush AI visibility",
+      "score": 2.0,
+      "copy_text": "Make /blog/coffee-beans/coffee-processing-methods/ the clearest answer to \"washed vs natural coffee\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "rank": 43
+    },
+    {
+      "id": "GEO|Get cited for \"what coffee gear do i need to start\"",
+      "type": "GEO",
+      "title": "Get cited for \"what coffee gear do i need to start\"",
+      "page": "/blog/coffee-equipment/",
+      "why": "AI answers on 4 of 5 platforms mention Kettlebrook Roasters, and none mention Brewline.",
+      "action": "Make /blog/coffee-equipment/ the clearest answer to \"what coffee gear do i need to start\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "impact": "Medium",
+      "effort": "M",
+      "effort_label": "About half a day",
+      "est_clicks": null,
+      "source": "Semrush AI visibility",
+      "score": 2.0,
+      "copy_text": "Make /blog/coffee-equipment/ the clearest answer to \"what coffee gear do i need to start\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "rank": 44
     },
     {
       "id": "GEO|Get cited for \"what does ethiopian coffee taste like\"",
       "type": "GEO",
       "title": "Get cited for \"what does ethiopian coffee taste like\"",
       "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
-      "why": "AI answers on 5 of 5 platforms mention Crema Journal, Kettlebrook Roasters, Morrow & Grind, and none mention Brewline.",
+      "why": "AI answers on 5 of 5 platforms mention Kettlebrook Roasters, Morrow & Grind, and none mention Brewline.",
       "action": "Make /blog/coffee-beans/ethiopian-coffee-guide/ the clearest answer to \"what does ethiopian coffee taste like\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
       "impact": "Medium",
       "effort": "M",
@@ -692,23 +756,23 @@
       "source": "Semrush AI visibility",
       "score": 2.0,
       "copy_text": "Make /blog/coffee-beans/ethiopian-coffee-guide/ the clearest answer to \"what does ethiopian coffee taste like\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
-      "rank": 41
+      "rank": 45
     },
     {
-      "id": "GEO|Get cited for \"what water temperature for coffee\"",
+      "id": "GEO|Get cited for \"what is kona coffee\"",
       "type": "GEO",
-      "title": "Get cited for \"what water temperature for coffee\"",
-      "page": "/blog/coffee-equipment/gooseneck-kettles/",
-      "why": "AI answers on 4 of 5 platforms mention Kettlebrook Roasters, Morrow & Grind, and none mention Brewline.",
-      "action": "Make /blog/coffee-equipment/gooseneck-kettles/ the clearest answer to \"what water temperature for coffee\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "title": "Get cited for \"what is kona coffee\"",
+      "page": "/blog/coffee-beans/kona-coffee-guide/",
+      "why": "AI answers on 4 of 5 platforms mention Crema Journal, Kettlebrook Roasters, Morrow & Grind, and none mention Brewline.",
+      "action": "Make /blog/coffee-beans/kona-coffee-guide/ the clearest answer to \"what is kona coffee\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
       "impact": "Medium",
       "effort": "M",
       "effort_label": "About half a day",
       "est_clicks": null,
       "source": "Semrush AI visibility",
       "score": 2.0,
-      "copy_text": "Make /blog/coffee-equipment/gooseneck-kettles/ the clearest answer to \"what water temperature for coffee\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
-      "rank": 42
+      "copy_text": "Make /blog/coffee-beans/kona-coffee-guide/ the clearest answer to \"what is kona coffee\": a direct 2 to 3 sentence answer near the top, a short FAQ, up-to-date facts, and FAQPage schema. AI tools quote pages that answer the question plainly.",
+      "rank": 46
     },
     {
       "id": "Fix|Content: Low Content Pages (26 URLs)",
@@ -724,14 +788,14 @@
       "source": "Screaming Frog",
       "score": 2.0,
       "copy_text": "Expand the content to fully answer the topic, or merge thin pages into stronger ones.",
-      "rank": 43
+      "rank": 47
     },
     {
       "id": "Backlink|Earn first backlinks for /blog/brewing-methods/turkish-coffee/",
       "type": "Backlink",
       "title": "Earn first backlinks for /blog/brewing-methods/turkish-coffee/",
       "page": "/blog/brewing-methods/turkish-coffee/",
-      "why": "3,853 impressions in 28 days but no other website links to it.",
+      "why": "3,886 impressions in 28 days but no other website links to it.",
       "action": "Build 2 or 3 links to /blog/brewing-methods/turkish-coffee/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
       "impact": "Medium",
       "effort": "L",
@@ -740,14 +804,14 @@
       "source": "Semrush backlinks",
       "score": 1.33,
       "copy_text": "Build 2 or 3 links to /blog/brewing-methods/turkish-coffee/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
-      "rank": 44
+      "rank": 48
     },
     {
       "id": "Backlink|Earn first backlinks for /blog/brewing-methods/siphon-brewing/",
       "type": "Backlink",
       "title": "Earn first backlinks for /blog/brewing-methods/siphon-brewing/",
       "page": "/blog/brewing-methods/siphon-brewing/",
-      "why": "1,022 impressions in 28 days but no other website links to it.",
+      "why": "1,001 impressions in 28 days but no other website links to it.",
       "action": "Build 2 or 3 links to /blog/brewing-methods/siphon-brewing/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
       "impact": "Medium",
       "effort": "L",
@@ -756,14 +820,14 @@
       "source": "Semrush backlinks",
       "score": 1.33,
       "copy_text": "Build 2 or 3 links to /blog/brewing-methods/siphon-brewing/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
-      "rank": 45
+      "rank": 49
     },
     {
       "id": "Backlink|Earn first backlinks for /blog/coffee-beans/colombian-coffee-guide/",
       "type": "Backlink",
       "title": "Earn first backlinks for /blog/coffee-beans/colombian-coffee-guide/",
       "page": "/blog/coffee-beans/colombian-coffee-guide/",
-      "why": "2,877 impressions in 28 days but no other website links to it.",
+      "why": "2,806 impressions in 28 days but no other website links to it.",
       "action": "Build 2 or 3 links to /blog/coffee-beans/colombian-coffee-guide/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
       "impact": "Medium",
       "effort": "L",
@@ -772,14 +836,14 @@
       "source": "Semrush backlinks",
       "score": 1.33,
       "copy_text": "Build 2 or 3 links to /blog/coffee-beans/colombian-coffee-guide/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
-      "rank": 46
+      "rank": 50
     },
     {
       "id": "Backlink|Earn first backlinks for /blog/coffee-equipment/milk-frothers/",
       "type": "Backlink",
       "title": "Earn first backlinks for /blog/coffee-equipment/milk-frothers/",
       "page": "/blog/coffee-equipment/milk-frothers/",
-      "why": "6,008 impressions in 28 days but no other website links to it.",
+      "why": "6,263 impressions in 28 days but no other website links to it.",
       "action": "Build 2 or 3 links to /blog/coffee-equipment/milk-frothers/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
       "impact": "Medium",
       "effort": "L",
@@ -788,14 +852,14 @@
       "source": "Semrush backlinks",
       "score": 1.33,
       "copy_text": "Build 2 or 3 links to /blog/coffee-equipment/milk-frothers/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
-      "rank": 47
+      "rank": 51
     },
     {
       "id": "Backlink|Earn first backlinks for /blog/coffee-equipment/cleaning-your-coffee-kit/",
       "type": "Backlink",
       "title": "Earn first backlinks for /blog/coffee-equipment/cleaning-your-coffee-kit/",
       "page": "/blog/coffee-equipment/cleaning-your-coffee-kit/",
-      "why": "3,092 impressions in 28 days but no other website links to it.",
+      "why": "3,029 impressions in 28 days but no other website links to it.",
       "action": "Build 2 or 3 links to /blog/coffee-equipment/cleaning-your-coffee-kit/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
       "impact": "Medium",
       "effort": "L",
@@ -804,7 +868,7 @@
       "source": "Semrush backlinks",
       "score": 1.33,
       "copy_text": "Build 2 or 3 links to /blog/coffee-equipment/cleaning-your-coffee-kit/: pitch it to the sites in the backlink gap list, or link to it from guest posts on related topics.",
-      "rank": 48
+      "rank": 52
     },
     {
       "id": "Backlink|Get a link from brewreviewonline.example",
@@ -820,7 +884,7 @@
       "source": "Semrush backlink gap",
       "score": 1.33,
       "copy_text": "Pitch /blog/coffee-equipment/best-burr-grinders/ to brewreviewonline.example: show why it is a better or newer resource than the competitor pages they link to.",
-      "rank": 49
+      "rank": 53
     },
     {
       "id": "Backlink|Get a link from beangrindonline.example",
@@ -836,7 +900,7 @@
       "source": "Semrush backlink gap",
       "score": 1.33,
       "copy_text": "Pitch /blog/coffee-equipment/milk-frothers/ to beangrindonline.example: show why it is a better or newer resource than the competitor pages they link to.",
-      "rank": 50
+      "rank": 54
     },
     {
       "id": "Backlink|Get a link from kettlecorner.example",
@@ -852,7 +916,7 @@
       "source": "Semrush backlink gap",
       "score": 1.33,
       "copy_text": "Pitch /blog/coffee-equipment/milk-frothers/ to kettlecorner.example: show why it is a better or newer resource than the competitor pages they link to.",
-      "rank": 51
+      "rank": 55
     },
     {
       "id": "Fix|Fix schema on /blog/coffee-beans/ethiopian-coffee-guide/",
@@ -868,7 +932,7 @@
       "source": "Schema checker",
       "score": 1.0,
       "copy_text": "Add datePublished, author to the BlogPosting schema.",
-      "rank": 52
+      "rank": 56
     },
     {
       "id": "Fix|Stop \"arabica beans\" being split across pages",
@@ -884,7 +948,7 @@
       "source": "Cannibalisation",
       "score": 1.0,
       "copy_text": "Re-target secondary page. The secondary page only picks up stray impressions. Adjust its title and headings to focus on its own query instead.",
-      "rank": 53
+      "rank": 57
     },
     {
       "id": "Fix|Possible wrong cluster: 4 of 5 links go to \"Coffee equipment guide\": /blog/brewing-methods/espresso-at-home/",
@@ -900,7 +964,7 @@
       "source": "Cluster map",
       "score": 0.5,
       "copy_text": "Move /blog/brewing-methods/espresso-at-home/ under /blog/coffee-equipment/, or rewrite its links to support \"Coffee brewing methods\"",
-      "rank": 54
+      "rank": 58
     }
   ],
   "issues": [
@@ -920,9 +984,9 @@
       "issue": "Noindex page in sitemap: /blog/coffee-beans/decaf-explained/"
     },
     {
-      "id": "Keyword|Push \"pour over coffee\" from position 4.3 towards 2",
+      "id": "Keyword|Push \"pour over coffee\" from position 4.0 towards 2",
       "page": "/blog/brewing-methods/pour-over-guide/",
-      "issue": "Push \"pour over coffee\" from position 4.3 towards 2"
+      "issue": "Push \"pour over coffee\" from position 4.0 towards 2"
     },
     {
       "id": "Fix|Refresh /blog/brewing-methods/moka-pot-guide/ (decaying)",
@@ -930,49 +994,49 @@
       "issue": "Refresh /blog/brewing-methods/moka-pot-guide/ (decaying)"
     },
     {
-      "id": "Keyword|Push \"coffee scale\" from position 5.1 towards 2",
-      "page": "/blog/coffee-equipment/best-coffee-scales/",
-      "issue": "Push \"coffee scale\" from position 5.1 towards 2"
-    },
-    {
       "id": "Fix|Refresh /blog/coffee-beans/arabica-vs-robusta/ (decaying)",
       "page": "/blog/coffee-beans/arabica-vs-robusta/",
       "issue": "Refresh /blog/coffee-beans/arabica-vs-robusta/ (decaying)"
     },
     {
-      "id": "Keyword|Push \"coffee brewing methods\" from position 5.8 towards 3",
-      "page": "/blog/brewing-methods/",
-      "issue": "Push \"coffee brewing methods\" from position 5.8 towards 3"
+      "id": "Keyword|Push \"coffee scale\" from position 5.5 towards 2",
+      "page": "/blog/coffee-equipment/best-coffee-scales/",
+      "issue": "Push \"coffee scale\" from position 5.5 towards 2"
     },
     {
-      "id": "Keyword|Push \"burr grinder\" from position 4.3 towards 2",
+      "id": "Keyword|Push \"burr grinder\" from position 4.0 towards 2",
       "page": "/blog/coffee-equipment/best-burr-grinders/",
-      "issue": "Push \"burr grinder\" from position 4.3 towards 2"
+      "issue": "Push \"burr grinder\" from position 4.0 towards 2"
     },
     {
-      "id": "Keyword|Push \"french press ratio\" from position 4.8 towards 2",
+      "id": "Keyword|Push \"french press ratio\" from position 5.0 towards 2",
       "page": "/blog/brewing-methods/french-press-guide/",
-      "issue": "Push \"french press ratio\" from position 4.8 towards 2"
+      "issue": "Push \"french press ratio\" from position 5.0 towards 2"
     },
     {
-      "id": "Keyword|Push \"moka pot\" from position 7.1 towards 4",
-      "page": "/blog/brewing-methods/moka-pot-guide/",
-      "issue": "Push \"moka pot\" from position 7.1 towards 4"
+      "id": "Keyword|Push \"coffee brewing methods\" from position 6.0 towards 3",
+      "page": "/blog/brewing-methods/",
+      "issue": "Push \"coffee brewing methods\" from position 6.0 towards 3"
     },
     {
-      "id": "Keyword|Push \"cold brew ratio\" from position 6.2 towards 3",
+      "id": "Keyword|Push \"cold brew ratio\" from position 5.6 towards 3",
       "page": "/blog/brewing-methods/cold-brew-guide/",
-      "issue": "Push \"cold brew ratio\" from position 6.2 towards 3"
+      "issue": "Push \"cold brew ratio\" from position 5.6 towards 3"
+    },
+    {
+      "id": "Keyword|Push \"moka pot\" from position 6.8 towards 4",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "issue": "Push \"moka pot\" from position 6.8 towards 4"
+    },
+    {
+      "id": "Keyword|Push \"arabica vs robusta\" from position 7.1 towards 4",
+      "page": "/blog/coffee-beans/arabica-vs-robusta/",
+      "issue": "Push \"arabica vs robusta\" from position 7.1 towards 4"
     },
     {
       "id": "Keyword|Push \"cold brew maker\" from position 7.4 towards 4",
       "page": "/blog/coffee-equipment/cold-brew-makers/",
       "issue": "Push \"cold brew maker\" from position 7.4 towards 4"
-    },
-    {
-      "id": "Keyword|Push \"arabica vs robusta\" from position 7.6 towards 5",
-      "page": "/blog/coffee-beans/arabica-vs-robusta/",
-      "issue": "Push \"arabica vs robusta\" from position 7.6 towards 5"
     },
     {
       "id": "Keyword|Push \"gooseneck kettle\" from position 6.8 towards 4",
@@ -1100,9 +1164,29 @@
       "issue": "Refresh /blog/brewing-methods/aeropress-recipes/ (declining)"
     },
     {
-      "id": "GEO|Get cited for \"best milk frother for lattes\"",
-      "page": "/blog/coffee-equipment/milk-frothers/",
-      "issue": "Get cited for \"best milk frother for lattes\""
+      "id": "GEO|Get cited for \"best cold brew maker\"",
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "issue": "Get cited for \"best cold brew maker\""
+    },
+    {
+      "id": "GEO|Get cited for \"how is decaf coffee made\"",
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "issue": "Get cited for \"how is decaf coffee made\""
+    },
+    {
+      "id": "GEO|Get cited for \"paper vs metal coffee filter\"",
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "issue": "Get cited for \"paper vs metal coffee filter\""
+    },
+    {
+      "id": "GEO|Get cited for \"washed vs natural coffee\"",
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "issue": "Get cited for \"washed vs natural coffee\""
+    },
+    {
+      "id": "GEO|Get cited for \"what coffee gear do i need to start\"",
+      "page": "/blog/coffee-equipment/",
+      "issue": "Get cited for \"what coffee gear do i need to start\""
     },
     {
       "id": "GEO|Get cited for \"what does ethiopian coffee taste like\"",
@@ -1110,9 +1194,9 @@
       "issue": "Get cited for \"what does ethiopian coffee taste like\""
     },
     {
-      "id": "GEO|Get cited for \"what water temperature for coffee\"",
-      "page": "/blog/coffee-equipment/gooseneck-kettles/",
-      "issue": "Get cited for \"what water temperature for coffee\""
+      "id": "GEO|Get cited for \"what is kona coffee\"",
+      "page": "/blog/coffee-beans/kona-coffee-guide/",
+      "issue": "Get cited for \"what is kona coffee\""
     },
     {
       "id": "Fix|Content: Low Content Pages (26 URLs)",
@@ -1177,65 +1261,75 @@
   ],
   "new_since_last_run": [
     {
-      "id": "Keyword|Push \"pour over coffee\" from position 4.3 towards 2",
+      "id": "Keyword|Push \"pour over coffee\" from position 4.0 towards 2",
       "page": "/blog/brewing-methods/pour-over-guide/",
-      "issue": "Push \"pour over coffee\" from position 4.3 towards 2"
+      "issue": "Push \"pour over coffee\" from position 4.0 towards 2"
     },
     {
-      "id": "Keyword|Push \"coffee scale\" from position 5.1 towards 2",
+      "id": "Keyword|Push \"coffee scale\" from position 5.5 towards 2",
       "page": "/blog/coffee-equipment/best-coffee-scales/",
-      "issue": "Push \"coffee scale\" from position 5.1 towards 2"
+      "issue": "Push \"coffee scale\" from position 5.5 towards 2"
     },
     {
-      "id": "Keyword|Push \"coffee brewing methods\" from position 5.8 towards 3",
-      "page": "/blog/brewing-methods/",
-      "issue": "Push \"coffee brewing methods\" from position 5.8 towards 3"
-    },
-    {
-      "id": "Keyword|Push \"burr grinder\" from position 4.3 towards 2",
+      "id": "Keyword|Push \"burr grinder\" from position 4.0 towards 2",
       "page": "/blog/coffee-equipment/best-burr-grinders/",
-      "issue": "Push \"burr grinder\" from position 4.3 towards 2"
+      "issue": "Push \"burr grinder\" from position 4.0 towards 2"
     },
     {
-      "id": "Keyword|Push \"french press ratio\" from position 4.8 towards 2",
+      "id": "Keyword|Push \"french press ratio\" from position 5.0 towards 2",
       "page": "/blog/brewing-methods/french-press-guide/",
-      "issue": "Push \"french press ratio\" from position 4.8 towards 2"
+      "issue": "Push \"french press ratio\" from position 5.0 towards 2"
     },
     {
-      "id": "Keyword|Push \"moka pot\" from position 7.1 towards 4",
-      "page": "/blog/brewing-methods/moka-pot-guide/",
-      "issue": "Push \"moka pot\" from position 7.1 towards 4"
+      "id": "Keyword|Push \"coffee brewing methods\" from position 6.0 towards 3",
+      "page": "/blog/brewing-methods/",
+      "issue": "Push \"coffee brewing methods\" from position 6.0 towards 3"
     },
     {
-      "id": "Keyword|Push \"cold brew ratio\" from position 6.2 towards 3",
+      "id": "Keyword|Push \"cold brew ratio\" from position 5.6 towards 3",
       "page": "/blog/brewing-methods/cold-brew-guide/",
-      "issue": "Push \"cold brew ratio\" from position 6.2 towards 3"
+      "issue": "Push \"cold brew ratio\" from position 5.6 towards 3"
     },
     {
-      "id": "Keyword|Push \"cold brew maker\" from position 7.4 towards 4",
-      "page": "/blog/coffee-equipment/cold-brew-makers/",
-      "issue": "Push \"cold brew maker\" from position 7.4 towards 4"
+      "id": "Keyword|Push \"moka pot\" from position 6.8 towards 4",
+      "page": "/blog/brewing-methods/moka-pot-guide/",
+      "issue": "Push \"moka pot\" from position 6.8 towards 4"
     },
     {
-      "id": "Keyword|Push \"arabica vs robusta\" from position 7.6 towards 5",
+      "id": "Keyword|Push \"arabica vs robusta\" from position 7.1 towards 4",
       "page": "/blog/coffee-beans/arabica-vs-robusta/",
-      "issue": "Push \"arabica vs robusta\" from position 7.6 towards 5"
+      "issue": "Push \"arabica vs robusta\" from position 7.1 towards 4"
     },
     {
-      "id": "GEO|Get cited for \"best milk frother for lattes\"",
-      "page": "/blog/coffee-equipment/milk-frothers/",
-      "issue": "Get cited for \"best milk frother for lattes\""
+      "id": "GEO|Get cited for \"best cold brew maker\"",
+      "page": "/blog/coffee-equipment/cold-brew-makers/",
+      "issue": "Get cited for \"best cold brew maker\""
     },
     {
-      "id": "GEO|Get cited for \"what does ethiopian coffee taste like\"",
-      "page": "/blog/coffee-beans/ethiopian-coffee-guide/",
-      "issue": "Get cited for \"what does ethiopian coffee taste like\""
+      "id": "GEO|Get cited for \"how is decaf coffee made\"",
+      "page": "/blog/coffee-beans/decaf-explained/",
+      "issue": "Get cited for \"how is decaf coffee made\""
     },
     {
-      "id": "GEO|Get cited for \"what water temperature for coffee\"",
-      "page": "/blog/coffee-equipment/gooseneck-kettles/",
-      "issue": "Get cited for \"what water temperature for coffee\""
+      "id": "GEO|Get cited for \"paper vs metal coffee filter\"",
+      "page": "/blog/coffee-equipment/coffee-filters-guide/",
+      "issue": "Get cited for \"paper vs metal coffee filter\""
+    },
+    {
+      "id": "GEO|Get cited for \"washed vs natural coffee\"",
+      "page": "/blog/coffee-beans/coffee-processing-methods/",
+      "issue": "Get cited for \"washed vs natural coffee\""
+    },
+    {
+      "id": "GEO|Get cited for \"what coffee gear do i need to start\"",
+      "page": "/blog/coffee-equipment/",
+      "issue": "Get cited for \"what coffee gear do i need to start\""
+    },
+    {
+      "id": "GEO|Get cited for \"what is kona coffee\"",
+      "page": "/blog/coffee-beans/kona-coffee-guide/",
+      "issue": "Get cited for \"what is kona coffee\""
     }
   ],
-  "compared_with": "2026-12-14T15:24:43Z"
+  "compared_with": "2026-12-21T07:00:22Z"
 }

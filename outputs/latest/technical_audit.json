@@ -1,6 +1,6 @@
 {
   "module": "technical_audit",
-  "run_at": "2026-12-21T07:00:22Z",
+  "run_at": "2026-12-28T07:52:42Z",
   "status": "critical",
   "headline": "17 issue types (3 issues, 8 warnings, 6 opportunities), 5 high priority, 12 of 12 confirmed by the own crawler",
   "kpis": [
@@ -1346,11 +1346,11 @@
     }
   ],
   "new_since_last_run": [],
-  "compared_with": "2026-12-14T15:24:43Z",
+  "compared_with": "2026-12-21T07:00:22Z",
   "source": "dummy SEO Spider export",
   "crawl_info": {
     "source": "dummy",
-    "crawled_at": "2026-12-20",
+    "crawled_at": "2026-12-27",
     "total_urls": 37,
     "note": "Dummy SEO Spider export. Replaced by a real crawl when the SEO Spider MCP is connected."
   }

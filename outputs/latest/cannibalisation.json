@@ -1,6 +1,6 @@
 {
   "module": "cannibalisation",
-  "run_at": "2026-12-21T07:00:04Z",
+  "run_at": "2026-12-28T07:52:23Z",
   "status": "critical",
   "headline": "3 queries split across more than one page (1 high, 1 medium, 1 low)",
   "kpis": [
@@ -22,32 +22,32 @@
     },
     {
       "label": "Impressions at stake",
-      "value": 8709
+      "value": 8513
     }
   ],
   "rows": [
     {
       "query": "cold brew",
-      "total_impressions": 3784,
-      "total_clicks": 153,
+      "total_impressions": 3664,
+      "total_clicks": 148,
       "urls": [
         {
           "page": "/blog/brewing-methods/cold-brew-guide/",
           "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/cold-brew-guide/",
           "role": "primary",
-          "clicks": 102,
-          "impressions": 2398,
-          "share": 0.634,
-          "position": 8.3
+          "clicks": 100,
+          "impressions": 2366,
+          "share": 0.646,
+          "position": 8.4
         },
         {
           "page": "/blog/coffee-equipment/cold-brew-makers/",
           "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/cold-brew-makers/",
           "role": "secondary",
-          "clicks": 51,
-          "impressions": 1386,
-          "share": 0.366,
-          "position": 9.8
+          "clicks": 48,
+          "impressions": 1298,
+          "share": 0.354,
+          "position": 9.6
         }
       ],
       "severity": "High",
@@ -56,26 +56,26 @@
     },
     {
       "query": "french press",
-      "total_impressions": 4111,
-      "total_clicks": 398,
+      "total_impressions": 4090,
+      "total_clicks": 367,
       "urls": [
         {
           "page": "/blog/brewing-methods/french-press-guide/",
           "url": "https://tommyrstx.github.io/autoseo/site/blog/brewing-methods/french-press-guide/",
           "role": "primary",
-          "clicks": 363,
-          "impressions": 3176,
-          "share": 0.773,
-          "position": 3.0
+          "clicks": 331,
+          "impressions": 3167,
+          "share": 0.774,
+          "position": 3.2
         },
         {
           "page": "/blog/coffee-equipment/french-press-buying-guide/",
           "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-equipment/french-press-buying-guide/",
           "role": "secondary",
-          "clicks": 35,
-          "impressions": 935,
-          "share": 0.227,
-          "position": 9.6
+          "clicks": 36,
+          "impressions": 923,
+          "share": 0.226,
+          "position": 9.3
         }
       ],
       "severity": "Medium",
@@ -84,16 +84,16 @@
     },
     {
       "query": "arabica beans",
-      "total_impressions": 814,
-      "total_clicks": 20,
+      "total_impressions": 759,
+      "total_clicks": 19,
       "urls": [
         {
           "page": "/blog/coffee-beans/arabica-vs-robusta/",
           "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/arabica-vs-robusta/",
           "role": "primary",
-          "clicks": 18,
-          "impressions": 659,
-          "share": 0.81,
+          "clicks": 17,
+          "impressions": 610,
+          "share": 0.804,
           "position": 13.1
         },
         {
@@ -101,9 +101,9 @@
           "url": "https://tommyrstx.github.io/autoseo/site/blog/coffee-beans/coffee-processing-methods/",
           "role": "secondary",
           "clicks": 2,
-          "impressions": 155,
-          "share": 0.19,
-          "position": 31.3
+          "impressions": 149,
+          "share": 0.196,
+          "position": 31.0
         }
       ],
       "severity": "Low",
@@ -129,5 +129,5 @@
     }
   ],
   "new_since_last_run": [],
-  "compared_with": "2026-12-14T15:24:23Z"
+  "compared_with": "2026-12-21T07:00:04Z"
 }
